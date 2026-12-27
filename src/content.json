@@ -612,6 +612,155 @@
       "aspect": "1 / 1"
     },
     {
+      "slug": "religion-behavioral-control",
+      "title": "Religion as an Instrument of Behavioral Control: A Computational Investigation of Religious Authority, Manufactured Persecution, and Cognitive Autonomy",
+      "short": "Religion and cognitive autonomy",
+      "kind": "research",
+      "tag": "Behavioral science",
+      "art": {
+        "type": "sheets",
+        "imgs": [
+          "assets/research/religion-behavioral-control/11.webp?v=ab164eb3e0d2",
+          "assets/research/religion-behavioral-control/10.webp?v=ab164eb3e0d2",
+          "assets/research/religion-behavioral-control/1.webp?v=ab164eb3e0d2"
+        ]
+      },
+      "paras": [
+        "Asks when religious involvement goes along with valuing obedience over independence, using 157,221 responses from three public surveys and an agent-based simulation. The answer depends on the data: institutional measures are the stronger predictor in the U.S. survey, while in the world survey the gap disappears once differences between countries are accounted for.",
+        "The complete manuscript, with robustness checks, a 61-country comparison against records of government restrictions on religion, and its limits. Survey associations do not show cause, and the simulation has not been tested with people. December 2026."
+      ],
+      "stack": [
+        "Computational Social Science",
+        "Survey Analysis",
+        "Agent-Based Modeling",
+        "Python",
+        "R",
+        "Reproducibility"
+      ],
+      "links": [
+        [
+          "Research code",
+          "https://github.com/z5rcnws7bz-eng/cognitive-sovereignty-research"
+        ],
+        [
+          "qevora.behavior",
+          "https://qevora.dev/behavior/#project"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/research/religion-behavioral-control/1.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 1 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/2.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 2 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/3.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 3 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/4.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 4 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/5.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 5 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/6.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 6 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/7.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 7 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/8.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 8 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/9.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 9 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/10.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 10 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/11.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 11 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/12.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 12 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/13.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 13 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/14.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 14 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/15.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 15 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/16.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 16 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/17.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 17 of 18",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/religion-behavioral-control/18.webp?v=ab164eb3e0d2",
+          "alt": "Religion and cognitive autonomy manuscript, page 18 of 18",
+          "w": 1120,
+          "h": 1450
+        }
+      ],
+      "pdf": "assets/research/religion-behavioral-control.pdf?v=ab164eb3e0d2",
+      "aspect": "1 / 1"
+    },
+    {
       "slug": "boolean-identifiability",
       "title": "Identifiability from Partition Information in Finite Boolean Dynamical Systems",
       "short": "Boolean network identifiability",
