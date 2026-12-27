@@ -68,7 +68,7 @@ if (feed) {
   const clips = $$('.art-clip video', feed), eye = new IntersectionObserver(l => l.forEach(({ target: v, isIntersecting: on }) => { if (on && !still.matches) v.play().catch(() => {}); else v.pause(); }), { threshold: .25 });
   const watch = () => clips.forEach(v => { v.muted = true; eye.unobserve(v); eye.observe(v); }); // moving a card pauses its video, so look again
   still.addEventListener('change', watch, { signal }); signal.addEventListener('abort', () => eye.disconnect());
-  let tab = 'creative'; // the default; opening the site also adds #creative, from the script in the page head
+  let tab = 'creative'; // the default
   function lay(animate) {
     const list = cards.filter(show[tab]), tall = [0, 0], use = narrow.matches ? 1 : 2;
     cols.forEach(c => c.replaceChildren());
@@ -86,7 +86,7 @@ if (feed) {
   addEventListener('hashchange', () => { const t = fromHash(); if (t && t !== tab) pick(t); }, { signal });
   narrow.addEventListener('change', () => { lay(); under(); }, { signal }); addEventListener('resize', under, { signal }); document.fonts?.ready.then(under);
   pick(fromHash() || tab, false);
-  if (fromHash()) { // jump to the bar; once more after loading, in case late styles or fonts moved it
+  if (fromHash() && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
     const sec = $('.index'), jump = () => { scrollTo({ top: sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' }); at = scrollY; }; let at;
     jump(); addEventListener('load', () => { if (Math.abs(scrollY - at) < 2) jump(); }, { once: true, signal });
   }
@@ -180,7 +180,7 @@ $$('.player').forEach(d => {
   state(); place();
 });
 }
-let leave = new AbortController(); setup(leave.signal);
+let arriving = true, leave = new AbortController(); setup(leave.signal); arriving = false; // false once links swap pages in place
 
 // ── Scroll sound: one soft tick per section, higher near the top of the page ─
 // Generated here, no audio files: a short tone, two overtones, a quick falling knock and a little room echo.

@@ -59,7 +59,7 @@ function page({ path, title, desc, body, cls = '', schema = '' }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}">
 <meta name="theme-color" content="#f3f6fe">
-${schema}<script>(()=>{document.documentElement.classList.add('js')${path === 'index.html' ? ";const to={'#work':'about.html#experience','#contact':'about.html#contact','#about':'about.html'}[location.hash];if(to)location.replace(to);else if(!location.hash)history.replaceState(null,'','#creative')" : ''}})()</script>
+${schema}<script>(()=>{document.documentElement.classList.add('js')${path === 'index.html' ? ";const to={'#work':'about.html#experience','#contact':'about.html#contact','#about':'about.html'}[location.hash];if(to)location.replace(to)" : ''}})()</script>
 <link rel="icon" type="image/png" sizes="32x32" href="${up}favicon-32x32.png?v=${v('favicon-32x32.png')}">
 <link rel="icon" type="image/png" sizes="512x512" href="${up}favicon.png?v=${v('favicon.png')}">
 <link rel="apple-touch-icon" sizes="180x180" href="${up}apple-touch-icon.png?v=${v('apple-touch-icon.png')}">
