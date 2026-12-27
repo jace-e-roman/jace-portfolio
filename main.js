@@ -68,7 +68,7 @@ if (feed) {
   const clips = $$('.art-clip video', feed), eye = new IntersectionObserver(l => l.forEach(({ target: v, isIntersecting: on }) => { if (on && !still.matches) v.play().catch(() => {}); else v.pause(); }), { threshold: .25 });
   const watch = () => clips.forEach(v => { v.muted = true; eye.unobserve(v); eye.observe(v); }); // moving a card pauses its video, so look again
   still.addEventListener('change', watch, { signal }); signal.addEventListener('abort', () => eye.disconnect());
-  let tab = 'featured';
+  let tab = 'creative'; // the default; opening the site also adds #creative, from the script in the page head
   function lay(animate) {
     const list = cards.filter(show[tab]), tall = [0, 0], use = narrow.matches ? 1 : 2;
     cols.forEach(c => c.replaceChildren());
@@ -81,11 +81,11 @@ if (feed) {
   function under() { const b = tabs.find(b => b.dataset.tab === tab); line.style.transform = `translateX(${b.offsetLeft}px) scaleX(${b.offsetWidth})`; }
   function pick(name, animate = true) { tab = name; tabs.forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); under(); lay(animate); }
   const fromHash = () => show[location.hash.slice(1)] ? location.hash.slice(1) : null;
-  tabs.forEach(b => b.addEventListener('click', () => { if (b.dataset.tab === tab) return; pick(b.dataset.tab); history.replaceState(history.state, '', tab === 'featured' ? location.pathname + location.search : '#' + tab); }));
+  tabs.forEach(b => b.addEventListener('click', () => { if (b.dataset.tab === tab) return; pick(b.dataset.tab); history.replaceState(history.state, '', '#' + tab); }));
   $('.tabs').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const n = tabs[(tabs.indexOf(document.activeElement) + d + tabs.length) % tabs.length]; n.focus(); n.click(); });
   addEventListener('hashchange', () => { const t = fromHash(); if (t && t !== tab) pick(t); }, { signal });
   narrow.addEventListener('change', () => { lay(); under(); }, { signal }); addEventListener('resize', under, { signal }); document.fonts?.ready.then(under);
-  pick(fromHash() || 'featured', false);
+  pick(fromHash() || tab, false);
   if (fromHash()) { // jump to the bar; once more after loading, in case late styles or fonts moved it
     const sec = $('.index'), jump = () => { scrollTo({ top: sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' }); at = scrollY; }; let at;
     jump(); addEventListener('load', () => { if (Math.abs(scrollY - at) < 2) jump(); }, { once: true, signal });
