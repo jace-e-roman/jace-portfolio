@@ -612,6 +612,83 @@
       "aspect": "1 / 1"
     },
     {
+      "slug": "human-epistemic-ceiling",
+      "title": "The Human Epistemic Ceiling: Computational Intelligence and the Limits of Scientific Understanding",
+      "short": "The Human Epistemic Ceiling",
+      "kind": "research",
+      "tag": "Machine learning",
+      "art": {
+        "type": "sheets",
+        "imgs": [
+          "assets/research/human-epistemic-ceiling/5.webp?v=8d90f726b31d",
+          "assets/research/human-epistemic-ceiling/3.webp?v=8d90f726b31d",
+          "assets/research/human-epistemic-ceiling/1.webp?v=8d90f726b31d"
+        ]
+      },
+      "paras": [
+        "Tests how well machine learning models generalize when familiar scientific assumptions meet unfamiliar data. The study pairs an audit of published discoveries with synthetic experiments and public clinical and physical datasets.",
+        "In the heart-failure benchmark, the fixed-basis sparse classifier had the highest mean discrimination on a 67-patient holdout with elevated creatinine. The manuscript reports where genetic programming and neural models struggled, and explains the limits of retrospective subgroup testing."
+      ],
+      "stack": [
+        "Scientific machine learning",
+        "Symbolic regression",
+        "Genetic programming",
+        "Out-of-distribution evaluation",
+        "Python",
+        "R"
+      ],
+      "links": [
+        [
+          "Research code and results",
+          "https://github.com/z5rcnws7bz-eng/human-epistemic-ceiling"
+        ],
+        [
+          "qevora.machine-learning",
+          "https://qevora.dev/machine-learning/#epistemic-ceiling"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/research/human-epistemic-ceiling/1.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 1 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/human-epistemic-ceiling/2.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 2 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/human-epistemic-ceiling/3.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 3 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/human-epistemic-ceiling/4.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 4 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/human-epistemic-ceiling/5.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 5 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/human-epistemic-ceiling/6.webp?v=8d90f726b31d",
+          "alt": "The Human Epistemic Ceiling manuscript, page 6 of 6",
+          "w": 1120,
+          "h": 1584
+        }
+      ],
+      "pdf": "assets/research/human-epistemic-ceiling.pdf?v=8d90f726b31d",
+      "aspect": "1 / 1"
+    },
+    {
       "slug": "religion-behavioral-control",
       "title": "Religion as an Instrument of Behavioral Control: A Computational Investigation of Religious Authority, Manufactured Persecution, and Cognitive Autonomy",
       "short": "Religion and cognitive autonomy",
