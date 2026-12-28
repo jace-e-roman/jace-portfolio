@@ -612,6 +612,85 @@
       "aspect": "1 / 1"
     },
     {
+      "slug": "tactical-slm-comms",
+      "title": "Semantic and Predictive Compression with Small Language Models for Low-Bandwidth Tactical Communications",
+      "short": "Tactical SLM Comms",
+      "kind": "research",
+      "tag": "Edge AI",
+      "art": {
+        "type": "sheets",
+        "imgs": [
+          "assets/research/tactical-slm-comms/4.webp?v=f215e099c81f",
+          "assets/research/tactical-slm-comms/3.webp?v=f215e099c81f",
+          "assets/research/tactical-slm-comms/1.webp?v=f215e099c81f"
+        ]
+      },
+      "paras": [
+        "Tests whether small language models running locally can shrink radio messages enough for slow, unreliable links. One method extracts the key fields into a compact binary frame that converts to Cursor-on-Target. The other uses a language model’s predictions to compress the exact text without loss.",
+        "On 40 real aviation radio and crisis messages, the lossless method averaged 4.38× compression and recovered every message exactly. On 20 held-out noisy synthetic reports, LoRA fine-tuning raised field accuracy from 69% to 84%. Radio links were simulated, and the manuscript covers the limits of that setup."
+      ],
+      "stack": [
+        "Small language models",
+        "LoRA fine-tuning",
+        "Arithmetic coding",
+        "Forward error correction",
+        "Cursor-on-Target",
+        "MLX",
+        "Python",
+        "R"
+      ],
+      "links": [
+        [
+          "Research code and results",
+          "https://github.com/z5rcnws7bz-eng/tactical-slm-comms"
+        ],
+        [
+          "qevora.defense",
+          "https://qevora.dev/defense/#project"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/research/tactical-slm-comms/1.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 1 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/tactical-slm-comms/2.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 2 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/tactical-slm-comms/3.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 3 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/tactical-slm-comms/4.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 4 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/tactical-slm-comms/5.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 5 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/tactical-slm-comms/6.webp?v=f215e099c81f",
+          "alt": "Tactical SLM Comms manuscript, page 6 of 6",
+          "w": 1120,
+          "h": 1584
+        }
+      ],
+      "pdf": "assets/research/tactical-slm-comms.pdf?v=f215e099c81f",
+      "aspect": "1 / 1"
+    },
+    {
       "slug": "human-epistemic-ceiling",
       "title": "The Human Epistemic Ceiling: Computational Intelligence and the Limits of Scientific Understanding",
       "short": "The Human Epistemic Ceiling",
