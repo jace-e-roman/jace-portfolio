@@ -108,7 +108,7 @@ const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured 
 page({
   path: 'index.html', title: 'Jace E. Roman', desc: DESC,
   schema: `<script type="application/ld+json">\n${read('src/schema.json')}</script>\n`,
-  body: `<main>
+  body: `<main class="home">
 <section class="intro">
 <header class="top rise"><div><h1>Hi, I’m Jace</h1><p class="role">Software Engineer &amp; Researcher</p><p class="role study">Health Professions Major , Applied Ai Minor @TempleUni</p></div></header>
 <p class="rise">Research, code, row. Repeat.</p>

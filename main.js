@@ -61,7 +61,7 @@ $$('.rise').forEach((e, i) => e.style.setProperty('--d', Math.min(i, 12)));
 // ── Index: tabs filter the cards, which are laid out in two columns ─────────
 const feed = $('#feed');
 if (feed) {
-  const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px)');
+  const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px), (min-width: 1040px) and (max-width: 1239px)'), beside = matchMedia('(min-width: 1040px)'); // one column of cards on phones, and where the intro takes the left side of a small laptop
   const cols = [0, 1].map(() => Object.assign(document.createElement('div'), { className: 'col' }));
   const show = { featured: c => 'featured' in c.dataset, projects: c => c.dataset.kind === 'project', research: c => c.dataset.kind === 'research', creative: c => c.dataset.kind === 'creative' };
   // Short silent previews play only while their card is on screen, and stay still for reduced motion.
@@ -86,7 +86,7 @@ if (feed) {
   addEventListener('hashchange', () => { const t = fromHash(); if (t && t !== tab) pick(t); }, { signal });
   narrow.addEventListener('change', () => { lay(); under(); }, { signal }); addEventListener('resize', under, { signal }); document.fonts?.ready.then(under);
   pick(fromHash() || tab, false);
-  if (fromHash() && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
+  if (fromHash() && !beside.matches && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
     const sec = $('.index'), jump = () => { scrollTo({ top: sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' }); at = scrollY; }; let at;
     jump(); addEventListener('load', () => { if (Math.abs(scrollY - at) < 2) jump(); }, { once: true, signal });
   }
