@@ -2124,6 +2124,47 @@
       "aspect": "1670 / 941"
     },
     {
+      "slug": "ps2-icons",
+      "title": "PS2 save icons",
+      "kind": "creative",
+      "tag": "3D animation",
+      "art": {
+        "type": "clip",
+        "img": "assets/creative/ps2-icons-card.webp",
+        "video": "assets/creative/ps2-icons-card.mp4"
+      },
+      "paras": [
+        "Directed a wall of 30 save icons in the style of a PlayStation 2 memory card. The items come from my three companies, qevora, <a href=\"projects/atomoly.html\">atomoly</a> and Veymont, mixed around the grid. Each one sits on its own company’s colors, with its emblem beside the name.",
+        "Everything is low-poly 3D with small painted textures, and each item turns and has its own small move. Open the live version to spin them yourself. The layout is modelled on a picture of real PS2 save icons.",
+        "The atomoly wearable and the Veymont ear cuff are design concepts, and no working unit of either exists yet. The ear, hand and flower pictures are AI-generated."
+      ],
+      "stack": [
+        "Creative Direction",
+        "3D Modeling",
+        "Motion Design",
+        "three.js"
+      ],
+      "links": [
+        [
+          "Open the live version",
+          "assets/creative/ps2-icons.html"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/creative/ps2-icons.webp",
+          "alt": "A grid of 30 low-poly PS2-style icons from qevora, atomoly and Veymont, each turning in its own colored square",
+          "w": 1672,
+          "h": 2072,
+          "video": "assets/creative/ps2-icons.mp4"
+        }
+      ],
+      "credits": [
+        "Fan-made style. Not connected with Sony or PlayStation."
+      ],
+      "aspect": "836 / 1036"
+    },
+    {
       "slug": "qu-logo",
       "title": "qu logo",
       "kind": "creative",
