@@ -167,7 +167,7 @@ page({
 <h2 class="rise">Outside of work</h2>
 <dl class="facts rise"><div><dt>Community service</dt><dd>206.93 hours</dd></div><div><dt>Research</dt><dd>~446 hours</dd></div><div><dt>Drawing</dt><dd>2M+ views on TikTok</dd></div><div><dt>Overwatch, competitively</dt><dd>600+ hours</dd></div></dl>
 <h2 id="experience" class="rise">Experience</h2>
-<ol class="exp rise">${experience.map(e => `<li><img src="${e.icon}" alt="" width="20" height="20" loading="lazy"><div><h3>${esc(e.org)}</h3><p class="what">${esc(e.role)}</p><p>${esc(e.text)}</p></div></li>`).join('')}</ol>
+<ol class="exp rise">${experience.map(e => `<li><img src="${e.icon}" alt="" width="20" height="20" loading="lazy"><div><h3>${esc(e.org)} <span class="when">${e.dates.endsWith('-') ? `<span aria-hidden="true">${e.dates}</span><span class="sr">${e.dates.slice(0, -1)} to present</span>` : e.dates}</span></h3><p class="what">${esc(e.role)}</p><p>${esc(e.text)}</p></div></li>`).join('')}</ol>
 <h2 id="contact" class="rise">Contact</h2>
 <p class="rise">Feel free to reach out about anything :)</p>
 <div class="ilinks rise">${email('jace.roman@temple.edu')}

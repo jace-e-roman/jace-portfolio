@@ -2440,50 +2440,65 @@
   ],
   "experience": [
     {
+      "icon": "assets/qevora.svg",
+      "org": "qevora",
+      "dates": "2026-",
+      "role": "Founder, Software Developer & Applied AI",
+      "text": "Building qevora Studio, a native macOS research app that combines sources, AI agents, code, and writing in one workspace."
+    },
+    {
       "icon": "assets/icons/mayoclinic.png",
       "org": "Mayo Clinic College of Medicine and Science",
+      "dates": "2026-",
       "role": "Undergraduate medical enrichment",
       "text": "Explored medical careers and prepared for medical school through mentorship from physicians, medical students, and healthcare leaders."
     },
     {
       "icon": "assets/icons/templehealth.png",
       "org": "Temple University Hospital",
+      "dates": "2026 (1 month)",
       "role": "Radiation Oncology Shadowing Intern",
       "text": "Gained clinical experience in radiation oncology, observing radiation therapy procedures, cancer treatment planning, and multidisciplinary healthcare workflows."
     },
     {
       "icon": "assets/icons/upenn.png",
       "org": "University of Pennsylvania",
+      "dates": "2026 (3 months)",
       "role": "Engineering Academy Youth Leader",
       "text": "Mentored international students exploring engineering, biotechnology, nanotechnology, and AI-driven medical innovations through Penn Engineering's summer academy."
     },
     {
       "icon": "assets/icons/target.png",
       "org": "Target",
+      "dates": "2021-2026 (5 years)",
       "role": "Tech / General Merch",
       "text": "Supported retail operations, customer engagement, and inventory workflows while leveraging AI-powered tools to improve operational efficiency."
     },
     {
       "icon": "assets/black-sheep.png",
       "org": "The Black Sheep",
+      "dates": "2026 (1 month)",
       "role": "Marketing & Advertising",
       "text": "Executed campus marketing initiatives across print, digital, and social media channels, leveraging audience insights to strengthen brand visibility and engagement."
     },
     {
       "icon": "assets/icons/temple.png",
       "org": "Brain Exercise Initiative",
+      "dates": "2026-",
       "role": "President & Co-Founder",
       "text": "Founded and led Temple University's chapter of a national nonprofit, coordinating volunteer recruitment, executive operations, and community partnerships to support senior cognitive health."
     },
     {
       "icon": "assets/icons/temple.png",
       "org": "Temple University NCAA Division I Athletics",
+      "dates": "2024-2026 (1 year 6 months)",
       "role": "Men's Rowing Athlete",
       "text": "Competed in collegiate rowing while balancing intensive athletic training and STEM academics, earning gold at the 86th Annual Jefferson Dad Vail Regatta."
     },
     {
       "icon": "assets/icons/temple.png",
       "org": "Temple University Clean-Up Club",
+      "dates": "2026-",
       "role": "Vice President",
       "text": "Led community cleanup initiatives and coordinated volunteer efforts to improve environmental conditions across Philadelphia neighborhoods."
     }
