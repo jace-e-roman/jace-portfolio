@@ -1656,41 +1656,40 @@
       "aspect": "1 / 1"
     },
     {
-      "slug": "crew-trailer",
-      "title": "qu crew trailer",
+      "slug": "qu-crew",
+      "title": "qu crew",
       "kind": "creative",
-      "tag": "Trailer",
+      "tag": "Web app",
       "art": {
-        "type": "clip",
-        "img": "assets/creative/crew-trailer-card.webp",
-        "video": "assets/creative/crew-trailer-card.mp4"
+        "type": "cover",
+        "img": "assets/creative/qu-crew-card.webp"
       },
       "paras": [
-        "Directed a 90-second trailer for qu crew, the team of research agents in <a href=\"projects/qevora-studio.html\">qevora Studio</a>. It follows one request, “Read my 40 papers”, from the question to a table of answers that each carry the sentence they came from.",
-        "Each agent has its own face, hair, outfit and way of moving, so the crew reads as a cast. The camera moves, pacing and music come from the Strawberry browser ad, which this film recreates for qevora."
+        "Designed and built qu crew, a research app that runs in the browser. You name a topic or drop in your own papers, and a crew of hand-drawn characters finds studies in six open databases and reads them side by side.",
+        "Every answer keeps the exact sentence it came from. If a quote isn’t word for word in the paper, the answer waits for you to check it. The checked answers can then become slides you can edit.",
+        "It’s the browser version of the crew in <a href=\"projects/qevora-studio.html\">qevora Studio</a>."
       ],
       "stack": [
-        "Creative Direction",
+        "Product Design",
         "Character Design",
         "Motion Design",
-        "Storyboarding",
-        "Product Marketing"
+        "JavaScript"
       ],
-      "links": [],
+      "links": [
+        [
+          "Try qu crew",
+          "https://qevora.dev/crew/"
+        ]
+      ],
       "images": [
         {
-          "src": "assets/creative/crew-trailer.webp",
-          "alt": "qu crew trailer, 90 seconds",
-          "w": 1920,
-          "h": 1080,
-          "video": "assets/creative/crew-trailer.mp4",
-          "sound": true
+          "src": "assets/creative/qu-crew.webp",
+          "alt": "The qu crew start page: seven hand-drawn characters above the question “What are you working on?” and a search box",
+          "w": 2000,
+          "h": 1095
         }
       ],
-      "credits": [
-        "Music and sound effects: from the Strawberry browser ad. They belong to their owners and are not my work."
-      ],
-      "aspect": "16 / 9"
+      "aspect": "2000 / 1095"
     },
     {
       "slug": "pixel-trailer",
