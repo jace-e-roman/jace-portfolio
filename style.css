@@ -56,8 +56,8 @@ h1 { font-size: 18px; line-height: 1.4; }
 
 /* Index */
 .index { padding-top: 61px; }
-.bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 52px; font-size: 16px; }
-.bar h2 { font-size: 15px; font-weight: 400; letter-spacing: .07em; color: var(--muted); }
+.bar { position: relative; display: flex; justify-content: flex-end; align-items: center; margin-bottom: 52px; font-size: 16px; }
+.bar h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } /* not shown, only read aloud by screen readers */
 .tabs { position: relative; display: flex; gap: 18px; }
 .tabs button { padding: 4px 0 6px; transition: color .25s; }
 .tabs button:hover, .tabs [aria-pressed="true"] { color: var(--text); }
@@ -172,7 +172,7 @@ h1 { font-size: 18px; line-height: 1.4; }
   .study { margin-bottom: 0; white-space: normal; text-wrap: balance; }
   .wrap { padding-inline: 20px; } .intro { padding-top: 72px; } .top { margin-bottom: 48px; } .ilinks { margin-top: 48px; } .index { padding-top: 120px; }
   .sound { top: 8px; right: 8px; min-height: 40px; padding: 0 12px; font-size: 14px; }
-  .bar { margin-bottom: 28px; font-size: clamp(12.5px, 4vw, 16px); } .bar h2 { display: none; } .tabs { gap: clamp(10px, 3.4vw, 18px); white-space: nowrap; }
+  .bar { margin-bottom: 28px; font-size: clamp(12.5px, 4vw, 16px); justify-content: flex-start; } .tabs { gap: clamp(10px, 3.4vw, 18px); white-space: nowrap; }
   #feed { grid-template-columns: 1fr; } .shots { gap: 14px; } .shots.wide, .shots.trio { grid-template-columns: 1fr; } .detail h1 { font-size: 24px; } .cap { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
