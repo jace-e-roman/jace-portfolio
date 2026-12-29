@@ -110,10 +110,11 @@ page({
   schema: `<script type="application/ld+json">\n${read('src/schema.json')}</script>\n`,
   body: `<main class="home">
 <section class="intro">
-<header class="top rise"><div><h1>Hi, I’m Jace</h1><p class="role">Software Engineer &amp; Researcher</p><p class="role study">Health Professions Major , Applied Ai Minor @TempleUni</p></div></header>
+<header class="top rise"><div><h1>Hi, I’m Jace</h1><p class="role">Software Engineer &amp; Researcher</p><p class="role study">Health Professions Major, Applied Ai Minor @TempleUni</p></div></header>
 <p class="rise">Research, code, row. Repeat.</p>
 <p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora.svg" alt="">qevora</a> and <a class="brand" href="https://atomoly.qevora.dev" target="_blank" rel="noopener"><img src="assets/atomoly.svg" alt="">atomoly</a>. Previous intern at both <a class="brand" href="https://www.seas.upenn.edu" target="_blank" rel="noopener"><img src="assets/icons/upenn-shield.png" alt="">UPenn Engineering</a> and <a class="brand" href="https://www.templehealth.org" target="_blank" rel="noopener"><img src="assets/icons/templehealth.png" alt="">Temple Hospital</a>.</p>
 <p class="rise">I’m looking for software engineering internships and entry-level roles, plus health care shadowing in any specialty, including administration.</p>
+<p class="rise">I learned Ai by trial and error, building real software with it until I knew what it does well and where it fails. Most people use it to get answers. I use it to design, build, test and ship working products.</p>
 <div class="ilinks rise"><a class="ilink" href="about.html"><span class="swap">${ICON.star}${ICON.right}</span>learn a little bit about me (experience)</a>
 ${SOCIAL.map(social).join('\n')}
 ${email('jace.roman@temple.edu')}
@@ -161,7 +162,7 @@ page({
 <header class="top rise"><a class="back" href="index.html">${ICON.left}Index</a></header>
 <h1 class="rise">A little bit about me</h1>
 <p class="role rise">Software engineer, computational researcher and rowing athlete</p>
-<p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora.svg" alt="">qevora</a>, where I’m building qevora Studio, a native macOS research app that brings sources, AI agents, code and writing into one workspace.</p>
+<p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora.svg" alt="">qevora</a>, where I’m building qevora Studio, a native macOS research app that brings sources, Ai agents, code and writing into one workspace.</p>
 <p class="rise">I’m a software engineer and medicine undergrad at <a href="https://temple.edu" target="_blank" rel="noopener">Temple University</a>. I built <a href="projects/hemodyn-ai-v2.html">HemoDyn</a>, a physics-guided machine learning framework for early prediction of hemodynamic changes across progressive arterial stenosis.</p>
 <p class="rise">I’ve shadowed radiation oncology at <a href="https://www.templehealth.org" target="_blank" rel="noopener">Temple Hospital</a> and spent my most recent summer at <a href="https://www.seas.upenn.edu/" target="_blank" rel="noopener">UPenn Engineering &amp; Applied Sciences</a>.</p>
 <h2 class="rise">Outside of work</h2>

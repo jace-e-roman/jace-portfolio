@@ -117,7 +117,7 @@
         ]
       },
       "paras": [
-        "Designed and developed a native macOS research studio for <a href=\"https://qevora.dev\" target=\"_blank\" rel=\"noopener\">qevora</a> that brings sources, AI agents, computation, and academic writing into one workspace. Any agent plugs in — Claude, GPT, Gemini, local models, or command-line agents — with API keys held in the macOS Keychain and requests sent only to the provider they belong to.",
+        "Designed and developed a native macOS research studio for <a href=\"https://qevora.dev\" target=\"_blank\" rel=\"noopener\">qevora</a> that brings sources, Ai agents, computation, and academic writing into one workspace. Any agent plugs in — Claude, GPT, Gemini, local models, or command-line agents — with API keys held in the macOS Keychain and requests sent only to the provider they belong to.",
         "Built a document reader that extracts text from PDFs and scanned pages on-device with Apple Vision OCR, a persistent Python notebook with inline plots and a live variables panel, a literature table that extracts methods and findings across a library, and Crossref-verified citations in APA, IEEE, Vancouver, MLA, and BibTeX.",
         "Hardened agent-run and notebook code inside a macOS sandbox that permits writes only within the project folder, defending against prompt injection carried in untrusted documents."
       ],
@@ -125,7 +125,7 @@
         "Swift",
         "SwiftUI",
         "macOS Development",
-        "Applied AI / LLM Integration",
+        "Applied Ai / LLM Integration",
         "Streaming APIs (SSE)",
         "OAuth 2.0 with PKCE",
         "Keychain Services",
@@ -178,7 +178,7 @@
       "title": "AEGIS: Wartime Reliability and Assurance of Autonomous AI Agents Under Incomplete, Contradictory, and Time-Varying Operational Data",
       "short": "AEGIS",
       "kind": "research",
-      "tag": "AI agents",
+      "tag": "Ai agents",
       "art": {
         "type": "sheets",
         "imgs": [
@@ -188,10 +188,10 @@
         ]
       },
       "paras": [
-        "AEGIS (Adaptive Evidence-Grounded Intelligence Systems) tests how AI agents verify incomplete, conflicting, or changing records. Across 200 held-out synthetic, noncombat scenarios, structured evidence raised overall correctness from 40.5% to 67.0%."
+        "AEGIS (Adaptive Evidence-Grounded Intelligence Systems) tests how Ai agents verify incomplete, conflicting, or changing records. Across 200 held-out synthetic, noncombat scenarios, structured evidence raised overall correctness from 40.5% to 67.0%."
       ],
       "stack": [
-        "AI Agent Evaluation",
+        "Ai Agent Evaluation",
         "Evidence Provenance",
         "Selective Abstention"
       ],
@@ -633,7 +633,7 @@
       "title": "Semantic and Predictive Compression with Small Language Models for Low-Bandwidth Tactical Communications",
       "short": "Tactical SLM Comms",
       "kind": "research",
-      "tag": "Edge AI",
+      "tag": "Edge Ai",
       "art": {
         "type": "sheets",
         "imgs": [
@@ -2478,8 +2478,8 @@
       "icon": "assets/qevora.svg",
       "org": "qevora",
       "dates": "2026-",
-      "role": "Founder, Software Developer & Applied AI",
-      "text": "Building qevora Studio, a native macOS research app that combines sources, AI agents, code, and writing in one workspace."
+      "role": "Founder, Software Developer & Applied Ai",
+      "text": "Building qevora Studio, a native macOS research app that combines sources, Ai agents, code, and writing in one workspace."
     },
     {
       "icon": "assets/icons/mayoclinic.png",
@@ -2500,14 +2500,14 @@
       "org": "University of Pennsylvania",
       "dates": "2026 (3 months)",
       "role": "Engineering Academy Youth Leader",
-      "text": "Mentored international students exploring engineering, biotechnology, nanotechnology, and AI-driven medical innovations through Penn Engineering's summer academy."
+      "text": "Mentored international students exploring engineering, biotechnology, nanotechnology, and Ai-driven medical innovations through Penn Engineering's summer academy."
     },
     {
       "icon": "assets/icons/target.png",
       "org": "Target",
       "dates": "2021-2026 (5 years)",
       "role": "Tech / General Merch",
-      "text": "Supported retail operations, customer engagement, and inventory workflows while leveraging AI-powered tools to improve operational efficiency."
+      "text": "Supported retail operations, customer engagement, and inventory workflows while leveraging Ai-powered tools to improve operational efficiency."
     },
     {
       "icon": "assets/black-sheep.png",
