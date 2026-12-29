@@ -41,7 +41,14 @@ const ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 const social = ([label, url, icon]) => `<a class="ilink" href="${url}"${ext(url)}><span class="swap">${ICON[icon]}${ICON.arrow}</span><span class="label">${label}</span></a>`;
 const email = a => `<button class="ilink" type="button" data-copy="${a}"><span class="swap">${ICON.mail}${ICON.copy}</span><span class="copy-label">${a}</span></button>`;
 
-function page({ path, title, desc, body, cls = '', schema = '' }) {
+// Search tags for a page about one paper: Google Scholar's citation tags, plus the same facts as JSON-LD.
+const PERSON = 'https://qevora.dev/about/#jace-e-roman';
+const paperHead = (p, i) => [['title', p.title], ['author', 'Roman, Jace E.'], ['author_institution', 'Temple University'], ['author_orcid', '0009-0005-9268-2049'], ['publication_date', p.date.replaceAll('-', '/')], ...(p.doi ? [['doi', p.doi]] : []), ['pdf_url', SITE + p.pdf], ['language', 'en']]
+  .map(([k, t]) => `<meta name="citation_${k}" content="${esc(t)}">\n`).join('')
+  + `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'ScholarlyArticle', '@id': p.doi ? `https://doi.org/${p.doi}` : `https://qevora.dev/assets/papers/${p.pdf.split('/').pop()}#article`, headline: p.title, name: p.title, abstract: strip(i.paras.join(' ')), author: { '@type': 'Person', '@id': PERSON, name: 'Jace E. Roman', url: 'https://qevora.dev/about/' }, datePublished: p.date, inLanguage: 'en', url: `${SITE}projects/${i.slug}.html`, encoding: { '@type': 'MediaObject', contentUrl: SITE + p.pdf, encodingFormat: 'application/pdf' }, ...(p.doi ? { sameAs: `https://doi.org/${p.doi}` } : {}) }).replace(/</g, '\\u003c')}</script>\n`;
+
+// Link preview pictures come from src/og.cjs. Run it after adding or renaming a project.
+function page({ path, title, desc, body, cls = '', schema = '', og = 'home' }) {
   const up = path.includes('/') ? '../' : '';
   const canonical = SITE + (path === 'index.html' ? '' : path);
   // Links and images in content are written from the site root.
@@ -58,6 +65,11 @@ function page({ path, title, desc, body, cls = '', schema = '' }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}">
+<meta property="og:image" content="${SITE}assets/og/${og}.jpg?v=${createHash('sha1').update(readFileSync(new URL(`assets/og/${og}.jpg`, root))).digest('hex').slice(0, 8)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(title)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f3f6fe">
 ${schema}<script>(()=>{document.documentElement.classList.add('js')${path === 'index.html' ? ";const to={'#work':'about.html#experience','#contact':'about.html#contact','#about':'about.html'}[location.hash];if(to)location.replace(to)" : ''}})()</script>
 <link rel="icon" type="image/png" sizes="32x32" href="${up}favicon-32x32.png?v=${v('favicon-32x32.png')}">
@@ -123,7 +135,7 @@ items.forEach((i, n) => {
   const shots = i.images.map((m, k) => m.video ? `<div class="shot player"><video src="${m.video}" poster="${m.src}" width="${m.w}" height="${m.h}" controls autoplay muted loop playsinline aria-label="${esc(m.alt)}"></video>${m.sound ? `<button class="sound" type="button" aria-pressed="false" hidden>${ICON.mute}${ICON.sound}<span>Sound off</span></button>` : ''}</div>` : `<a class="shot" href="${m.src}" data-zoom><img src="${m.src}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" decoding="async"${k > 1 ? ' loading="lazy"' : ''}></a>`).join('');
   const what = i.slug === 'hemodyn-ai-v2' ? 'Poster' : 'Pages';
   page({
-    path: `projects/${i.slug}.html`, title: `${name(i)} · Jace E. Roman`, desc: strip(i.paras[0]).slice(0, 180).replace(/\s\S*$/, '…'), cls: 'detail',
+    path: `projects/${i.slug}.html`, title: `${name(i)} · Jace E. Roman`, desc: strip(i.paras[0]).slice(0, 180).replace(/\s\S*$/, '…'), cls: 'detail', og: i.slug, schema: i.paper ? paperHead(i.paper, i) : '',
     body: `<main>
 <section class="intro">
 <header class="top rise"><a class="back" href="index.html#${paper ? 'research' : creative ? 'creative' : 'projects'}">${ICON.left}Index</a></header>

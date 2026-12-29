@@ -26,10 +26,20 @@
       "sameAs": [
         "https://orcid.org/0009-0005-9268-2049",
         "https://scholar.google.com/citations?user=FJ5T8KwAAAAJ",
-        "https://github.com/z5rcnws7bz-eng",
+        "https://www.wikidata.org/wiki/Q142324303",
         "https://www.linkedin.com/in/jace-e-roman-707403344/",
-        "https://x.com/rom3ndev"
-      ]
+        "https://github.com/z5rcnws7bz-eng",
+        "https://x.com/rom3ndev",
+        "https://z5rcnws7bz-eng.github.io/jace-portfolio/"
+      ],
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://qevora.dev/#org",
+        "name": "Qevora Research",
+        "alternateName": "qevora",
+        "url": "https://qevora.dev/"
+      }
     },
     {
       "@type": "ScholarlyArticle",
