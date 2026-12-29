@@ -198,7 +198,7 @@
       "links": [
         [
           "Research code",
-          "https://github.com/z5rcnws7bz-eng/aegis"
+          "https://github.com/jace-e-roman/aegis"
         ],
         [
           "Preprint (Zenodo DOI)",
@@ -407,7 +407,7 @@
         ],
         [
           "Research code",
-          "https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2"
+          "https://github.com/jace-e-roman/HemoDyn-Ai-v2"
         ],
         [
           "Google Scholar",
@@ -544,7 +544,7 @@
       "links": [
         [
           "Research code",
-          "https://github.com/z5rcnws7bz-eng/Ai-Drug-Discovery-ClinTox"
+          "https://github.com/jace-e-roman/Ai-Drug-Discovery-ClinTox"
         ],
         [
           "qevora.drugdev",
@@ -659,7 +659,7 @@
       "links": [
         [
           "Research code and results",
-          "https://github.com/z5rcnws7bz-eng/tactical-slm-comms"
+          "https://github.com/jace-e-roman/tactical-slm-comms"
         ],
         [
           "qevora.defense",
@@ -741,7 +741,7 @@
       "links": [
         [
           "Research code and results",
-          "https://github.com/z5rcnws7bz-eng/human-epistemic-ceiling"
+          "https://github.com/jace-e-roman/human-epistemic-ceiling"
         ],
         [
           "qevora.machine-learning",
@@ -823,7 +823,7 @@
       "links": [
         [
           "Research code",
-          "https://github.com/z5rcnws7bz-eng/cognitive-sovereignty-research"
+          "https://github.com/jace-e-roman/cognitive-sovereignty-research"
         ],
         [
           "qevora.behavior",
@@ -977,7 +977,7 @@
       "links": [
         [
           "Proofs and code",
-          "https://github.com/z5rcnws7bz-eng/axioma"
+          "https://github.com/jace-e-roman/axioma"
         ]
       ],
       "images": [
@@ -1285,7 +1285,7 @@
       "links": [
         [
           "Research code",
-          "https://github.com/z5rcnws7bz-eng/HemoDyn-Ai-v2/blob/main/README.md"
+          "https://github.com/jace-e-roman/HemoDyn-Ai-v2/blob/main/README.md"
         ]
       ],
       "images": [
@@ -1402,12 +1402,7 @@
         "System Debugging",
         "Software Testing &amp; Validation"
       ],
-      "links": [
-        [
-          "Project repository",
-          "https://github.com/z5rcnws7bz-eng/macos-systems-lab"
-        ]
-      ],
+      "links": [],
       "images": [],
       "aspect": "4 / 3"
     },
