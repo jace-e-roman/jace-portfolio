@@ -433,6 +433,103 @@
       }
     },
     {
+      "slug": "veymont-ear-maps",
+      "title": "From Ear Maps to Measured Touch (Redacted): Historical Evidence and a Feasibility Protocol for Nonpenetrating Mechanical Stimulation",
+      "short": "Veymont (Redacted)",
+      "kind": "research",
+      "tag": "Preprint",
+      "art": {
+        "type": "sheets",
+        "imgs": [
+          "assets/research/veymont-ear-maps-redacted/6.webp?v=38929c3c3eb8",
+          "assets/research/veymont-ear-maps-redacted/5.webp?v=38929c3c3eb8",
+          "assets/research/veymont-ear-maps-redacted/1.webp?v=38929c3c3eb8"
+        ]
+      },
+      "paras": [
+        "Traces how the ear was used in medicine from ancient Egypt to modern ear maps, and separates what the old texts record from claims added later. It also compares seven core studies of touch on the ear, and shows that published maps and trials don’t always mean the same spot.",
+        "Sets out how to test Veymont, a concept ear cuff: bench tests of position and force first, then a three-condition crossover study after ethics approval. No device has been built or tested on people, and it is not a medical device. Black bars mark details withheld until the hardware is built."
+      ],
+      "stack": [
+        "Literature review",
+        "Study design",
+        "Crossover protocol",
+        "Heart rate and ECG",
+        "Biostatistics",
+        "R",
+        "LaTeX"
+      ],
+      "links": [
+        [
+          "Veymont on qevora",
+          "https://qevora.dev/veymont/"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/1.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 1 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/2.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 2 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/3.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 3 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/4.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 4 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/5.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 5 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/6.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 6 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/7.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 7 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/8.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 8 of 9",
+          "w": 1120,
+          "h": 1450
+        },
+        {
+          "src": "assets/research/veymont-ear-maps-redacted/9.webp?v=38929c3c3eb8",
+          "alt": "Veymont redacted manuscript, page 9 of 9",
+          "w": 1120,
+          "h": 1450
+        }
+      ],
+      "pdf": "assets/research/veymont-ear-maps-redacted.pdf?v=38929c3c3eb8",
+      "aspect": "1 / 1",
+      "paper": {
+        "title": "From Ear Maps to Measured Touch (Redacted): Historical Evidence and a Feasibility Protocol for Nonpenetrating Mechanical Stimulation",
+        "date": "2026-12-29",
+        "pdf": "assets/research/veymont-ear-maps-redacted.pdf"
+      }
+    },
+    {
       "slug": "philadelphia-bei",
       "title": "Philadelphia BEI",
       "kind": "project",
