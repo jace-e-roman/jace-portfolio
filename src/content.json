@@ -512,9 +512,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/clintox-reliability/3.webp?v=be479a423326",
-          "assets/research/clintox-reliability/2.webp?v=be479a423326",
-          "assets/research/clintox-reliability/1.webp?v=be479a423326"
+          "assets/research/clintox-reliability/3.webp?v=0748cb3b9ad6",
+          "assets/research/clintox-reliability/2.webp?v=0748cb3b9ad6",
+          "assets/research/clintox-reliability/1.webp?v=0748cb3b9ad6"
         ]
       },
       "paras": [
@@ -541,73 +541,73 @@
       ],
       "images": [
         {
-          "src": "assets/research/clintox-reliability/1.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/1.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 1 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/2.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/2.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 2 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/3.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/3.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 3 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/4.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/4.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 4 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/5.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/5.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 5 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/6.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/6.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 6 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/7.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/7.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 7 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/8.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/8.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 8 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/9.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/9.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 9 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/10.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/10.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 10 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/11.webp?v=be479a423326",
+          "src": "assets/research/clintox-reliability/11.webp?v=0748cb3b9ad6",
           "alt": "ClinTox research manuscript, page 11 of 11",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/clintox-reliability.pdf?v=be479a423326",
+      "pdf": "assets/research/clintox-reliability.pdf?v=0748cb3b9ad6",
       "featured": true,
       "aspect": "1 / 1"
     },
