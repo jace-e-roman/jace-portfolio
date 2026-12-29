@@ -2399,6 +2399,43 @@
       ],
       "aspect": "16 / 9",
       "featured": true
+    },
+    {
+      "slug": "crew-trailer",
+      "title": "qu crew trailer",
+      "kind": "creative",
+      "tag": "Trailer",
+      "art": {
+        "type": "clip",
+        "img": "assets/creative/crew-trailer-card.webp",
+        "video": "assets/creative/crew-trailer-card.mp4"
+      },
+      "paras": [
+        "Directed a 90-second trailer for qu crew, the team of research agents in <a href=\"projects/qevora-studio.html\">qevora Studio</a>. It follows one request, “Read my 40 papers”, from the question to a table of answers that each carry the sentence they came from.",
+        "Each agent has its own face, hair, outfit and way of moving, so the crew reads as a cast. The camera moves, pacing and music come from the Strawberry browser ad, which this film recreates for qevora."
+      ],
+      "stack": [
+        "Creative Direction",
+        "Character Design",
+        "Motion Design",
+        "Storyboarding",
+        "Product Marketing"
+      ],
+      "links": [],
+      "images": [
+        {
+          "src": "assets/creative/crew-trailer.webp",
+          "alt": "qu crew trailer, 90 seconds",
+          "w": 1920,
+          "h": 1080,
+          "video": "assets/creative/crew-trailer.mp4",
+          "sound": true
+        }
+      ],
+      "credits": [
+        "Music and sound effects: from the Strawberry browser ad. They belong to their owners and are not my work."
+      ],
+      "aspect": "16 / 9"
     }
   ],
   "experience": [
