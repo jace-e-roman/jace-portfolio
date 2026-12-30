@@ -2823,7 +2823,7 @@
         "name": "GitHub commit graph",
         "pieces": [
           {
-            "img": "assets/items/commits.svg",
+            "img": "assets/items/commits.svg?v=2",
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
