@@ -2917,11 +2917,11 @@
         ]
       },
       {
-        "name": "COROS PACE 4, white, neon green nylon band",
+        "name": "COROS PACE 4, white nylon band",
         "onPhone": 11,
         "pieces": [
           {
-            "img": "assets/items/coros-pace-4.webp",
+            "img": "assets/items/coros-pace-4.webp?v=2",
             "w": 640,
             "h": 890,
             "wide": [1092, 610, 128],
