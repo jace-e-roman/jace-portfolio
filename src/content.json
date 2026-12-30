@@ -2647,7 +2647,7 @@
     "note": [
       "December 2026.",
       "Personal collection.",
-      "21 Objects."
+      "22 Objects."
     ],
     "items": [
       {
@@ -2757,7 +2757,7 @@
       },
       {
         "name": "DJI Mic Mini",
-        "onPhone": 11,
+        "onPhone": 12,
         "pieces": [
           {
             "img": "assets/items/mic-1.png",
@@ -2778,7 +2778,7 @@
       },
       {
         "name": "AirPods Pro",
-        "onPhone": 12,
+        "onPhone": 13,
         "pieces": [
           {
             "img": "assets/items/airpods.png",
@@ -2792,7 +2792,7 @@
       },
       {
         "name": "Obsidian",
-        "onPhone": 14,
+        "onPhone": 15,
         "pieces": [
           {
             "img": "assets/items/obsidian.png",
@@ -2806,7 +2806,7 @@
       },
       {
         "name": "T3 Code",
-        "onPhone": 13,
+        "onPhone": 14,
         "pieces": [
           {
             "img": "assets/items/t3.png",
@@ -2820,7 +2820,7 @@
       },
       {
         "name": "UGREEN 240W USB-C cable",
-        "onPhone": 15,
+        "onPhone": 16,
         "pieces": [
           {
             "img": "assets/items/ugreen.png",
@@ -2854,15 +2854,15 @@
             "img": "assets/items/fitbit.png",
             "w": 440,
             "h": 566,
-            "wide": [1058, 416, 195],
-            "phone": [360, 1411, 190],
+            "wide": [1096, 422, 108],
+            "phone": [296, 1430, 124],
             "num": "top:82%"
           }
         ]
       },
       {
         "name": "“A mí, plín”, Spanish for “it’s all the same to me”",
-        "onPhone": 16,
+        "onPhone": 17,
         "pieces": [
           {
             "img": "assets/items/a-mi-plin.svg",
@@ -2904,7 +2904,7 @@
       },
       {
         "name": "Apple Pencil (USB-C)",
-        "onPhone": 19,
+        "onPhone": 20,
         "pieces": [
           {
             "img": "assets/items/apple-pencil.png?v=2",
@@ -2917,8 +2917,22 @@
         ]
       },
       {
+        "name": "COROS PACE 4, white, neon green nylon band",
+        "onPhone": 11,
+        "pieces": [
+          {
+            "img": "assets/items/coros-pace-4.webp",
+            "w": 640,
+            "h": 890,
+            "wide": [1080, 578, 146],
+            "phone": [430, 1508, 178],
+            "num": "top:89%"
+          }
+        ]
+      },
+      {
         "name": "Claude Code",
-        "onPhone": 17,
+        "onPhone": 18,
         "pieces": [
           {
             "img": "assets/items/claude-code.svg",
@@ -2932,7 +2946,7 @@
       },
       {
         "name": "Defense Tech paper",
-        "onPhone": 18,
+        "onPhone": 19,
         "pieces": [
           {
             "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff",
@@ -2948,7 +2962,7 @@
       },
       {
         "name": "GitHub commit graph",
-        "onPhone": 20,
+        "onPhone": 21,
         "pieces": [
           {
             "img": "assets/items/commits.svg?v=2",
@@ -2962,7 +2976,7 @@
       },
       {
         "name": "Rowing Oar",
-        "onPhone": 21,
+        "onPhone": 22,
         "pieces": [
           {
             "img": "assets/items/oar.png",
