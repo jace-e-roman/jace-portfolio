@@ -2641,7 +2641,7 @@
     "note": [
       "December 2026.",
       "Personal collection.",
-      "16 Objects."
+      "17 Objects."
     ],
     "items": [
       {
@@ -2796,7 +2796,7 @@
         ]
       },
       {
-        "name": "UGREEN 240W USB-C cable with mini screen, black braided",
+        "name": "UGREEN 240W USB-C cable",
         "pieces": [
           {
             "img": "assets/items/ugreen.png",
@@ -2814,43 +2814,48 @@
             "img": "assets/items/obsidian.png",
             "w": 620,
             "h": 800,
-            "wide": [1300, 640, 190],
+            "wide": [1300, 625, 190],
             "phone": [30, 2030, 190]
           }
         ]
       },
       {
-        "name": "GitHub commits, 2026",
+        "name": "GitHub commit graph, illustrated",
         "pieces": [
           {
             "img": "assets/items/commits.svg",
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
-            "phone": [0, 2510, 1000]
+            "phone": [0, 2555, 1000]
           }
         ]
       },
       {
-        "name": "Temple University oar",
+        "name": "Concept2 sweep oar, Temple University",
         "pieces": [
           {
             "img": "assets/items/oar.png",
-            "w": 3195,
-            "h": 276,
-            "wide": [0, 1040, 2000],
-            "phone": [0, 2715, 1000]
+            "w": 2600,
+            "h": 211,
+            "wide": [0, 1005, 2000],
+            "phone": [0, 2755, 1000],
+            "num": "top:62%"
+          }
+        ]
+      },
+      {
+        "name": "“A mí, plín”, Spanish for “it’s all the same to me”",
+        "pieces": [
+          {
+            "img": "assets/items/a-mi-plin.svg",
+            "w": 614,
+            "h": 122,
+            "wide": [1545, 582, 455],
+            "phone": [180, 2345, 640]
           }
         ]
       }
-    ],
-    "quote": {
-      "img": "assets/items/a-mi-plin.svg",
-      "alt": "“A mí, plín”",
-      "w": 614,
-      "h": 122,
-      "wide": [1545, 712, 455],
-      "phone": [180, 2345, 640]
-    }
+    ]
   }
 }
