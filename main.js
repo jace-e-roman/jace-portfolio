@@ -61,7 +61,7 @@ $$('.rise').forEach((e, i) => e.style.setProperty('--d', Math.min(i, 12)));
 // ── Index: tabs filter the cards, which are laid out in two columns ─────────
 const feed = $('#feed');
 if (feed) {
-  const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px), (min-width: 1040px) and (max-width: 1239px)'), beside = matchMedia('(min-width: 1040px)'); // one column of cards on phones, and where the intro takes the left side of a small laptop
+  const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px)'); // one column of cards on phones
   const cols = [0, 1].map(() => Object.assign(document.createElement('div'), { className: 'col' }));
   const show = { featured: c => 'featured' in c.dataset, projects: c => c.dataset.kind === 'project', research: c => c.dataset.kind === 'research', creative: c => c.dataset.kind === 'creative', items: () => false }, kit = $('.kit', feed); // items: the flat lay, not cards
   // Short silent previews play only while their card is on screen, and stay still for reduced motion.
@@ -83,7 +83,7 @@ if (feed) {
   function pick(name, animate = true) {
     const swap = tab !== name && (tab === 'items' || name === 'items'); tab = name; tabs.forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); under(); lay(animate);
     if (!swap || !animate) return; // Items takes the whole page, so start at its top, and come back to the tabs
-    const sec = $('.index'); scrollTo({ top: tab === 'items' || beside.matches ? 0 : sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' });
+    const sec = $('.index'); scrollTo({ top: tab === 'items' ? 0 : sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' });
   }
   const fromHash = () => show[location.hash.slice(1)] ? location.hash.slice(1) : null;
   tabs.forEach(b => b.addEventListener('click', () => { if (b.dataset.tab === tab) return; pick(b.dataset.tab); history.replaceState(history.state, '', '#' + tab); }));
@@ -91,7 +91,7 @@ if (feed) {
   addEventListener('hashchange', () => { const t = fromHash(); if (t && t !== tab) pick(t); }, { signal });
   narrow.addEventListener('change', () => { lay(); under(); }, { signal }); addEventListener('resize', under, { signal }); document.fonts?.ready.then(under);
   pick(fromHash() || tab, false);
-  if (fromHash() && !beside.matches && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
+  if (fromHash() && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
     const sec = $('.index'), jump = () => { scrollTo({ top: sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' }); at = scrollY; }; let at;
     jump(); addEventListener('load', () => { if (Math.abs(scrollY - at) < 2) jump(); }, { once: true, signal });
   }
