@@ -2581,6 +2581,13 @@
     {
       "icon": "assets/icons/templehealth.png",
       "org": "Temple University Hospital",
+      "dates": "Aug - Sep 2026",
+      "role": "Orthopedic Surgery Shadowing Intern",
+      "text": "Shadowed Dr. J. Milo Sewards, Chair of Orthopaedic Surgery and Sports Medicine, in the operating room and outpatient clinic. Observed arthroscopic and open reconstructive knee surgeries, including procedures on collegiate and high-performance athletes, and how operating room teams coordinate patient care."
+    },
+    {
+      "icon": "assets/icons/templehealth.png",
+      "org": "Temple University Hospital",
       "dates": "2026 (1 month)",
       "role": "Radiation Oncology Shadowing Intern",
       "text": "Gained clinical experience in radiation oncology, observing radiation therapy procedures, cancer treatment planning, and multidisciplinary healthcare workflows."
@@ -2626,6 +2633,13 @@
       "dates": "2026-",
       "role": "Vice President",
       "text": "Led community cleanup initiatives and coordinated volunteer efforts to improve environmental conditions across Philadelphia neighborhoods."
+    },
+    {
+      "icon": "assets/icons/rowan-virtua.png",
+      "org": "Rowan-Virtua School of Osteopathic Medicine",
+      "dates": "2022",
+      "role": "Health Careers Opportunity Program (HCOP) Scholar",
+      "text": "Completed a premedical enrichment program in high school, earning a $2,000 merit scholarship. Observed a live open-heart surgery, took part in clinical rotations in surgery and physical therapy, learned about federal agencies including the DEA and FBI, and researched Philadelphia’s fentanyl crisis independently."
     }
   ],
   "kit": {
