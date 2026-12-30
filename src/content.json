@@ -2865,7 +2865,8 @@
             "h": 1450,
             "wide": [1832, 508, 168],
             "phone": [800, 2302, 200],
-            "paper": true
+            "paper": true,
+            "link": "projects/aegis.html"
           }
         ]
       }
