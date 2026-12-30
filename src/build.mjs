@@ -31,6 +31,7 @@ const ICON = {
   pin: I('<path d="M14.600 2.600 21.400 9.400l-1.700 1.200-1.400-.3-3.500 3.500.2 3.600-1.500 1.500-4-4L4.800 19.600l-.9-.9 4.700-4.700-4-4 1.500-1.500 3.600.2 3.500-3.500-.3-1.400 1.700-1.200Z"/>'),
 };
 const SOCIAL = [
+  ['qevora.news', 'https://jace-e-roman.github.io/', 'paper'],
   ['linkedin.com/in/jace-e-roman-707403344', 'https://www.linkedin.com/in/jace-e-roman-707403344/', 'linkedin'],
   ['github.com/jace-e-roman', 'https://github.com/jace-e-roman', 'github'],
   ['x.com/rom3ndev', 'https://x.com/rom3ndev', 'x'],
