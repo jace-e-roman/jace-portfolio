@@ -114,7 +114,7 @@ const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured 
 const flat = [['wide', ''], ['phone', 'p']];
 const tall = k => Math.max(...kit.items.flatMap(i => i.pieces.map(p => p[k][1] + p[k][2] * p.h / p.w))).toFixed(0);
 const num = n => `<b class="num"><span>${n + 1}</span></b>`;
-const piece = (p, i, n, first) => `<span class="it" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</span>`;
+const piece = (p, i, n, first) => `<span class="it${p.paper ? ' paper' : ''}" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</span>`;
 const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption><p>${kit.intro} ${kit.items.map((i, n) => `<span class="nm">${esc(`${i.name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p><p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
 
 // Every section has its own page, linked from the bar at the top. The home page is only the intro.
@@ -123,7 +123,7 @@ const SECTIONS = [
   ['creative', 'Creative direction', 'Films, posters and marks, mostly for qevora and atomoly.', i => i.kind === 'creative'],
   ['projects', 'Projects', 'Things I have built, in software and in hardware.', i => i.kind === 'project'],
   ['research', 'Research', 'Papers and posters, each with its pages.', i => i.kind === 'research'],
-  ['items', 'My life', 'My life.'],
+  ['items', 'My life outside work', 'My life outside work.'],
 ];
 
 // The page's voice: words that arrive one by one, phrases that end in a picture, and the bar at the bottom.
@@ -155,7 +155,7 @@ ${top(HI)}
 ${PHRASES.map((p, n) => say(p, n + HI.split(' ').length + 1)).join('\n')}
 </nav>
 </section>
-<section class="things later" aria-label="My life">
+<section class="things later" aria-label="My life outside work">
 <div class="talk"><h2>${words(SECTIONS.at(-1)[2].replace(/\.$/, ''))}</h2></div>
 <div class="wrap index"><div id="feed">${flatlay}</div></div>
 </section>

@@ -2641,7 +2641,7 @@
     "note": [
       "December 2026.",
       "Personal collection.",
-      "17 Objects."
+      "18 Objects."
     ],
     "items": [
       {
@@ -2827,7 +2827,7 @@
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
-            "phone": [0, 2520, 1000]
+            "phone": [0, 2690, 1000]
           }
         ]
       },
@@ -2839,7 +2839,7 @@
             "w": 2600,
             "h": 211,
             "wide": [0, 1005, 2000],
-            "phone": [0, 2720, 1000],
+            "phone": [0, 2890, 1000],
             "num": "top:62%"
           }
         ]
@@ -2853,6 +2853,19 @@
             "h": 122,
             "wide": [1520, 552, 290],
             "phone": [330, 2354, 400]
+          }
+        ]
+      },
+      {
+        "name": "AEGIS paper",
+        "pieces": [
+          {
+            "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff",
+            "w": 1120,
+            "h": 1450,
+            "wide": [1832, 552, 168],
+            "phone": [800, 2354, 200],
+            "paper": true
           }
         ]
       }
