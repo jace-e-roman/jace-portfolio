@@ -2748,14 +2748,14 @@
         ]
       },
       {
-        "name": "AULA S75 Pro, purple on white",
+        "name": "Apple Magic Keyboard (USB-C)",
         "pieces": [
           {
-            "img": "assets/items/keyboard.png",
-            "w": 1200,
-            "h": 529,
-            "wide": [409, 442, 640],
-            "phone": [0, 511, 622]
+            "img": "assets/items/magic-keyboard.png",
+            "w": 1400,
+            "h": 577,
+            "wide": [409, 446, 640],
+            "phone": [0, 516, 622]
           }
         ]
       },
