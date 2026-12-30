@@ -60,7 +60,7 @@ main { padding-bottom: 7.2em; } .foot { z-index: 0; }
 .kit figcaption { font: 400 clamp(20px, 2.1cqw, 38px)/1.3 var(--serif); letter-spacing: -.03em; } .kit i { font-style: normal; } .kit .nm { color: var(--accent); } .kit .note { font-feature-settings: normal; }
 .paper img { border-radius: 2px; box-shadow: 0 0 0 1px #0000000f, 0 3px 8px #0000000d, 0 8px 22px #00000017; }
 .paper img { transition: transform .45s var(--back), box-shadow .3s; } a.it:hover { text-decoration: none; } a.it:is(:hover, :focus-visible) img { transform: translateY(-3%) rotate(-2deg) scale(1.06); box-shadow: 0 0 0 1px #0000000f, 0 5px 12px #00000012, 0 16px 34px #00000024; } a.it:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
-.flat { --dot: clamp(15px, 1.4cqw, 24px); } .num { background: var(--accent); color: #17110d; } .kit figcaption .num { font-size: .72em; vertical-align: .02em; }
+.flat { --dot: clamp(12px, 1cqw, 19px); } .it .num { margin-top: .2cqw; } .it .num span { font-size: .66em; line-height: 1.5152; } @container (max-width: 760px) { .flat { --dot: clamp(12px, 3.8cqw, 20px); } .it .num { margin-top: .4cqw; } } .num { background: var(--accent); color: #17110d; } .kit figcaption .num { font-size: .72em; vertical-align: .02em; }
 
 /* On the home page the items follow the phrases, and arrive when you scroll to them */
 .things { margin-top: clamp(90px, 17vh, 190px); } .things .talk { padding-top: 0; } .things h2 { max-width: 17.9em; font-size: var(--big); line-height: 1.165; letter-spacing: -.026em; text-wrap: pretty; }
