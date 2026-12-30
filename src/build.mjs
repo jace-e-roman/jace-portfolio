@@ -137,7 +137,7 @@ const link = k => SOCIAL.find(s => s[2] === k || s[0] === k)[1];
 const PHRASES = [
   ['Founder of qevora', 'https://qevora.dev/about/', 'qevora'], ['and atomoly', 'https://atomoly.qevora.dev', 'atomoly'],
   ['previous intern @ UPenn Engineering', 'https://www.seas.upenn.edu', 'upenn'], ['&amp;&nbsp;Temple Hospital', 'https://www.templehealth.org', 'temple'],
-  ['the featured work', 'featured.html', 'featured'], ['the creative direction', 'creative.html', 'creative'], ['the projects', 'projects.html', 'projects'], ['the research', 'research.html', 'research'], ['the items I use', 'items.html', 'items'],
+  ['the featured work', 'featured.html', 'featured'], ['the creative direction', 'creative.html', 'creative'], ['the projects', 'projects.html', 'projects'], ['the research', 'research.html', 'research'], ['my life', 'items.html', 'items'],
   ['a little bit about me', 'about.html', 'about'], ['the LinkedIn', link('linkedin'), 'linkedin'], ['the code on GitHub', link('github'), 'github'], ['the citations', link('scholar'), 'googlescholar'],
   ['the qevora.news', link('qevora.news'), 'news'], ['the posts on X', link('x'), 'x'], ['the preprints', link('Zenodo'), 'zenodo'], ['the ORCID', 'https://orcid.org/0009-0005-9268-2049', 'orcid'], ['the Instagram', 'https://www.instagram.com/jacromanoo/', 'instagram'],
 ];
