@@ -2652,6 +2652,7 @@
     "items": [
       {
         "name": "iPad Pro 2020",
+        "onPhone": 6,
         "pieces": [
           {
             "img": "assets/items/ipad.png",
@@ -2665,6 +2666,7 @@
       },
       {
         "name": "MacBook Pro M5, silver",
+        "onPhone": 1,
         "pieces": [
           {
             "img": "assets/items/macbook.png",
@@ -2699,6 +2701,7 @@
       },
       {
         "name": "iPhone 18 Pro Max, blue",
+        "onPhone": 2,
         "pieces": [
           {
             "img": "assets/items/iphone.png",
@@ -2712,6 +2715,7 @@
       },
       {
         "name": "Beats 360, cream",
+        "onPhone": 7,
         "pieces": [
           {
             "img": "assets/items/beats.png?v=2",
@@ -2724,7 +2728,22 @@
         ]
       },
       {
+        "name": "Apple 96W USB-C charger",
+        "onPhone": 8,
+        "pieces": [
+          {
+            "img": "assets/items/charger.png",
+            "w": 520,
+            "h": 533,
+            "wide": [1259, 60, 116],
+            "phone": [730, 1222, 140],
+            "num": "top:101%;left:calc(50% - var(--dot) / 2)"
+          }
+        ]
+      },
+      {
         "name": "Apple woven USB-C cable x2",
+        "onPhone": 9,
         "pieces": [
           {
             "img": "assets/items/cable.png",
@@ -2738,6 +2757,7 @@
       },
       {
         "name": "DJI Mic Mini",
+        "onPhone": 11,
         "pieces": [
           {
             "img": "assets/items/mic-1.png",
@@ -2757,72 +2777,36 @@
         ]
       },
       {
-        "name": "Dolce & Gabbana glasses, spotted brown",
-        "pieces": [
-          {
-            "img": "assets/items/glasses.png",
-            "w": 846,
-            "h": 277,
-            "wide": [0, 497, 400],
-            "phone": [480, 799, 520],
-            "num": "top:79%"
-          }
-        ]
-      },
-      {
-        "name": "Relay Q, blue cap",
-        "pieces": [
-          {
-            "img": "assets/items/relay.png",
-            "w": 900,
-            "h": 278,
-            "wide": [0, 634, 400],
-            "phone": [490, 985, 510],
-            "num": "top:96%"
-          }
-        ]
-      },
-      {
-        "name": "Apple Magic Keyboard (USB-C)",
-        "pieces": [
-          {
-            "img": "assets/items/magic-keyboard.png",
-            "w": 1400,
-            "h": 577,
-            "wide": [409, 446, 640],
-            "phone": [0, 516, 622],
-            "num": "top:100%"
-          }
-        ]
-      },
-      {
-        "name": "Google Fitbit, black band",
-        "pieces": [
-          {
-            "img": "assets/items/fitbit.png",
-            "w": 440,
-            "h": 566,
-            "wide": [1058, 416, 195],
-            "phone": [360, 1411, 190],
-            "num": "top:82%"
-          }
-        ]
-      },
-      {
         "name": "AirPods Pro",
+        "onPhone": 12,
         "pieces": [
           {
             "img": "assets/items/airpods.png",
             "w": 480,
             "h": 365,
-            "wide": [1265, 346, 142],
+            "wide": [1265, 316, 142],
             "phone": [24, 1808, 160],
             "num": "top:99%"
           }
         ]
       },
       {
+        "name": "Obsidian",
+        "onPhone": 14,
+        "pieces": [
+          {
+            "img": "assets/items/obsidian.png",
+            "w": 620,
+            "h": 800,
+            "wide": [1417, 306, 88],
+            "phone": [205, 1868, 150],
+            "num": "top:94%"
+          }
+        ]
+      },
+      {
         "name": "T3 Code",
+        "onPhone": 13,
         "pieces": [
           {
             "img": "assets/items/t3.png",
@@ -2836,6 +2820,7 @@
       },
       {
         "name": "UGREEN 240W USB-C cable",
+        "onPhone": 15,
         "pieces": [
           {
             "img": "assets/items/ugreen.png",
@@ -2848,59 +2833,106 @@
         ]
       },
       {
-        "name": "Obsidian",
+        "name": "Dolce & Gabbana glasses, spotted brown",
+        "onPhone": 4,
         "pieces": [
           {
-            "img": "assets/items/obsidian.png",
-            "w": 620,
-            "h": 800,
-            "wide": [1420, 334, 92],
-            "phone": [205, 1868, 150],
-            "num": "top:94%"
+            "img": "assets/items/glasses.png",
+            "w": 846,
+            "h": 277,
+            "wide": [0, 497, 400],
+            "phone": [480, 799, 520],
+            "num": "top:79%"
           }
         ]
       },
       {
-        "name": "GitHub commit graph",
+        "name": "Google Fitbit, black band",
+        "onPhone": 10,
         "pieces": [
           {
-            "img": "assets/items/commits.svg?v=2",
-            "w": 976,
-            "h": 146,
-            "wide": [0, 800, 1225],
-            "phone": [0, 2642, 1000],
-            "num": "top:85%"
-          }
-        ]
-      },
-      {
-        "name": "Rowing Oar",
-        "pieces": [
-          {
-            "img": "assets/items/oar.png",
-            "w": 2600,
-            "h": 211,
-            "wide": [0, 1005, 2000],
-            "phone": [0, 2842, 1000],
-            "num": "top:50%"
+            "img": "assets/items/fitbit.png",
+            "w": 440,
+            "h": 566,
+            "wide": [1058, 416, 195],
+            "phone": [360, 1411, 190],
+            "num": "top:82%"
           }
         ]
       },
       {
         "name": "“A mí, plín”, Spanish for “it’s all the same to me”",
+        "onPhone": 16,
         "pieces": [
           {
             "img": "assets/items/a-mi-plin.svg",
             "w": 614,
             "h": 122,
-            "wide": [1265, 532, 470],
+            "wide": [1265, 522, 540],
             "phone": [330, 2246, 400],
             "num": "top:80%"
           }
         ]
       },
       {
+        "name": "Relay Q, blue cap",
+        "onPhone": 5,
+        "pieces": [
+          {
+            "img": "assets/items/relay.png",
+            "w": 900,
+            "h": 278,
+            "wide": [0, 634, 400],
+            "phone": [490, 985, 510],
+            "num": "top:96%"
+          }
+        ]
+      },
+      {
+        "name": "Apple Magic Keyboard (USB-C)",
+        "onPhone": 3,
+        "pieces": [
+          {
+            "img": "assets/items/magic-keyboard.png",
+            "w": 1400,
+            "h": 577,
+            "wide": [409, 446, 640],
+            "phone": [0, 516, 622],
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
+        "name": "Apple Pencil (USB-C)",
+        "onPhone": 19,
+        "pieces": [
+          {
+            "img": "assets/items/apple-pencil.png?v=2",
+            "w": 1800,
+            "h": 104,
+            "wide": [549, 732, 360],
+            "phone": [70, 2554, 520],
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
+        "name": "Claude Code",
+        "onPhone": 17,
+        "pieces": [
+          {
+            "img": "assets/items/claude-code.svg",
+            "w": 1563,
+            "h": 270,
+            "wide": [1265, 646, 545],
+            "phone": [70, 2364, 660],
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
         "name": "Defense Tech paper",
+        "onPhone": 18,
         "pieces": [
           {
             "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff",
@@ -2915,41 +2947,30 @@
         ]
       },
       {
-        "name": "Claude Code",
+        "name": "GitHub commit graph",
+        "onPhone": 20,
         "pieces": [
           {
-            "img": "assets/items/claude-code.svg",
-            "w": 1563,
-            "h": 270,
-            "wide": [1265, 646, 545],
-            "phone": [70, 2364, 660],
-            "num": "top:100%"
+            "img": "assets/items/commits.svg?v=2",
+            "w": 976,
+            "h": 146,
+            "wide": [0, 800, 1225],
+            "phone": [0, 2642, 1000],
+            "num": "top:85%"
           }
         ]
       },
       {
-        "name": "Apple Pencil (USB-C)",
+        "name": "Rowing Oar",
+        "onPhone": 21,
         "pieces": [
           {
-            "img": "assets/items/apple-pencil.png?v=2",
-            "w": 1800,
-            "h": 104,
-            "wide": [549, 732, 360],
-            "phone": [70, 2554, 520],
-            "num": "top:100%"
-          }
-        ]
-      },
-      {
-        "name": "Apple 96W USB-C charger",
-        "pieces": [
-          {
-            "img": "assets/items/charger.png",
-            "w": 520,
-            "h": 533,
-            "wide": [1259, 60, 116],
-            "phone": [730, 1222, 140],
-            "num": "top:101%;left:calc(50% - var(--dot) / 2)"
+            "img": "assets/items/oar.png",
+            "w": 2600,
+            "h": 211,
+            "wide": [0, 1005, 2000],
+            "phone": [0, 2842, 1000],
+            "num": "top:50%"
           }
         ]
       }

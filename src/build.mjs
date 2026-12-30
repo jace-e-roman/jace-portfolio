@@ -113,9 +113,11 @@ const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured 
 // The flat lay of everyday things: cut-outs placed by hand, numbered, with the names in the caption below.
 const flat = [['wide', ''], ['phone', 'p']];
 const tall = k => Math.max(...kit.items.flatMap(i => i.pieces.map(p => p[k][1] + p[k][2] * p.h / p.w))).toFixed(0);
-const num = n => `<b class="num"><span>${n + 1}</span></b>`;
-const piece = (p, i, n, first) => `<${p.link ? `a href="${p.link}"` : 'span'} class="it${p.paper ? ' paper' : ''}" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</${p.link ? 'a' : 'span'}>`;
-const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption><p>${kit.intro} ${kit.items.map((i, n) => `<span class="nm">${esc(`${i.name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p><p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
+// Items are listed in reading order for the wide layout. The phone layout is arranged differently, so it has its own numbers (onPhone).
+const num = (w, p = w) => `<b class="num">${w === p ? `<span>${w}</span>` : `<span class="on-w">${w}</span><span class="on-p">${p}</span>`}</b>`;
+const piece = (p, i, n, first) => `<${p.link ? `a href="${p.link}"` : 'span'} class="it${p.paper ? ' paper' : ''}" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n + 1, i.onPhone).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</${p.link ? 'a' : 'span'}>`;
+const names = (list, on) => `<p class="${on}">${kit.intro} ${list.map(([n, name]) => `<span class="nm">${esc(`${name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p>`;
+const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption>${names(kit.items.map((i, n) => [n + 1, i.name]), 'on-w')}${names(kit.items.map(i => [i.onPhone, i.name]).sort((a, b) => a[0] - b[0]), 'on-p')}<p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
 
 // Every section has its own page, linked from the bar at the top. The home page is only the intro.
 const SECTIONS = [

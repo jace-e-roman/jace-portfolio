@@ -179,6 +179,7 @@ h1 { font-size: 18px; line-height: 1.4; }
 .kit figcaption { font: 400 clamp(17px, 1.25cqw, 26px)/1.32 "EB Garamond", Garamond, Georgia, serif; letter-spacing: 0; }
 .kit figcaption p + p { margin-top: .45em; }
 .kit figcaption .num { vertical-align: -.08em; overflow: hidden; }
+.kit .on-p { display: none; } @container (max-width: 760px) { .kit .on-w { display: none; } .kit .on-p { display: block; } }
 .nm { margin-right: .3em; } .nb { white-space: nowrap; } .note i { margin-right: .35em; font-feature-settings: "swsh"; }
 
 /* Entrance */
