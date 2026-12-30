@@ -2714,9 +2714,9 @@
         "name": "Beats 360, cream",
         "pieces": [
           {
-            "img": "assets/items/beats.png",
-            "w": 700,
-            "h": 799,
+            "img": "assets/items/beats.png?v=2",
+            "w": 860,
+            "h": 794,
             "wide": [1151, 0, 332],
             "phone": [600, 1150, 400],
             "num": "top:93%"
