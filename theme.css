@@ -1,0 +1,91 @@
+/* The sentence theme: one big serif sentence, then orange phrases that each end in a little picture.
+   The text fades out above a bar that stays at the bottom. style.css is the live site's stylesheet, untouched. */
+@font-face { font-family: "Hedvig Letters Serif"; src: url("assets/fonts/hedvig-serif.woff2") format("woff2"); font-display: swap; }
+:root {
+  --bg: #fdfdfd; --text: #0d0b0a; --muted: #0d0b0a; --accent: #ff6a00; --tint: #ffb27d; --deep: #c95000; --card: #fbf6f2; --rim: #eee6e0; --line: #0d0b0a; --hair: #0d0b0a1c; --key: #fff;
+  --serif: "Hedvig Letters Serif", "Source Serif 4", Georgia, serif;
+  --big: clamp(34px, 4.55vw, 84px); --say: calc(var(--big) * .985); --body: clamp(20px, 1.55vw, 27px); --edge: 9.3vw; --soft: 0 1px 3px #0000000a, 0 18px 44px #00000014;
+}
+body { font: 400 var(--body)/1.42 var(--serif); letter-spacing: -.01em; }
+h1, h2, h3, strong { font-weight: 400; }
+a:hover { text-decoration: none; }
+.wrap { width: 100%; max-width: none; padding-inline: var(--edge); }
+main { padding-bottom: 7.2em; } .foot { z-index: 0; }
+
+/* The sentence */
+.talk { padding: clamp(24px, 3.3vh, 44px) 3.5vw 0 var(--edge); }
+.home-link { display: inline-block; border-radius: 8px; } .mark { display: block; width: calc(var(--big) * 1.12); height: auto; overflow: visible; }
+.talk h1 { max-width: 17.9em; margin-top: .5em; font-size: var(--big); line-height: 1.165; letter-spacing: -.026em; text-wrap: pretty; }
+.w { display: inline-block; }
+
+/* The phrases */
+.list { max-width: 19.2em; margin-top: .42em; font-size: var(--say); line-height: 1.165; letter-spacing: -.026em; }
+.say { display: inline-block; margin-right: .46em; color: var(--accent); white-space: nowrap; } .say .nb, .say b { font-weight: 400; } .say .nb { white-space: nowrap; }
+.say b { background: linear-gradient(currentColor, currentColor) 0 94% / 0 .045em no-repeat; transition: background-size .45s var(--out); } .say:is(:hover, :focus-visible) b { background-size: 100% .045em; }
+.ico { display: inline-block; width: .92em; height: .92em; margin-left: .16em; vertical-align: -.14em; overflow: visible; transition: transform .45s var(--back); }
+.ico.logo { margin-left: .2em; width: auto; height: .74em; vertical-align: -.07em; border-radius: .06em; } .ico.px { border-radius: 0; } .ico.word { height: .4em; margin-left: .2em; vertical-align: .03em; }
+.tint { fill: var(--tint); transform: translate(1.9px, 1.9px); } .ink { fill: none; stroke: #17110d; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+:is(.say, .btn):is(:hover, :focus-visible) .ico { transform: rotate(-9deg) scale(1.1); }
+.small { max-width: none; margin-top: 1.1em; font-size: clamp(25px, 2.35vw, 42px); line-height: 1.3; letter-spacing: -.03em; }
+
+/* The bar at the bottom, and the white the page fades into. --end goes from 1 to 0 at the end of the page */
+.stay { position: fixed; z-index: 5; inset: auto 0 0; padding: 0 var(--edge) clamp(20px, 3.4vh, 38px); font-size: clamp(22px, 2.75vw, 46px); line-height: 1.2; letter-spacing: -.03em; pointer-events: none; }
+.stay::before { content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: calc(100% + 1vh + 17vh * var(--end, 1)); background: linear-gradient(to top, var(--bg) calc(100% - 17vh * var(--end, 1)), #fdfdfdd0 calc(100% - 11vh * var(--end, 1)), #fdfdfd00); }
+.stay p { white-space: nowrap; } .stay p > * { pointer-events: auto; }
+.btn { display: inline-block; margin-left: .14em; padding: .22em .46em .27em; border-radius: .38em; background: var(--tint); color: #17110d; transition: background-color .25s; } .btn:hover, .btn:focus-visible { background: #ff9a52; }
+.btn .ico { width: .88em; height: .88em; vertical-align: -.12em; } .btn .ico.logo { height: .74em; width: auto; } .btn .tint { fill: #fff; }
+
+/* Arriving: the ball builds itself, then each word and phrase rises out of a blur. Plays when the site is loaded, not when moving between pages */
+.js .mark path { animation: pixel .22s calc(var(--i) * 11ms) both; } @keyframes pixel { from { opacity: 0; } }
+.js .w { animation: word .75s var(--out) calc(260ms + var(--i) * 62ms) both; } .js .front .say { animation: word .75s var(--out) calc(260ms + var(--i) * 72ms) both; } .js .stay p { animation: word .8s var(--out) 1.5s both; }
+@keyframes word { from { opacity: 0; transform: translateY(.3em); filter: blur(5px); } }
+.js.seen :is(.mark path, .w, .stay p), .js.seen .front .say { animation: none; }
+
+/* Work */
+.index { padding-top: clamp(36px, 4.4vw, 80px); }
+#feed, .col { gap: clamp(14px, 1.7vw, 32px); }
+.card > a, .card > a:hover, .card > a:focus-visible, .art { border-radius: 14px; } .card > a { box-shadow: var(--soft); }
+.card > a:hover { outline: 0; box-shadow: 0 2px 5px #0000000d, 0 26px 60px #00000021; } .card > a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.pin, .go { display: none; }
+.cap-row { display: block; padding: .6em 2px .35em; font-size: clamp(16px, 1.3vw, 23px); line-height: 1.2; } .cap-row i { font-style: normal; transition: color .2s; } .card:hover .cap-row i { color: var(--deep); }
+.win { border-width: 3px; border-radius: 9px; } .win img { border-radius: 6px; } .sheet { border-radius: 2px; box-shadow: 0 0 0 1px var(--rim), 0 12px 26px #0000001c; }
+.art-screens .sheet { width: 68%; left: 16%; top: 38%; border-radius: 5px; box-shadow: 0 0 0 1px #ffffff2e, 0 10px 24px #00000040; transition: transform .5s var(--out); }
+.art-screens .sheet:nth-last-child(2) { left: 5%; top: 15%; transform: rotate(-7deg); } .art-screens .sheet:nth-last-child(3) { left: 28%; top: 17%; transform: rotate(8deg); } .art-screens .sheet:nth-last-child(4) { left: 23%; top: 52%; transform: rotate(5deg); }
+.art-screens:not(:has(.sheet:nth-child(4))) .sheet { margin-top: 7%; }
+.card a:hover .art-screens .sheet:nth-last-child(1) { transform: translateY(-3%); } .card a:hover .art-screens .sheet:nth-last-child(2) { transform: rotate(-10deg) translate(-3%, -5%); } .card a:hover .art-screens .sheet:nth-last-child(3) { transform: rotate(11deg) translate(4%, -5%); } .card a:hover .art-screens .sheet:nth-last-child(4) { transform: rotate(8deg) translate(4%, 6%); }
+:is(.more, .small) .say { white-space: normal; }
+.more { padding-inline: var(--edge); margin-top: clamp(56px, 6.5vw, 120px); max-width: none; }
+
+/* Items */
+.kit figcaption { font: 400 clamp(20px, 2.1cqw, 38px)/1.3 var(--serif); letter-spacing: -.03em; } .kit i { font-style: normal; } .kit .nm { color: var(--accent); } .kit .note { font-feature-settings: normal; }
+.flat { --dot: clamp(15px, 1.4cqw, 24px); } .num { background: var(--accent); color: #17110d; } .kit figcaption .num { font-size: .72em; vertical-align: .02em; }
+
+/* On the home page the items follow the phrases, and arrive when you scroll to them */
+.things { margin-top: clamp(90px, 17vh, 190px); } .things .talk { padding-top: 0; } .things h2 { max-width: 17.9em; font-size: var(--big); line-height: 1.165; letter-spacing: -.026em; text-wrap: pretty; }
+.js:not(.seen) .later .it { animation: word .8s var(--out) calc(200ms + var(--n) * 55ms) both; } .js:not(.seen) .later figcaption { animation: word .8s var(--out) .5s both; }
+.js:not(.seen) .later:not(.in) :is(.w, .it, figcaption) { animation-play-state: paused; }
+
+/* Projects and About */
+.talk > p, .talk dl, .talk ol { max-width: 33em; } .talk > p { margin-top: .9em; } .talk > .role { max-width: 26em; margin-top: .3em; color: var(--accent); font-size: clamp(25px, 2.35vw, 42px); line-height: 1.2; letter-spacing: -.03em; }
+.detail .talk h2 { margin-top: 1.7em; color: var(--text); font-size: clamp(28px, 3vw, 54px); line-height: 1.15; letter-spacing: -.035em; scroll-margin-top: 1em; } .detail .talk h1 { font-size: var(--big); line-height: 1.165; letter-spacing: -.035em; }
+.talk > p a:not(.say) { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: .07em; text-underline-offset: .16em; } .talk > p a:hover { text-decoration-thickness: .13em; }
+.brand img { height: .86em; vertical-align: -.1em; margin-right: .2em; }
+.stack { display: block; max-width: 33em; margin-top: 1.3em; font-size: .86em; color: #0d0b0ab3; } .stack li { display: inline; padding: 0; border: 0; background: none; } .stack li::after { content: ", "; } .stack li:last-child::after { content: "."; }
+.shots { margin-top: clamp(48px, 5vw, 90px); gap: clamp(14px, 1.7vw, 32px); } .shots.wide, .shots.single, .shots.trio { max-width: none; } .shots.square { max-width: 1000px; margin-inline: 0; }
+.shot { border-radius: 14px; box-shadow: var(--soft); } .shot:not(.phones .shot):hover { box-shadow: 0 2px 5px #0000000d, 0 26px 60px #00000021; } .phones .shot { box-shadow: none; } .pages .shot { border-radius: 4px; }
+.shots.phones, .shots.pages { gap: 20px; padding-block: 20px 56px; scroll-padding-inline: var(--edge); }
+.sound { background: var(--tint); color: #17110d; border-radius: 10px; font: 400 17px/1 var(--serif); } .controls button:hover, .controls button:active { color: var(--tint); } .c-time { font-family: var(--serif); }
+.credits { max-width: 62em; margin-top: 30px; font-size: .72em; line-height: 1.45; } .credits a, .foot a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: .16em; }
+.facts { margin-top: .5em; } .facts dd { color: var(--deep); }
+.exp li { gap: .7em; padding: 1em 0; } .exp img { width: 1.35em; height: 1.35em; margin-top: 0; } .exp img[src*="ball"] { border-radius: 0; } .exp h3 { font-size: 1.12em; line-height: 1.2; } .exp .when { color: #0d0b0a99; font-size: .8em; font-weight: 400; } .exp .what { color: var(--deep); } .exp p + p { font-size: .86em; }
+.detail .ilinks { margin-top: 1em; gap: .1em; } .ilink { font-size: clamp(22px, 1.9vw, 34px); line-height: 1.35; letter-spacing: -.03em; } .ilink .swap { display: none; }
+.foot { padding-block: clamp(56px, 6vw, 110px) 7.4em; font-size: .8em; } .detail main, .works main { padding-bottom: 0; } .front .foot { display: none; }
+.zoom button { background: var(--tint); color: #17110d; font-family: var(--serif); }
+
+@media (max-width: 640px) {
+  :root { --big: 7.75vw; --say: 7.3vw; --body: 19px; --edge: 5.9vw; }
+  .talk { padding: 26px var(--edge) 0; } .mark { width: 11.5vw; } .talk h1 { margin-top: .95em; line-height: 1.18; } .front .list { margin-top: .5em; line-height: 1.16; }
+  .front .say { display: table; margin-right: 0; } .list .say { max-width: 100%; white-space: normal; }
+  .stay { font-size: min(5.75vw, 30px); } #feed { gap: 14px; } .cap-row { font-size: 15px; } .shots.wide, .shots.trio { grid-template-columns: 1fr; } .c-time { font-size: 14px; margin-inline: 3px; }
+  .kit figcaption { font-size: 21px; } .foot { font-size: 17px; padding-bottom: 6.6em; }
+}

@@ -1470,14 +1470,11 @@
       "kind": "project",
       "tag": "OpenCore",
       "art": {
-        "type": "keys",
-        "keys": [
-          "OpenCore",
-          "UEFI",
-          "ACPI",
-          "PCIe",
-          "EFI",
-          "macOS"
+        "type": "screens",
+        "imgs": [
+          "assets/os/macos-loading.webp",
+          "assets/os/macos-boot-log.webp",
+          "assets/os/opencore-picker.webp"
         ]
       },
       "paras": [
@@ -1501,7 +1498,10 @@
       ],
       "links": [],
       "images": [],
-      "aspect": "4 / 3"
+      "credits": [
+        "Preview screenshots: <a href=\"https://dortania.github.io/OpenCore-Legacy-Patcher/\" target=\"_blank\" rel=\"noopener\">OpenCore Legacy Patcher</a> and <a href=\"https://dortania.github.io/OpenCore-Post-Install/\" target=\"_blank\" rel=\"noopener\">OpenCore Post-Install</a> guides by Dortania, cropped."
+      ],
+      "aspect": "1 / 1"
     },
     {
       "slug": "linux-systems",
@@ -1509,14 +1509,12 @@
       "kind": "project",
       "tag": "Linux",
       "art": {
-        "type": "keys",
-        "keys": [
-          "CachyOS",
-          "Debian",
-          "Ubuntu",
-          "Parrot OS",
-          "Proton",
-          "Wine"
+        "type": "screens",
+        "imgs": [
+          "assets/os/debian.webp",
+          "assets/os/parrot.webp",
+          "assets/os/ubuntu.webp",
+          "assets/os/cachyos.webp"
         ]
       },
       "paras": [
@@ -1545,7 +1543,10 @@
       ],
       "links": [],
       "images": [],
-      "aspect": "4 / 3"
+      "credits": [
+        "Preview screenshots: <a href=\"https://commons.wikimedia.org/wiki/File:CachyOS_2024.03.16_KDE_welcome_-_English.png\" target=\"_blank\" rel=\"noopener\">CachyOS</a> and <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener\">Ubuntu</a> (GPL) and <a href=\"https://commons.wikimedia.org/wiki/File:Debian_13_(Trixie)_-_GNOME_desktop.png\" target=\"_blank\" rel=\"noopener\">Debian</a> (CC0) from Wikimedia Commons, and <a href=\"https://parrotsec.org/docs/\" target=\"_blank\" rel=\"noopener\">Parrot OS</a> from its documentation. Debian is cropped."
+      ],
+      "aspect": "1 / 1"
     },
     {
       "slug": "atomoly-sense",
@@ -2572,7 +2573,7 @@
   ],
   "experience": [
     {
-      "icon": "assets/qevora.svg",
+      "icon": "assets/qevora-ball.svg",
       "org": "qevora",
       "dates": "2026-",
       "role": "Founder, Software Developer & Applied Ai",
@@ -2636,12 +2637,11 @@
     }
   ],
   "kit": {
-    "intro": "A flat lay of the things I use all the time, at my desk and everywhere else.",
+    "intro": "A flat lay of my life, at my desk and everywhere else.",
     "note": [
       "December 2026.",
       "Personal collection.",
-      "Everyday carry.",
-      "13 Objects."
+      "16 Objects."
     ],
     "items": [
       {
@@ -2806,7 +2806,51 @@
             "phone": [330, 1873, 670]
           }
         ]
+      },
+      {
+        "name": "Obsidian",
+        "pieces": [
+          {
+            "img": "assets/items/obsidian.png",
+            "w": 620,
+            "h": 800,
+            "wide": [1300, 640, 190],
+            "phone": [30, 2030, 190]
+          }
+        ]
+      },
+      {
+        "name": "GitHub commits, 2026",
+        "pieces": [
+          {
+            "img": "assets/items/commits.svg",
+            "w": 976,
+            "h": 146,
+            "wide": [0, 800, 1225],
+            "phone": [0, 2510, 1000]
+          }
+        ]
+      },
+      {
+        "name": "Temple University oar",
+        "pieces": [
+          {
+            "img": "assets/items/oar.png",
+            "w": 3195,
+            "h": 276,
+            "wide": [0, 1040, 2000],
+            "phone": [0, 2715, 1000]
+          }
+        ]
       }
-    ]
+    ],
+    "quote": {
+      "img": "assets/items/a-mi-plin.svg",
+      "alt": "“A mí, plín”",
+      "w": 614,
+      "h": 122,
+      "wide": [1545, 712, 455],
+      "phone": [180, 2345, 640]
+    }
   }
 }

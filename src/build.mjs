@@ -1,7 +1,8 @@
-// Builds the site from content.json: index.html, about.html and one page per project in projects/.
+// Builds the site from content.json: index.html, about.html, one page per section and one page per project in projects/.
 // Run `node src/build.mjs` after editing content.json or this file. No dependencies.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { pics, mark } from './draw.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = p => readFileSync(new URL(p, root), 'utf8');
@@ -32,11 +33,11 @@ const ICON = {
 };
 const SOCIAL = [
   ['qevora.news', 'https://jace-e-roman.github.io/', 'paper'],
-  ['linkedin.com/in/jace-e-roman-707403344', 'https://www.linkedin.com/in/jace-e-roman-707403344/', 'linkedin'],
-  ['github.com/jace-e-roman', 'https://github.com/jace-e-roman', 'github'],
-  ['x.com/rom3ndev', 'https://x.com/rom3ndev', 'x'],
-  ['google scholar', 'https://scholar.google.com/citations?user=FJ5T8KwAAAAJ', 'scholar'],
-  ['zenodo', 'https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Roman%2C%20Jace%20E.%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=bestmatch', 'paper'],
+  ['LinkedIn', 'https://www.linkedin.com/in/jace-e-roman-707403344/', 'linkedin'],
+  ['GitHub', 'https://github.com/jace-e-roman', 'github'],
+  ['X', 'https://x.com/rom3ndev', 'x'],
+  ['Google Scholar', 'https://scholar.google.com/citations?user=FJ5T8KwAAAAJ', 'scholar'],
+  ['Zenodo', 'https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Roman%2C%20Jace%20E.%22&amp;l=list&amp;p=1&amp;s=10&amp;sort=bestmatch', 'paper'],
 ];
 const ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 const social = ([label, url, icon]) => `<a class="ilink" href="${url}"${ext(url)}><span class="swap">${ICON[icon]}${ICON.arrow}</span><span class="label">${label}</span></a>`;
@@ -71,18 +72,18 @@ function page({ path, title, desc, body, cls = '', schema = '', og = 'home' }) {
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f3f6fe">
-${schema}<script>(()=>{document.documentElement.classList.add('js')${path === 'index.html' ? ";const to={'#work':'about.html#experience','#contact':'about.html#contact','#about':'about.html'}[location.hash];if(to)location.replace(to)" : ''}})()</script>
+<meta name="theme-color" content="#fdfdfd">
+<link rel="preload" href="${up}assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
+${schema}<script>(()=>{document.documentElement.classList.add('js')${path === 'index.html' ? ";const to={'#work':'about.html#experience','#contact':'about.html#contact','#about':'about.html','#featured':'featured.html','#creative':'creative.html','#projects':'projects.html','#research':'research.html','#items':'items.html'}[location.hash];if(to)location.replace(to)" : ''}})()</script>
 <link rel="icon" href="${up}favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="${up}favicon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="${up}favicon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="${up}favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="${up}apple-touch-icon.png?v=${v('apple-touch-icon.png')}">
-<link rel="preload" href="${up}assets/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${up}style.css?v=${v('style.css')}">
+<link rel="stylesheet" href="${up}theme.css?v=${v('theme.css')}">
 </head>
 <body class="${cls}">
-<div class="rays" aria-hidden="true"><canvas></canvas></div>
 ${body}
 <script src="${up}main.js?v=${v('main.js')}" defer></script>
 </body>
@@ -99,6 +100,7 @@ const ART = {
   fan: (a, l) => a.imgs.map(s => `<span class="win">${pic(s, l)}</span>`).join(''),
   window: (a, l) => `<span class="win">${pic(a.img, l)}</span>`,
   sheets: (a, l) => a.imgs.map(s => `<span class="sheet">${pic(s, l)}</span>`).join(''),
+  screens: (a, l) => a.imgs.map(s => `<span class="sheet">${pic(s, l)}</span>`).join(''),
   poster: (a, l) => `<span class="sheet">${pic(a.img, l)}</span>`,
   figure: (a, l) => `<span class="sheet">${pic(a.img, l)}</span>`,
   cover: (a, l) => pic(a.img, l),
@@ -106,60 +108,100 @@ const ART = {
   keys: a => a.keys.map(k => `<span class="cap">${k}</span>`).join(''),
 };
 const name = i => i.short || i.title;
-const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 1)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><span>${esc(name(i))}</span><span>${i.tag}</span></p></article>`;
+const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 1)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><i>${esc(name(i))}</i></p></article>`;
 
 // The flat lay of everyday things: cut-outs placed by hand, numbered, with the names in the caption below.
 const flat = [['wide', ''], ['phone', 'p']];
 const tall = k => Math.max(...kit.items.flatMap(i => i.pieces.map(p => p[k][1] + p[k][2] * p.h / p.w))).toFixed(0);
 const num = n => `<b class="num"><span>${n + 1}</span></b>`;
 const piece = (p, i, n, first) => `<span class="it" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n).replace('<b', '<b aria-hidden="true"') : ''}</span>`;
-const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption><p>${kit.intro} ${kit.items.map((i, n) => `<span class="nm">${esc(`${i.name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p><p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
+const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}${piece(kit.quote, { name: kit.quote.alt }, kit.items.length, true).replace(/<b .*<\/b>/, '').replace('<img', '<img lang="es"')}</div><figcaption><p>${kit.intro} ${kit.items.map((i, n) => `<span class="nm">${esc(`${i.name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p><p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
+
+// Every section has its own page, linked from the bar at the top. The home page is only the intro.
+const SECTIONS = [
+  ['featured', 'Featured', 'The work to start with.', i => i.featured],
+  ['creative', 'Creative direction', 'Films, posters and marks, mostly for qevora and atomoly.', i => i.kind === 'creative'],
+  ['projects', 'Projects', 'Things I have built, in software and in hardware.', i => i.kind === 'project'],
+  ['research', 'Research', 'Papers and posters, each with its pages.', i => i.kind === 'research'],
+  ['items', 'My life', 'My life.'],
+];
+
+// The page's voice: words that arrive one by one, phrases that end in a picture, and the bar at the bottom.
+const BALL = mark(read('assets/qevora-ball.svg'));
+const words = s => s.split(' ').map((w, n) => `<span class="w" style="--i:${n}">${w}</span>`).join(' ');
+const say = ([label, url, pic], n = 0) => { const w = label.split(' '), last = w.pop(); return `<a class="say" href="${url}"${ext(url)} style="--i:${n}">${w.length ? `<b>${w.join(' ')} </b>` : ''}<span class="nb"><b>${last}</b>${pics[pic]}</span></a>`; };
+const stay = (lead, label, url, pic) => `<div class="stay"><p><span>${lead}</span> <a class="btn" href="${url}">${label}${pics[pic]}</a></p></div>`;
+const top = s => `<a class="home-link" href="index.html" aria-label="Home">${BALL}</a>\n<h1>${words(s)}</h1>`;
+const HI = 'Hi, I’m Jace, a software engineer &amp; researcher. Student @ Temple University';
+const link = k => SOCIAL.find(s => s[2] === k || s[0] === k)[1];
+const PHRASES = [
+  ['Founder of qevora', 'https://qevora.dev/about/', 'qevora'], ['and atomoly', 'https://atomoly.qevora.dev', 'atomoly'],
+  ['previous intern @ UPenn Engineering', 'https://www.seas.upenn.edu', 'upenn'], ['&amp;&nbsp;Temple Hospital', 'https://www.templehealth.org', 'temple'],
+  ['the featured work', 'featured.html', 'featured'], ['the creative direction', 'creative.html', 'creative'], ['the projects', 'projects.html', 'projects'], ['the research', 'research.html', 'research'], ['the items I use', 'items.html', 'items'],
+  ['a little bit about me', 'about.html', 'about'], ['the LinkedIn', link('linkedin'), 'linkedin'], ['the code on GitHub', link('github'), 'github'], ['the citations', link('scholar'), 'googlescholar'],
+  ['the qevora.news', link('qevora.news'), 'news'], ['the posts on X', link('x'), 'x'], ['the preprints', link('Zenodo'), 'zenodo'], ['the ORCID', 'https://orcid.org/0009-0005-9268-2049', 'orcid'], ['the Instagram', 'https://www.instagram.com/jacromanoo/', 'instagram'],
+];
+const works = list => `<div id="feed" class="rise">${list.map(card).join('\n')}</div>`;
+// The picture for a project's link comes from where it leads.
+const linkPic = u => /\.pdf/.test(u) ? 'research' : /github\.com/.test(u) ? 'github' : /zenodo/.test(u) ? 'zenodo' : /atomoly/.test(u) ? 'atomoly' : /qevora\.dev/.test(u) ? 'qevora' : 'open';
 
 page({
-  path: 'index.html', title: 'Jace E. Roman', desc: DESC,
+  path: 'index.html', title: 'Jace E. Roman', desc: DESC, cls: 'front',
   schema: `<script type="application/ld+json">\n${read('src/schema.json')}</script>\n`,
-  body: `<main class="home">
-<section class="intro">
-<header class="top rise"><div><h1>Hi, I’m Jace</h1><p class="role">Software Engineer &amp; Researcher</p><p class="role study">Health Professions Major, Applied Ai Minor @TempleUni</p></div></header>
-<p class="rise">Research, code, row. Repeat.</p>
-<p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora.svg" alt="">qevora</a> and <a class="brand" href="https://atomoly.qevora.dev" target="_blank" rel="noopener"><img src="assets/atomoly.svg" alt="">atomoly</a>. Previous intern at both <a class="brand" href="https://www.seas.upenn.edu" target="_blank" rel="noopener"><img src="assets/icons/upenn-shield.png" alt="">UPenn Engineering</a> and <a class="brand" href="https://www.templehealth.org" target="_blank" rel="noopener"><img src="assets/icons/templehealth.png" alt="">Temple Hospital</a>.</p>
-<p class="rise">I’m looking for software engineering internships and entry-level roles, plus health care shadowing in any specialty, including administration.</p>
-<p class="rise">I learned Ai by trial and error, building real software with it until I knew what it does well and where it fails. Most people use it to get answers. I use it to design, build, test and ship working products.</p>
-<div class="ilinks rise"><a class="ilink" href="about.html"><span class="swap">${ICON.star}${ICON.right}</span>learn a little bit about me (experience)</a>
-${SOCIAL.map(social).join('\n')}
-${email('jace.roman@temple.edu')}
-${email('jace@qevora.dev')}</div>
+  body: `<main>
+<section class="talk">
+${top(HI)}
+<nav class="list" aria-label="Jace’s work and links">
+${PHRASES.map((p, n) => say(p, n + HI.split(' ').length + 1)).join('\n')}
+</nav>
 </section>
-<section class="wrap index" aria-labelledby="index-title">
-<div class="bar rise"><h2 id="index-title">Index</h2><div class="tabs" role="group" aria-label="Filter the index"><button type="button" data-tab="featured" aria-pressed="false">Featured</button><button type="button" data-tab="creative" aria-pressed="true">Creative direction</button><button type="button" data-tab="projects" aria-pressed="false">Projects</button><button type="button" data-tab="research" aria-pressed="false">Research</button><button type="button" data-tab="items" aria-pressed="false">Items</button><span class="underline" aria-hidden="true"></span></div></div>
-<div id="feed" class="rise">${items.map(card).join('\n')}
-${flatlay}</div>
+<section class="things later" aria-label="My life">
+<div class="talk"><h2>${words(SECTIONS.at(-1)[2].replace(/\.$/, ''))}</h2></div>
+<div class="wrap index"><div id="feed">${flatlay}</div></div>
 </section>
+${stay('Open to internships', 'Email me', 'mailto:jace.roman@temple.edu', 'email')}
 </main>
 ${footer}`,
 });
+
+// ── Section pages ──────────────────────────────────────────────────────────
+SECTIONS.forEach(([key, label, line, has]) => page({
+  path: `${key}.html`, title: `${label} · Jace E. Roman`, desc: has ? line : kit.intro, cls: 'works',
+  body: `<main>
+<section class="talk">
+${top(line.replace(/\.$/, ''))}
+</section>
+<section class="wrap index" aria-label="${label}">
+${has ? works(items.filter(has)) : `<div id="feed" class="rise">${flatlay}</div>`}
+</section>
+<nav class="list more" aria-label="More">${PHRASES.filter(p => /^\w+\.html$/.test(p[1]) && p[1] !== `${key}.html`).map(p => say(p)).join(' ')}</nav>
+${stay('Back to', 'Home', 'index.html', 'home')}
+</main>
+${footer}`,
+}));
 
 // ── Project pages ──────────────────────────────────────────────────────────
 items.forEach((i, n) => {
   const next = items[(n + 1) % items.length];
   const paper = i.kind === 'research', creative = i.kind === 'creative';
+  const [home, section] = SECTIONS.slice(1).find(s => s[3]?.(i));
   const tall = i.images.length && i.images[0].h > i.images[0].w;
   const shots = i.images.map((m, k) => m.video ? `<div class="shot player"><video src="${m.video}" poster="${m.src}" width="${m.w}" height="${m.h}" controls autoplay muted loop playsinline aria-label="${esc(m.alt)}"></video>${m.sound ? `<button class="sound" type="button" aria-pressed="false" hidden>${ICON.mute}${ICON.sound}<span>Sound off</span></button>` : ''}</div>` : `<a class="shot" href="${m.src}" data-zoom><img src="${m.src}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" decoding="async"${k > 1 ? ' loading="lazy"' : ''}></a>`).join('');
   const what = i.slug === 'hemodyn-ai-v2' ? 'Poster' : 'Pages';
   page({
     path: `projects/${i.slug}.html`, title: `${name(i)} · Jace E. Roman`, desc: strip(i.paras[0]).slice(0, 180).replace(/\s\S*$/, '…'), cls: 'detail', og: i.slug, schema: i.paper ? paperHead(i.paper, i) : '',
     body: `<main>
-<section class="intro">
-<header class="top rise"><a class="back" href="index.html#${paper ? 'research' : creative ? 'creative' : 'projects'}">${ICON.left}Index</a></header>
-<h1 class="rise">${esc(i.title)}</h1>
+<section class="talk">
+${top(esc(i.title))}
 <p class="role rise">${i.tag}</p>
 ${i.paras.map(p => `<p class="rise">${p}</p>`).join('\n')}
-${i.links.length || i.pdf ? `<div class="ilinks rise">${[...(i.pdf ? [[what === 'Poster' ? 'Open the poster PDF' : 'Open the full PDF', i.pdf]] : []), ...i.links].map(([t, u]) => `<a class="ilink" href="${u}"${ext(u) || ' target="_blank"'}><span class="swap one">${ICON.arrow}</span>${t}</a>`).join('\n')}</div>` : ''}
+${i.links.length || i.pdf ? `<div class="list small rise">${[...(i.pdf ? [[what === 'Poster' ? 'Open the poster PDF' : 'Open the full PDF', i.pdf]] : []), ...i.links].map(([label, u]) => say([label, u, linkPic(u)])).join(' ')}</div>` : ''}
 ${i.stack.length ? `<ul class="stack rise" aria-label="Skills and tools">${i.stack.map(s => `<li>${s}</li>`).join('')}</ul>` : ''}
 </section>
 ${shots ? `<section class="wrap shots rise ${paper && tall ? 'pages' : tall && !creative ? 'phones' : i.images.length === 1 ? 'single' : i.trio ? 'trio' : 'wide'}${creative && i.images[0].w / i.images[0].h < 1.3 ? ' square' : ''}" aria-label="${paper ? what : creative ? (i.images[0].video ? 'Film' : 'Artwork') : 'Screenshots'}">${shots}</section>` : ''}
 ${i.credits ? `<section class="wrap credits rise" aria-label="Credits">${i.credits.map(c => `<p>${c}</p>`).join('')}</section>` : ''}
-<nav class="wrap nextup" aria-label="Next project"><a href="projects/${next.slug}.html"><span>Next</span><strong>${esc(name(next))}</strong>${ICON.right}</a></nav>
+<nav class="list more" aria-label="Next project">${say([`Next, ${esc(name(next))}`, `projects/${next.slug}.html`, 'next'])}</nav>
+${stay('Back to', section, `${home}.html`, home)}
 </main>
 ${footer}`,
   });
@@ -169,13 +211,15 @@ ${footer}`,
 page({
   path: 'about.html', title: 'About · Jace E. Roman', desc: DESC, cls: 'detail',
   body: `<main>
-<section class="intro">
-<header class="top rise"><a class="back" href="index.html">${ICON.left}Index</a></header>
-<h1 class="rise">A little bit about me</h1>
+<section class="talk">
+${top('A little bit about me')}
 <p class="role rise">Software engineer, computational researcher and rowing athlete</p>
-<p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora.svg" alt="">qevora</a>, where I’m building qevora Studio, a native macOS research app that brings sources, Ai agents, code and writing into one workspace.</p>
+<p class="rise">Health Professions Major, Applied Ai Minor @TempleUni. Research, code, row. Repeat.</p>
+<p class="rise">I’m the founder of <a class="brand" href="https://qevora.dev/about/"><img src="assets/qevora-ball.svg" alt="">qevora</a>, where I’m building qevora Studio, a native macOS research app that brings sources, Ai agents, code and writing into one workspace.</p>
 <p class="rise">I’m a software engineer and medicine undergrad at <a href="https://temple.edu" target="_blank" rel="noopener">Temple University</a>. I built <a href="projects/hemodyn-ai-v2.html">HemoDyn</a>, a physics-guided machine learning framework for early prediction of hemodynamic changes across progressive arterial stenosis.</p>
 <p class="rise">I’ve shadowed radiation oncology at <a href="https://www.templehealth.org" target="_blank" rel="noopener">Temple Hospital</a> and spent my most recent summer at <a href="https://www.seas.upenn.edu/" target="_blank" rel="noopener">UPenn Engineering &amp; Applied Sciences</a>.</p>
+<p class="rise">I learned Ai by trial and error, building real software with it until I knew what it does well and where it fails. Most people use it to get answers. I use it to design, build, test and ship working products.</p>
+<p class="rise">I’m looking for software engineering internships and entry-level roles, plus health care shadowing in any specialty, including administration.</p>
 <h2 class="rise">Outside of work</h2>
 <dl class="facts rise"><div><dt>Community service</dt><dd>206.93 hours</dd></div><div><dt>Research</dt><dd>~446 hours</dd></div><div><dt>Drawing</dt><dd>2M+ views on TikTok</dd></div><div><dt>Overwatch, competitively</dt><dd>600+ hours</dd></div></dl>
 <h2 id="experience" class="rise">Experience</h2>
@@ -183,13 +227,14 @@ page({
 <h2 id="contact" class="rise">Contact</h2>
 <p class="rise">Feel free to reach out about anything :)</p>
 <div class="ilinks rise">${email('jace.roman@temple.edu')}
-${email('jace@qevora.dev')}
-${SOCIAL.map(social).join('\n')}</div>
+${email('jace@qevora.dev')}</div>
+<nav class="list small rise" aria-label="Elsewhere">${PHRASES.slice(4).filter(p => /^https/.test(p[1])).map(p => say(p)).join(' ')}</nav>
 </section>
+${stay('Back to', 'Home', 'index.html', 'home')}
 </main>
 ${footer}`,
 });
 
-const urls = ['', 'about.html', ...items.map(i => `projects/${i.slug}.html`)];
+const urls = ['', 'about.html', ...SECTIONS.map(([k]) => `${k}.html`), ...items.map(i => `projects/${i.slug}.html`)];
 writeFileSync(new URL('sitemap.xml', root), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`built ${urls.length} pages`);
