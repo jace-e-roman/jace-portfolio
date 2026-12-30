@@ -1408,7 +1408,7 @@
       "tag": "CAD",
       "art": {
         "type": "cover",
-        "img": "assets/cards/adapter-3.jpg"
+        "img": "assets/cards/adapter-blueprint.jpg"
       },
       "paras": [
         "Customized open-source 3D CAD models from GitHub to develop wearable strap adapters addressing compatibility limitations between Amazfit Helio and WHOOP-style band hardware. Modified adapter geometry, bezel dimensions, and mechanical interfaces to accommodate alternative strap configurations. Collaborated with Temple University 3D-printing engineers to translate customized digital designs into multiple physical prototypes through an iterative design and fabrication process."
@@ -1431,6 +1431,12 @@
         ]
       ],
       "images": [
+        {
+          "src": "assets/cards/adapter-blueprint.jpg",
+          "alt": "Blueprint of the adapter: top, side and end views, a section, a detail of the snap hook and an exploded view with the tracker",
+          "w": 2800,
+          "h": 1575
+        },
         {
           "src": "assets/cards/adapter-1.jpg",
           "alt": "Adapter printed prototype next to the fabric strap",
@@ -1462,7 +1468,7 @@
           "h": 788
         }
       ],
-      "aspect": "4 / 3"
+      "aspect": "16 / 9"
     },
     {
       "slug": "macos-integration",

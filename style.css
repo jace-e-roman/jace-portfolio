@@ -120,7 +120,7 @@ h1 { font-size: 18px; line-height: 1.4; }
 .stack { list-style: none; padding: 0; margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14.5px; }
 .stack li { padding: 4px 12px; border-radius: 99px; border: 1px solid var(--hair); background: color-mix(in srgb, var(--card) 35%, transparent); }
 .shots { margin-top: 88px; display: grid; gap: 24px; }
-.shots.wide { grid-template-columns: 1fr 1fr; } .shots.wide .shot:first-child:not(:nth-last-child(4)) { grid-column: 1 / -1; } .shots.wide .shot:last-child:nth-child(2) { grid-column: 1 / -1; }
+.shots.wide { grid-template-columns: 1fr 1fr; } .shots.wide .shot:first-child:not(:nth-last-child(4)) { grid-column: 1 / -1; } .shots.wide .shot:last-child:is(:nth-child(2), :nth-child(6)) { grid-column: 1 / -1; }
 .shots.trio { grid-template-columns: repeat(3, 1fr); } .shots.trio .shot:first-child { grid-column: 1 / -1; }
 .shots.wide, .shots.single, .shots.trio { max-width: 1104px; }
 .shots.square { max-width: 800px; }
