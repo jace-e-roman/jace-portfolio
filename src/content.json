@@ -1309,12 +1309,12 @@
       "tag": "Wearable",
       "art": {
         "type": "cover",
-        "img": "assets/atomoly/device.webp"
+        "img": "assets/atomoly/v1-device.webp"
       },
       "paras": [
         "A forearm wearable I’m designing to pick up things people can’t sense, like heat in the dark, UV, faint vibration and north, and turn them into taps you can learn to read. It has no camera and no microphone.",
         "Modeled the first version in CAD, from the shell and strap to the boards inside, and checked that everything fits. It’s still a design: nothing has been printed, wired or worn yet.",
-        "Built the website too, with moving blossoms and a small demo for each sense, and directed the <a href=\"projects/atomoly-trailer.html\">trailer</a>."
+        "Built the website too, with ink that breaks into dots as you scroll and a dot model of the device you can turn, and directed the <a href=\"projects/atomoly-trailer.html\">trailer</a>."
       ],
       "stack": [
         "Product Design",
@@ -1333,28 +1333,15 @@
         ]
       ],
       "images": [
-        {
-          "src": "assets/atomoly/home.webp",
-          "alt": "Atomoly website home page: rainbow blossoms over cream, with the headline Sense the world. Feel the rest.",
-          "w": 1800,
-          "h": 1125
-        },
-        {
-          "src": "assets/atomoly/device.webp",
-          "alt": "Render of the Atomoly forearm unit with its strap and orange touch points",
-          "w": 1800,
-          "h": 1260
-        },
-        {
-          "src": "assets/atomoly/heat.webp",
-          "alt": "Heat demo on the website: a warm spot on an 8 by 8 grid and the touch points it would tap",
-          "w": 1800,
-          "h": 1260
-        }
+        { "src": "assets/atomoly/v1-home.webp", "alt": "Atomoly website home page: swirling rainbow ink with the headline Feel the Unseen, V1", "w": 1800, "h": 1125 },
+        { "src": "assets/atomoly/v1-page.webp", "alt": "Atomoly V1 page: a render of the bone-colored forearm unit beside its color choices and a coming-soon sign-up", "w": 1800, "h": 1125 },
+        { "src": "assets/atomoly/v1-arm.webp", "alt": "Render of the Atomoly V1 strapped to a plain forearm shape", "w": 1260, "h": 788 },
+        { "src": "assets/atomoly/v1-dots.webp", "alt": "The home page ink broken into colored dots around the words A World Beyond Five Senses", "w": 1800, "h": 1125 },
+        { "src": "assets/atomoly/v1-senses.webp", "alt": "Heat and Light panels on the website: a lava fountain and the edge of the sun", "w": 1800, "h": 1125 }
       ],
       "aspect": "4 / 3",
       "credits": [
-        "Device pictures are renders of the CAD model. The website’s layout and blossom artwork are adapted from the Runcycle hero."
+        "Device pictures are renders of the CAD model. The ink artwork was made with an AI model. Lava footage is from the U.S. Geological Survey, and the sun is from NASA’s Goddard Space Flight Center / SDO."
       ]
     },
     {
