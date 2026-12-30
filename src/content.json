@@ -1584,45 +1584,44 @@
       "aspect": "1020 / 934"
     },
     {
-      "slug": "qevora-panels",
-      "title": "qevora four panels",
+      "slug": "qevora-defense",
+      "title": "qevora defense research film",
       "kind": "creative",
       "tag": "Motion",
       "art": {
         "type": "clip",
-        "img": "assets/creative/qevora-panels-card.webp",
-        "video": "assets/creative/qevora-panels-card.mp4"
+        "img": "assets/creative/qevora-defense-card.webp",
+        "video": "assets/creative/qevora-defense-card.mp4"
       },
       "paras": [
-        "Directed a 20-second film in four panels, each built from small numbered squares: a brain scan, a flower opening, the qevora logo bouncing, and a turning globe. The logo is split down the middle, half real and half numbers.",
-        "The layout, pacing and number grid are modelled on a four-panel film for a trading company, which used a butterfly. The artwork is original and drawn in code. The brain comes from a real MRI template and the globe from a real world map."
+        "Directed a 10-second looping film for qevora’s defense research. A made-up missile crosses a sea of clouds, trailing numbers and symbols, while equations write themselves into the sky.",
+        "The pacing, framing and trails are modelled closely on reference clips, with a missile in place of their animals. It was modelled in 3D from the outside only and isn’t a real design. The equations are textbook ones for channel capacity, entropy and Bayes’ rule, picked to suit the research."
       ],
       "stack": [
         "Creative Direction",
         "Motion Design",
-        "Brand Identity",
-        "Generative Graphics",
-        "Copywriting"
+        "3D Animation",
+        "Generative Graphics"
       ],
       "links": [
         [
-          "Visit qevora.dev",
-          "https://qevora.dev/"
+          "qevora.defense",
+          "https://qevora.dev/defense/"
         ]
       ],
       "images": [
         {
-          "src": "assets/creative/qevora-panels.webp",
-          "alt": "Four qevora panels: a brain scan, a flower, the bouncing qevora logo and a globe, all made of numbered squares",
-          "w": 2592,
-          "h": 1152,
-          "video": "assets/creative/qevora-panels.mp4"
+          "src": "assets/creative/qevora-defense.webp",
+          "alt": "qevora defense research film: a made-up missile flying over clouds beside a cream panel reading Stronger Resilience",
+          "w": 1600,
+          "h": 1200,
+          "video": "assets/creative/qevora-defense.mp4"
         }
       ],
       "credits": [
-        "Brain: ICBM 152 template, Copyright (C) 1993-2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. World map: <a href=\"https://www.naturalearthdata.com/\" target=\"_blank\" rel=\"noopener\">Natural Earth</a>."
+        "Clouds: <a href=\"https://www.rawpixel.com/image/3298263/\" target=\"_blank\" rel=\"noopener\">rawpixel</a>, CC0."
       ],
-      "aspect": "9 / 4"
+      "aspect": "4 / 3"
     },
     {
       "slug": "qevora-research",
@@ -2674,6 +2673,20 @@
             "h": 802,
             "wide": [778, 257, 108],
             "phone": [462, 284, 119]
+          },
+          {
+            "img": "assets/items/veymont-sticker.webp",
+            "w": 1800,
+            "h": 652,
+            "wide": [393, 272, 164],
+            "phone": [38, 300, 181]
+          },
+          {
+            "img": "assets/items/atomoly-sticker.webp",
+            "w": 900,
+            "h": 899,
+            "wide": [795, 65, 90],
+            "phone": [482, 72, 99]
           }
         ]
       },
