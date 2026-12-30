@@ -1,6 +1,6 @@
 // Builds the site from content.json: index.html, about.html, one page per section and one page per project in projects/.
 // Run `node src/build.mjs` after editing content.json or this file. No dependencies.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { pics, mark } from './draw.mjs';
 
@@ -94,7 +94,13 @@ ${body}
 const footer = `<footer class="wrap foot"><span>Jace E. Roman, Philadelphia</span><nav aria-label="Elsewhere"><a href="https://orcid.org/0009-0005-9268-2049" target="_blank" rel="me noopener">ORCID</a><a href="https://www.instagram.com/jacromanoo/" target="_blank" rel="noopener">Instagram</a><a href="https://qevora.dev" target="_blank" rel="noopener">qevora</a></nav></footer>`;
 
 // ── Cards ──────────────────────────────────────────────────────────────────
-const pic = (src, lazy) => `<img src="${src}" alt="" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
+// The small copy of a picture made by thumbs.py, or the picture itself when there is none.
+const small = (src, w) => {
+  const file = src.split('?')[0], from = new URL(file, root); if (file.endsWith('.svg') || !existsSync(from)) return src;
+  const t = `assets/t/${file.split('/').pop().replace(/\.\w+$/, '')}-${w}.${createHash('sha1').update(readFileSync(from)).digest('hex').slice(0, 8)}.webp`;
+  return existsSync(new URL(t, root)) ? t : src;
+};
+const pic = (src, lazy) => `<img src="${small(src, 800)}" alt="" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
 const ART = {
   phone: (a, l) => `<span class="phone">${pic(a.img, l)}</span>`,
   fan: (a, l) => a.imgs.map(s => `<span class="win">${pic(s, l)}</span>`).join(''),
@@ -108,14 +114,14 @@ const ART = {
   keys: a => a.keys.map(k => `<span class="cap">${k}</span>`).join(''),
 };
 const name = i => i.short || i.title;
-const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 1)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><i>${esc(name(i))}</i></p></article>`;
+const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 5)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><i>${esc(name(i))}</i></p></article>`;
 
 // The flat lay of everyday things: cut-outs placed by hand, numbered, with the names in the caption below.
 const flat = [['wide', ''], ['phone', 'p']];
 const tall = k => Math.max(...kit.items.flatMap(i => i.pieces.map(p => p[k][1] + p[k][2] * p.h / p.w))).toFixed(0);
 // Items are listed in reading order for the wide layout. The phone layout is arranged differently, so it has its own numbers (onPhone).
 const num = (w, p = w) => `<b class="num">${w === p ? `<span>${w}</span>` : `<span class="on-w">${w}</span><span class="on-p">${p}</span>`}</b>`;
-const piece = (p, i, n, first) => `<${p.link ? `a href="${p.link}"` : 'span'} class="it${p.paper ? ' paper' : ''}" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n + 1, i.onPhone).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</${p.link ? 'a' : 'span'}>`;
+const piece = (p, i, n, first) => `<${p.link ? `a href="${p.link}"` : 'span'} class="it${p.paper ? ' paper' : ''}" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${small(p.img, p.w > 2000 ? 2000 : p.paper ? 800 : 1200)}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n + 1, i.onPhone).replace('<b', `<b aria-hidden="true"${p.num ? ` style="${p.num}"` : ''}`) : ''}</${p.link ? 'a' : 'span'}>`;
 const names = (list, on) => `<p class="${on}">${kit.intro} ${list.map(([n, name]) => `<span class="nm">${esc(`${name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p>`;
 const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption>${names(kit.items.map((i, n) => [n + 1, i.name]), 'on-w')}${names(kit.items.map(i => [i.onPhone, i.name]).sort((a, b) => a[0] - b[0]), 'on-p')}<p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
 
@@ -188,7 +194,7 @@ items.forEach((i, n) => {
   const paper = i.kind === 'research', creative = i.kind === 'creative';
   const [home, section] = SECTIONS.slice(1).find(s => s[3]?.(i));
   const tall = i.images.length && i.images[0].h > i.images[0].w;
-  const shots = i.images.map((m, k) => m.video ? `<div class="shot player"><video src="${m.video}" poster="${m.src}" width="${m.w}" height="${m.h}" controls autoplay muted loop playsinline aria-label="${esc(m.alt)}"></video>${m.sound ? `<button class="sound" type="button" aria-pressed="false" hidden>${ICON.mute}${ICON.sound}<span>Sound off</span></button>` : ''}</div>` : `<a class="shot" href="${m.src}" data-zoom><img src="${m.src}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" decoding="async"${k > 1 ? ' loading="lazy"' : ''}></a>`).join('');
+  const shots = i.images.map((m, k) => m.video ? `<div class="shot player"><video src="${m.video}" poster="${m.src}" width="${m.w}" height="${m.h}" controls autoplay muted loop playsinline aria-label="${esc(m.alt)}"></video>${m.sound ? `<button class="sound" type="button" aria-pressed="false" hidden>${ICON.mute}${ICON.sound}<span>Sound off</span></button>` : ''}</div>` : `<a class="shot" href="${m.src}" data-zoom><img src="${small(m.src, 1800)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" decoding="async"${k > 1 ? ' loading="lazy"' : ''}></a>`).join('');
   const what = i.slug === 'hemodyn-ai-v2' ? 'Poster' : 'Pages';
   page({
     path: `projects/${i.slug}.html`, title: `${name(i)} · Jace E. Roman`, desc: strip(i.paras[0]).slice(0, 180).replace(/\s\S*$/, '…'), cls: 'detail', og: i.slug, schema: i.paper ? paperHead(i.paper, i) : '',

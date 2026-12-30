@@ -39,7 +39,9 @@ main { padding-bottom: 7.2em; } .foot { z-index: 0; }
 .js .mark path { animation: pixel .22s calc(var(--i) * 11ms) both; } @keyframes pixel { from { opacity: 0; } }
 .js .w { animation: word .75s var(--out) calc(260ms + var(--i) * 62ms) both; } .js .front .say { animation: word .75s var(--out) calc(260ms + var(--i) * 72ms) both; } .js .stay p { animation: word .8s var(--out) 1.5s both; }
 @keyframes word { from { opacity: 0; transform: translateY(.3em); filter: blur(5px); } }
-.js.seen :is(.mark path, .w, .stay p), .js.seen .front .say { animation: none; }
+.js.seen :is(.mark path, .w, .stay p, .rise), .js.seen .front .say { animation: none; }
+/* From one page to the next there is only one short cross-fade. */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .16s; }
 
 /* Work */
 .index { padding-top: clamp(36px, 4.4vw, 80px); }

@@ -53,6 +53,9 @@ void main(){
   addEventListener('resize', () => draw()); document.addEventListener('visibilitychange', go); still.addEventListener('change', go); go();
 })();
 
+// Resolves when the pictures on screen are ready to draw, or after `limit` milliseconds.
+const drawn = limit => Promise.race([new Promise(r => setTimeout(r, limit)), Promise.all($$('main img').filter(i => { const b = i.getBoundingClientRect(); return b.width && b.top < innerHeight && b.bottom > 0; }).map(i => i.decode().catch(() => {})))]);
+
 // Everything that belongs to one page. It runs again when a link swaps the page in place (see the end of
 // this file); `signal` then removes the last page's window listeners.
 function setup(signal) {
@@ -74,6 +77,7 @@ if (cards.length) {
   // Short silent previews play only while their card is on screen, and stay still for reduced motion.
   const clips = $$('.art-clip video', feed), eye = new IntersectionObserver(l => l.forEach(({ target: v, isIntersecting: on }) => { if (on && !still.matches) v.play().catch(() => {}); else v.pause(); }), { threshold: .25 });
   const watch = () => clips.forEach(v => { v.muted = true; eye.unobserve(v); eye.observe(v); }); // moving a card pauses its video, so look again
+  let ready = false; // previews wait for the pictures on screen, so the two don't compete for the connection
   still.addEventListener('change', watch, { signal }); signal.addEventListener('abort', () => eye.disconnect());
   function lay() {
     const use = many(), tall = Array(use).fill(0); cols.forEach(c => c.replaceChildren());
@@ -81,9 +85,10 @@ if (cards.length) {
       const [w, h] = $('.art', card).style.aspectRatio.split('/').map(Number), k = tall.indexOf(Math.min(...tall));
       tall[k] += h / w + .12; cols[k].append(card);
     });
-    feed.classList.add('cols'); feed.replaceChildren(...cols.slice(0, use)); watch();
+    feed.classList.add('cols'); feed.replaceChildren(...cols.slice(0, use)); if (ready) watch();
   }
   wide.forEach(m => m.addEventListener('change', lay, { signal })); lay();
+  if (clips.length) drawn(2500).then(() => { if (!signal.aborted) { ready = true; watch(); } });
 }
 
 // ── Copy an email address ──────────────────────────────────────────────────
@@ -234,11 +239,36 @@ let leave = new AbortController(); setup(leave.signal);
   const keep = () => { clearTimeout(timer); timer = 0; if (!busy) history.replaceState({ y: scrollY }, ''); };
   addEventListener('scroll', () => { if (!busy) { clearTimeout(timer); timer = setTimeout(keep, 250); } }, { passive: true });
 
+  // Pages are fetched ahead: the ones in the menu once this page is quiet, any other when its link is pointed at or
+  // touched. Pointing at a link also fetches the first pictures of its page, so a click has little left to wait for.
+  const pages = new Map(), warm = new Map(), LIFE = 6e5, saving = navigator.connection?.saveData;
+  function page(href) {
+    const had = pages.get(href); if (had && Date.now() - had.at < LIFE) return had.text;
+    const text = fetch(href).then(async r => { if (!r.ok) throw 0; return { html: await r.text(), url: r.url }; });
+    pages.set(href, { at: Date.now(), text }); text.catch(() => pages.delete(href)); return text;
+  }
+  const parse = p => new DOMParser().parseFromString(p.html, 'text/html');
+  function pictures(doc, url) { // the first screenful, loaded once each
+    return Promise.all($$('main img', doc).slice(0, 8).map(i => i.getAttribute('src')).filter(s => s && !s.startsWith('data:')).map(s => {
+      const u = new URL(s, url).href; if (!warm.has(u)) { const i = new Image(); i.src = u; warm.set(u, i.decode().catch(() => {})); } return warm.get(u);
+    }));
+  }
+  const inside = a => { // the address, when a link leads to another page of this site
+    if (!a || a.target || a.hasAttribute('download')) return null; const u = new URL(a.href), root = new URL('.', script).pathname;
+    return u.origin === location.origin && u.pathname.startsWith(root) && /(\/|\.html)$/.test(u.pathname) && u.pathname + u.search !== bare() ? u : null;
+  };
+  const ahead = e => { const u = !saving && inside(e.target.closest?.('a[href]')); if (u) page(u.href.split('#')[0]).then(p => pictures(parse(p), p.url)).catch(() => {}); };
+  for (const e of ['pointerover', 'pointerdown', 'focusin']) document.addEventListener(e, ahead, { passive: true });
+  const menu = () => { if (!saving) $$('.say[href], .home-link, .btn').map(inside).filter(Boolean).forEach(u => page(u.href.split('#')[0]).catch(() => {})); };
+  const quiet = () => window.requestIdleCallback ? requestIdleCallback(menu, { timeout: 3000 }) : setTimeout(menu, 600);
+  if (document.readyState === 'complete') quiet(); else addEventListener('load', quiet); addEventListener('pageswapped', quiet);
+
   async function show(url, y) { // y: where to scroll back to, or undefined for a new visit
     const mine = ++turn; let doc;
     try {
-      const r = await fetch(url.href.split('#')[0]); if (!r.ok) throw 0; doc = new DOMParser().parseFromString(await r.text(), 'text/html');
+      const r = await page(url.href.split('#')[0]); doc = parse(r);
       const s = doc.querySelector('script[src*="main.js"]'); if (!doc.querySelector('main') || new URL(s.getAttribute('src'), r.url).href !== script) throw 0; // the site was updated
+      await Promise.race([pictures(doc, r.url), new Promise(k => setTimeout(k, 180))]); // a moment for the pictures, so they arrive with the page
     } catch { if (mine === turn) y === undefined ? location.assign(url.href) : location.reload(); return; }
     if (mine !== turn) return;
     const swap = () => {
@@ -257,10 +287,8 @@ let leave = new AbortController(); setup(leave.signal);
   }
 
   document.addEventListener('click', e => {
-    const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
-    const u = new URL(a.href), root = new URL('.', script).pathname;
-    if (u.origin !== location.origin || !u.pathname.startsWith(root) || !/(\/|\.html)$/.test(u.pathname) || u.pathname + u.search === bare()) return;
-    e.preventDefault(); show(u);
+    const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey ) return;
+    const u = inside(a); if (!u) return; e.preventDefault(); show(u);
   });
   addEventListener('popstate', e => { if (bare() === here) { turn++; busy = false; return; } clearTimeout(timer); busy = true; show(new URL(location.href), e.state?.y ?? 0); });
 })();
