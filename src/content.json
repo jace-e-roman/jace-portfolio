@@ -1470,14 +1470,11 @@
       "kind": "project",
       "tag": "OpenCore",
       "art": {
-        "type": "keys",
-        "keys": [
-          "OpenCore",
-          "UEFI",
-          "ACPI",
-          "PCIe",
-          "EFI",
-          "macOS"
+        "type": "screens",
+        "imgs": [
+          "assets/os/macos-loading.webp",
+          "assets/os/macos-boot-log.webp",
+          "assets/os/opencore-picker.webp"
         ]
       },
       "paras": [
@@ -1501,7 +1498,10 @@
       ],
       "links": [],
       "images": [],
-      "aspect": "4 / 3"
+      "credits": [
+        "Preview screenshots: <a href=\"https://dortania.github.io/OpenCore-Legacy-Patcher/\" target=\"_blank\" rel=\"noopener\">OpenCore Legacy Patcher</a> and <a href=\"https://dortania.github.io/OpenCore-Post-Install/\" target=\"_blank\" rel=\"noopener\">OpenCore Post-Install</a> guides by Dortania, cropped."
+      ],
+      "aspect": "1 / 1"
     },
     {
       "slug": "linux-systems",
@@ -1509,14 +1509,12 @@
       "kind": "project",
       "tag": "Linux",
       "art": {
-        "type": "keys",
-        "keys": [
-          "CachyOS",
-          "Debian",
-          "Ubuntu",
-          "Parrot OS",
-          "Proton",
-          "Wine"
+        "type": "screens",
+        "imgs": [
+          "assets/os/debian.webp",
+          "assets/os/parrot.webp",
+          "assets/os/ubuntu.webp",
+          "assets/os/cachyos.webp"
         ]
       },
       "paras": [
@@ -1545,7 +1543,10 @@
       ],
       "links": [],
       "images": [],
-      "aspect": "4 / 3"
+      "credits": [
+        "Preview screenshots: <a href=\"https://commons.wikimedia.org/wiki/File:CachyOS_2024.03.16_KDE_welcome_-_English.png\" target=\"_blank\" rel=\"noopener\">CachyOS</a> and <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener\">Ubuntu</a> (GPL) and <a href=\"https://commons.wikimedia.org/wiki/File:Debian_13_(Trixie)_-_GNOME_desktop.png\" target=\"_blank\" rel=\"noopener\">Debian</a> (CC0) from Wikimedia Commons, and <a href=\"https://parrotsec.org/docs/\" target=\"_blank\" rel=\"noopener\">Parrot OS</a> from its documentation. Debian is cropped."
+      ],
+      "aspect": "1 / 1"
     },
     {
       "slug": "atomoly-sense",
@@ -2572,7 +2573,7 @@
   ],
   "experience": [
     {
-      "icon": "assets/qevora.svg",
+      "icon": "assets/qevora-ball.svg",
       "org": "qevora",
       "dates": "2026-",
       "role": "Founder, Software Developer & Applied Ai",

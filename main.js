@@ -31,7 +31,7 @@ void main(){
   gl_FragColor = vec4(hue(w)*alpha, alpha);
 }`;
 (() => {
-  const box = $('.rays'), c = $('canvas', box), gl = c.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
+  const box = $('.rays'); if (!box) return; const c = $('canvas', box), gl = c.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false });
   if (!gl) { box.classList.add('flat'); return; }
   const make = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
   const p = gl.createProgram(); gl.attachShader(p, make(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}')); gl.attachShader(p, make(gl.FRAGMENT_SHADER, FRAG)); gl.linkProgram(p);
@@ -58,43 +58,28 @@ void main(){
 function setup(signal) {
 $$('.rise').forEach((e, i) => e.style.setProperty('--d', Math.min(i, 12)));
 
-// ── Index: tabs filter the cards, which are laid out in two columns ─────────
-const feed = $('#feed');
-if (feed) {
-  const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px)'); // one column of cards on phones
-  const cols = [0, 1].map(() => Object.assign(document.createElement('div'), { className: 'col' }));
-  const show = { featured: c => 'featured' in c.dataset, projects: c => c.dataset.kind === 'project', research: c => c.dataset.kind === 'research', creative: c => c.dataset.kind === 'creative', items: () => false }, kit = $('.kit', feed); // items: the flat lay, not cards
+// ── The works on this page, laid out in two to five columns ─────────────────
+const feed = $('#feed'), cards = feed ? $$('.card', feed) : [];
+if (cards.length) {
+  const wide = [1500, 1080, 760].map(w => matchMedia(`(min-width: ${w}px)`)), many = () => 5 - (wide.findIndex(m => m.matches) + 4) % 4; // 5, 4, 3 or 2 columns of cards
+  const cols = [0, 1, 2, 3, 4].map(() => Object.assign(document.createElement('div'), { className: 'col' }));
   // Short silent previews play only while their card is on screen, and stay still for reduced motion.
   const clips = $$('.art-clip video', feed), eye = new IntersectionObserver(l => l.forEach(({ target: v, isIntersecting: on }) => { if (on && !still.matches) v.play().catch(() => {}); else v.pause(); }), { threshold: .25 });
   const watch = () => clips.forEach(v => { v.muted = true; eye.unobserve(v); eye.observe(v); }); // moving a card pauses its video, so look again
   still.addEventListener('change', watch, { signal }); signal.addEventListener('abort', () => eye.disconnect());
-  let tab = 'creative'; // the default
-  function lay(animate) {
-    if (tab === 'items') { kit.classList.toggle('in', !!animate); feed.classList.remove('cols'); feed.replaceChildren(kit); return; }
-    const list = cards.filter(show[tab]), tall = [0, 0], use = narrow.matches ? 1 : 2;
-    cols.forEach(c => c.replaceChildren());
-    list.forEach((card, n) => {
-      const [w, h] = $('.art', card).style.aspectRatio.split('/').map(Number), k = use === 1 || tall[0] <= tall[1] ? 0 : 1;
-      tall[k] += h / w; card.style.setProperty('--n', n); card.classList.toggle('in', !!animate); cols[k].append(card);
+  function lay() {
+    const use = many(), tall = Array(use).fill(0); cols.forEach(c => c.replaceChildren());
+    cards.forEach((card, n) => {
+      const [w, h] = $('.art', card).style.aspectRatio.split('/').map(Number), k = tall.indexOf(Math.min(...tall));
+      tall[k] += h / w + .12; $('.num span', card).textContent = n + 1; cols[k].append(card);
     });
     feed.classList.add('cols'); feed.replaceChildren(...cols.slice(0, use)); watch();
   }
-  function under() { const b = tabs.find(b => b.dataset.tab === tab); line.style.transform = `translateX(${b.offsetLeft}px) scaleX(${b.offsetWidth})`; }
-  function pick(name, animate = true) {
-    const swap = tab !== name && (tab === 'items' || name === 'items'); tab = name; tabs.forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); under(); lay(animate);
-    if (!swap || !animate) return; // Items takes the whole page, so start at its top, and come back to the tabs
-    const sec = $('.index'); scrollTo({ top: tab === 'items' ? 0 : sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' });
-  }
-  const fromHash = () => show[location.hash.slice(1)] ? location.hash.slice(1) : null;
-  tabs.forEach(b => b.addEventListener('click', () => { if (b.dataset.tab === tab) return; pick(b.dataset.tab); history.replaceState(history.state, '', '#' + tab); }));
-  $('.tabs').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const n = tabs[(tabs.indexOf(document.activeElement) + d + tabs.length) % tabs.length]; n.focus(); n.click(); });
-  addEventListener('hashchange', () => { const t = fromHash(); if (t && t !== tab) pick(t); }, { signal });
-  narrow.addEventListener('change', () => { lay(); under(); }, { signal }); addEventListener('resize', under, { signal }); document.fonts?.ready.then(under);
-  pick(fromHash() || tab, false);
-  if (fromHash() && !(arriving && tab === 'creative')) { // a visit to the default tab starts at the top; other links jump to the bar; once more after loading, in case late styles or fonts moved it
-    const sec = $('.index'), jump = () => { scrollTo({ top: sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' }); at = scrollY; }; let at;
-    jump(); addEventListener('load', () => { if (Math.abs(scrollY - at) < 2) jump(); }, { once: true, signal });
-  }
+  // The caption under the plate: every work by number, then the date, the section and how many there are.
+  const box = $('#plate');
+  box.innerHTML = `<p>${feed.dataset.say} ${cards.map((c, n) => { const a = $('a', c), [x, ...y] = $('i', c).innerHTML.split(' '); return `<a class="nm" href="${a.getAttribute('href')}"><span class="nb"><b class="num"><span>${n + 1}</span></b> <i>${x}${y.length ? '' : '.'}</i></span>${y.length ? `<i> ${y.join(' ')}.</i>` : ''}</a>`; }).join(' ')}</p><p class="note"><i>December 2026.</i> <i>${feed.dataset.label}.</i> <i>${cards.length} Works.</i></p>`;
+  $$('a', box).forEach((a, n) => ['pointerenter', 'pointerleave', 'focus', 'blur'].forEach((e, k) => a.addEventListener(e, () => { feed.classList.toggle('look', k % 2 === 0); cards[n].classList.toggle('on', k % 2 === 0); })));
+  wide.forEach(m => m.addEventListener('change', lay, { signal })); lay();
 }
 
 // ── Copy an email address ──────────────────────────────────────────────────
@@ -185,7 +170,7 @@ $$('.player').forEach(d => {
   state(); place();
 });
 }
-let arriving = true, leave = new AbortController(); setup(leave.signal); arriving = false; // false once links swap pages in place
+let leave = new AbortController(); setup(leave.signal);
 
 // ── Scroll sound: one soft tick per section, higher near the top of the page ─
 // Generated here, no audio files: a short tone, two overtones, a quick falling knock and a little room echo.
@@ -233,7 +218,7 @@ let arriving = true, leave = new AbortController(); setup(leave.signal); arrivin
     at = part; if (!ac) wake(); if (ac.state === 'running') play(now);
   }); }, { passive: true });
   for (const e of ['resize', 'load', 'pageswapped']) addEventListener(e, settle);
-  document.addEventListener('click', e => { if (e.target.closest('[data-tab]')) settle(); }); settle();
+  settle();
 })();
 
 // ── Links inside the site swap the page in place ───────────────────────────

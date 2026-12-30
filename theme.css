@@ -1,0 +1,119 @@
+/* The caption theme: the whole site set like the caption under the Items flat lay.
+   White page, black ink, EB Garamond, italics for names, small numbered dots.
+   style.css is the live site's stylesheet, untouched. Everything different about this design is in this file. */
+:root {
+  --bg: #fff; --text: #1d1d1f; --muted: #1d1d1f; --accent: #1d1d1f; --card: #f4f4f2; --rim: #dcdcd8; --line: #1d1d1f; --hair: #1d1d1f24; --key: #fff;
+  --serif: "EB Garamond", Garamond, Georgia, serif; --edge: clamp(12px, 1.4vw, 28px);
+}
+body { font: 400 clamp(19px, 1.35vw + 3px, 26px)/1.32 var(--serif); letter-spacing: 0; }
+h1, h2, h3, strong { font-weight: 400; }
+.intro a, .ilink, .foot a, .credits a { font-weight: 400; }
+a:hover { text-decoration-thickness: 1px; text-underline-offset: .14em; }
+.wrap { width: 100%; padding-inline: var(--edge); }
+.note, .foot { font-feature-settings: "swsh"; } .note i { margin-right: .35em; }
+
+/* Numbered dots. In text they are drawn with a counter; on cards and in captions they are real elements */
+.ilinks, .shots, .exp { counter-reset: dot; }
+.ilink::before, .shot::after, .exp li::before {
+  counter-increment: dot; content: counter(dot); display: inline-block; flex: none; width: 1.6129em; height: 1.6129em; border-radius: 50%;
+  background: var(--text); color: #fff; font: 600 .508em/1.6129 "Host Grotesk", system-ui, sans-serif; letter-spacing: 0; text-align: center; text-decoration: none;
+}
+.num { font-size: .82em; vertical-align: -.08em; overflow: hidden; }
+
+/* Intro */
+.intro, .detail .intro { width: min(100%, 25.5em); padding: clamp(56px, 7vw, 112px) var(--edge) 0; }
+.intro > p { margin-top: .8em; }
+.top, .detail .top { margin-bottom: 1.6em; }
+h1 { font-size: 1em; line-height: 1.32; }
+.role { line-height: 1.32; font-style: italic; }
+.study { margin-bottom: 0; white-space: normal; }
+.brand { font-style: italic; } .period { color: #ff6a00; } .brand img { height: .82em; vertical-align: -.08em; margin-right: .24em; } .brand img[src*="ball"] { height: .86em; vertical-align: -.1em; }
+.intro > p a { font-style: italic; text-decoration: underline; text-decoration-color: #1d1d1f40; text-decoration-thickness: 1px; text-underline-offset: .14em; } .intro > p a:hover { text-decoration-color: currentColor; }
+.ilinks, .detail .ilinks { display: block; margin-top: 1.4em; }
+.ilink { display: inline; margin-right: .42em; line-height: inherit; font-style: italic; transition: none; white-space: nowrap; }
+.ilink::before { margin-right: .5em; vertical-align: .22em; }
+.ilink::after { content: "."; }
+.ilink .label, .copy-label { overflow: visible; text-decoration: underline; text-decoration-color: #1d1d1f40; text-decoration-thickness: 1px; text-underline-offset: .14em; }
+.ilink:hover { transform: none; } .ilink:hover :is(.label, .copy-label) { text-decoration-color: currentColor; }
+.swap { display: none; }
+
+/* Four names in their company's lettering. qevora and atomoly use Host Grotesk. Penn's and Temple's logos are custom
+   lettering, so these are the closest free fonts: Buenard Bold for Penn Engineering, Gupter Bold for Temple Health */
+@font-face { font-family: "Buenard"; src: url("assets/fonts/buenard-bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Gupter"; src: url("assets/fonts/gupter.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+.intro > p a:is(.brand, [href*="templehealth.org"], [href*="seas.upenn.edu"]) { font-style: normal; }
+.brand:is([href*="qevora.dev/about"], [href*="atomoly"]) { font-family: "Host Grotesk", system-ui, sans-serif; font-size: .9em; letter-spacing: -.04em; }
+.intro .brand[href*="qevora.dev/about"] { font-weight: 600; } .intro .brand[href*="atomoly"] { font-weight: 500; }
+.intro > p a[href*="seas.upenn.edu"] { font-family: "Buenard", var(--serif); font-weight: 700; letter-spacing: -.01em; }
+.intro > p a[href*="templehealth.org"] { font-family: "Gupter", var(--serif); font-weight: 700; letter-spacing: .01em; }
+
+/* The bar at the top: every section has its own page */
+.menu { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; padding-top: 20px; }
+.menu .back { min-height: 0; align-items: baseline; color: var(--text); } .menu .back svg { align-self: center; }
+.tabs { gap: 1em; margin-left: auto; white-space: nowrap; }
+.menu a { position: relative; } .menu a::after { content: ""; position: absolute; inset: -10px -.3em; }
+.tabs a { padding-bottom: .12em; border-bottom: 1px solid transparent; color: var(--text); font-style: italic; transition: opacity .25s, border-color .25s; }
+.tabs a:hover, .tabs [aria-current] { border-color: currentColor; text-decoration: none; }
+.list .tabs a:not([aria-current], :hover) { opacity: .62; }
+.list .index { padding-top: clamp(28px, 3vw, 48px); }
+.lay .foot { display: none; } .lay main { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+.lay .index { display: flex; flex: 1; padding: 24px 12px 16px; } .lay #feed { display: flex; flex: 1; min-width: 0; align-items: stretch; }
+
+/* Index */
+.index { padding-top: clamp(72px, 8vw, 130px); }
+.front { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; } .front .foot { margin: auto 0 0; }
+#feed, .col { gap: 12px; }
+.card > a, .card > a:hover, .card > a:focus-visible, .art { border-radius: 0; }
+.card > a:hover { outline: 0; box-shadow: none; } .card > a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.card { transition: opacity .3s; }
+.pin, .go { display: none; }
+.cap-row { display: flex; justify-content: flex-start; align-items: baseline; gap: .35em; padding: 6px 0 8px; font-size: .82em; line-height: 1.2; }
+.cap-row .num { flex: none; font-size: 1em; vertical-align: 0; transform: translateY(.12em); }
+.win { border-width: 3px; border-radius: 8px; } .win img { border-radius: 5px; } .sheet { border-radius: 0; box-shadow: 0 0 0 1px var(--rim), 0 10px 24px #0000001a; }
+/* Computer screens stacked like the research papers: the last one lies in front, up to three peek out behind it */
+.art-screens .sheet { width: 68%; left: 16%; top: 38%; box-shadow: 0 0 0 1px #ffffff2e, 0 10px 24px #00000040; transition: transform .5s var(--out); }
+.art-screens .sheet:nth-last-child(2) { left: 5%; top: 15%; transform: rotate(-7deg); }
+.art-screens .sheet:nth-last-child(3) { left: 28%; top: 17%; transform: rotate(8deg); }
+.art-screens .sheet:nth-last-child(4) { left: 23%; top: 52%; transform: rotate(5deg); }
+.art-screens:not(:has(.sheet:nth-child(4))) .sheet { margin-top: 7%; }
+.card a:hover .art-screens .sheet:nth-last-child(1) { transform: translateY(-3%); }
+.card a:hover .art-screens .sheet:nth-last-child(2) { transform: rotate(-10deg) translate(-3%, -5%); }
+.card a:hover .art-screens .sheet:nth-last-child(3) { transform: rotate(11deg) translate(4%, -5%); }
+.card a:hover .art-screens .sheet:nth-last-child(4) { transform: rotate(8deg) translate(4%, 6%); }
+.cap { border-radius: 8px; border-bottom-width: 3px; font: italic 400 clamp(14px, 1.2vw, 20px)/1.3 var(--serif); } .art-keys { gap: 8px; }
+@media (hover: hover) {
+  .cap-row i { opacity: 0; transition: opacity .25s; } .card:hover .cap-row i, .card:focus-within .cap-row i, .card.on .cap-row i { opacity: 1; }
+  #feed.look .card:not(.on), #feed:has(.card > a:hover) .card:not(:hover) { opacity: .28; }
+}
+.plate { margin-top: clamp(40px, 6vw, 96px); } .plate[hidden] { display: none; }
+.plate p + p { margin-top: .45em; } .plate a { color: inherit; } .plate a:hover { text-decoration: none; } .plate a:hover i { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .14em; }
+.kit figcaption { font-size: 1em; }
+
+/* Project pages and About */
+.detail h1 { font-size: 1.9em; line-height: 1.08; letter-spacing: -.01em; }
+.detail .role { margin-top: .5em; }
+.back { font-style: italic; gap: .35em; }
+.stack { display: block; margin-top: 1.2em; font-size: 1em; } .stack li { display: inline; padding: 0; border: 0; background: none; font-style: italic; } .stack li::after { content: ", "; } .stack li:last-child::after { content: "."; }
+.shots { margin-top: clamp(56px, 6vw, 100px); gap: 40px 12px; } .shots.wide, .shots.single, .shots.trio, .shots.square { max-width: none; }
+.shots.wide, .shots.trio { grid-template-columns: repeat(2, minmax(0, 1fr)); } .shots.single { max-width: 1500px; margin-inline: auto; } .shots.square { max-width: 1000px; }
+.shot, .phones .shot { position: relative; overflow: visible; border-radius: 0; } .shot:hover, .shot:not(.phones .shot):hover { transform: none; box-shadow: none; }
+.shot::after { position: absolute; left: 0; top: calc(100% + 7px); font-size: 12px; }
+.pages .shot { box-shadow: 0 0 0 1px var(--rim); }
+.shots.phones, .shots.pages { gap: 16px; padding-block: 2px 44px; scroll-padding-inline: var(--edge); }
+.detail .plate { margin-top: 52px; } .detail .phones + .plate, .detail .pages + .plate { margin-top: 20px; }
+.sound { background: var(--text); color: #fff; border-radius: 99px; font: italic 400 17px/1 var(--serif); }
+.controls input { --on: #fff; } .controls button:hover, .controls button:active { color: #ffffffa6; } .c-time { font-size: 16px; }
+.credits { max-width: none; font-size: .82em; line-height: 1.35; font-style: italic; }
+.nextup { margin-top: clamp(56px, 6vw, 100px); } .nextup a { font-size: 1em; padding: .8em 0; } .nextup strong { font-style: italic; } .nextup svg { color: var(--text); }
+.detail h2 { font-size: 1em; margin-top: 2.6em; } .facts { margin-top: .6em; } .facts div { padding: .35em 0; } .facts dd { font-style: italic; }
+.exp li { padding: .8em 0; gap: .55em; } .exp li::before { margin-top: .75em; } .exp img { width: .95em; height: .95em; margin-top: .19em; border-radius: 4px; } .exp img[src*="ball"] { border-radius: 0; } .exp h3 { font-size: 1em; } .exp .what { font-style: italic; } .exp .when { color: #1d1d1f99; font-style: italic; }
+.zoom img { border-radius: 0; } .zoom button { color: #fff; font-family: var(--serif); }
+.foot { padding-block: clamp(56px, 6vw, 100px) 20px; font-size: 1em; font-style: italic; gap: .2em 1em; } .foot span::after, .foot a::after { content: "."; } .foot nav { gap: .6em; font-feature-settings: normal; }
+
+@media (max-width: 640px) {
+  body { font-size: 19px; } .intro, .detail .intro { padding-top: 40px; }
+  .top { margin-bottom: 1.2em; } .index { padding-top: 64px; }
+  .menu { padding-top: 16px; font-size: clamp(13.6px, 4.4vw, 19px); gap: clamp(8px, 2.7vw, 18px); } .tabs { gap: clamp(8px, 2.7vw, 18px); } .home .tabs { margin-left: 0; } .list .menu { font-size: clamp(12.4px, 4vw, 19px); align-items: center; } .list .menu, .list .tabs { gap: clamp(7px, 2.3vw, 18px); } .menu .back svg { width: 1em; height: 1em; } .menu .back span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #feed, .col { gap: 8px; } .cap-row { font-size: 15px; } .shots.wide, .shots.trio { grid-template-columns: 1fr; }
+  .c-time { font-size: 14px; margin-inline: 3px; } .art-keys { gap: 5px; padding: 5%; } .cap { padding: .4em .6em; font-size: 12px; border-radius: 6px; }
+}
