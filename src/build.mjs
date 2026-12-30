@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto';
 
 const root = new URL('../', import.meta.url);
 const read = p => readFileSync(new URL(p, root), 'utf8');
-const { items, experience } = JSON.parse(read('src/content.json'));
+const { items, experience, kit } = JSON.parse(read('src/content.json'));
 const SITE = 'https://jace.qevora.dev/';
 const DESC = 'Jace E. Roman is a Temple University student, computational researcher, and founder of qevora and atomoly.';
 const v = p => createHash('sha1').update(read(p)).digest('hex').slice(0, 8);
@@ -108,6 +108,13 @@ const ART = {
 const name = i => i.short || i.title;
 const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 1)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><span>${esc(name(i))}</span><span>${i.tag}</span></p></article>`;
 
+// The flat lay of everyday things: cut-outs placed by hand, numbered, with the names in the caption below.
+const flat = [['wide', ''], ['phone', 'p']];
+const tall = k => Math.max(...kit.items.flatMap(i => i.pieces.map(p => p[k][1] + p[k][2] * p.h / p.w))).toFixed(0);
+const num = n => `<b class="num"><span>${n + 1}</span></b>`;
+const piece = (p, i, n, first) => `<span class="it" style="--n:${n};${flat.map(([k, s]) => ['x', 'y', 'w'].map((a, j) => `--${s}${a}:${p[k][j]}`).join(';')).join(';')}"><img src="${p.img}" alt="${first ? esc(i.name) : ''}" width="${p.w}" height="${p.h}" decoding="async" loading="lazy">${first ? num(n).replace('<b', '<b aria-hidden="true"') : ''}</span>`;
+const flatlay = `<figure class="kit"><div class="flat" style="--h:${tall('wide')};--ph:${tall('phone')}">${kit.items.map((i, n) => i.pieces.map((p, k) => piece(p, i, n, !k)).join('')).join('')}</div><figcaption><p>${kit.intro} ${kit.items.map((i, n) => `<span class="nm">${esc(`${i.name}.`).replace(/^(\S+)(.*)$/, `<span class="nb">${num(n)} <i>$1</i></span><i>$2</i>`)}</span>`).join(' ')}</p><p class="note">${kit.note.map(t => `<i>${t}</i>`).join(' ')}</p></figcaption></figure>`;
+
 page({
   path: 'index.html', title: 'Jace E. Roman', desc: DESC,
   schema: `<script type="application/ld+json">\n${read('src/schema.json')}</script>\n`,
@@ -124,8 +131,9 @@ ${email('jace.roman@temple.edu')}
 ${email('jace@qevora.dev')}</div>
 </section>
 <section class="wrap index" aria-labelledby="index-title">
-<div class="bar rise"><h2 id="index-title">Index</h2><div class="tabs" role="group" aria-label="Filter the index"><button type="button" data-tab="featured" aria-pressed="false">Featured</button><button type="button" data-tab="creative" aria-pressed="true">Creative direction</button><button type="button" data-tab="projects" aria-pressed="false">Projects</button><button type="button" data-tab="research" aria-pressed="false">Research</button><span class="underline" aria-hidden="true"></span></div></div>
-<div id="feed" class="rise">${items.map(card).join('\n')}</div>
+<div class="bar rise"><h2 id="index-title">Index</h2><div class="tabs" role="group" aria-label="Filter the index"><button type="button" data-tab="featured" aria-pressed="false">Featured</button><button type="button" data-tab="creative" aria-pressed="true">Creative direction</button><button type="button" data-tab="projects" aria-pressed="false">Projects</button><button type="button" data-tab="research" aria-pressed="false">Research</button><button type="button" data-tab="items" aria-pressed="false">Items</button><span class="underline" aria-hidden="true"></span></div></div>
+<div id="feed" class="rise">${items.map(card).join('\n')}
+${flatlay}</div>
 </section>
 </main>
 ${footer}`,

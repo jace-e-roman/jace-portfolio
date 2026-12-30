@@ -1,4 +1,6 @@
 @font-face { font-family: "Host Grotesk"; src: url("assets/fonts/host-grotesk.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("assets/fonts/eb-garamond.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "EB Garamond"; src: url("assets/fonts/eb-garamond-italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
 @view-transition { navigation: auto; }
 
 :root {
@@ -164,6 +166,29 @@ h1 { font-size: 18px; line-height: 1.4; }
 .foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-block: 140px 48px; font-size: 15px; } .foot nav { display: flex; gap: 18px; }
 .nextup ~ .foot, .detail .foot { padding-top: 72px; }
 
+/* Items: a flat lay that takes the whole page. Positions come from content.json, in 2000ths of its width (1000ths in the phone layout) */
+:root:has([data-tab="items"][aria-pressed="true"]) {
+  --bg: #fff;
+  .rays { visibility: hidden; } .intro, .foot { display: none; }
+  .home { display: block; width: auto; margin: 0; padding: 0; }
+  .home .index { display: flex; flex-direction: column; width: auto; min-height: 100vh; min-height: 100svh; margin: 0; padding: 20px 12px 16px; }
+  .home .bar { margin-bottom: 24px; }
+  #feed { display: flex; flex: 1; align-items: stretch; }
+}
+.kit { container-type: inline-size; grid-column: 1 / -1; flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; margin: 0; color: #1d1d1f; }
+.flat { --u: .05cqw; --dot: clamp(11px, 1cqw, 20px); position: relative; height: calc(var(--h) * var(--u) + 2cqw); }
+.it { position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(var(--w) * var(--u)); }
+.it img { display: block; width: 100%; height: auto; }
+.it .num { position: absolute; left: 0; top: calc(100% + .3cqw); }
+@container (max-width: 760px) { .flat { --u: .1cqw; --dot: clamp(11px, 3.8cqw, 22px); height: calc(var(--ph) * var(--u) + 5cqw); } .it { left: calc(var(--px) * var(--u)); top: calc(var(--py) * var(--u)); width: calc(var(--pw) * var(--u)); } }
+.kit.in .it { animation: card-in .5s var(--out) calc(var(--n) * 45ms) both; }
+.num { display: inline-block; width: 1em; height: 1em; border-radius: 50%; background: #1d1d1f; color: #fff; font: 600 var(--dot, .82em)/1 "Host Grotesk", system-ui, sans-serif; letter-spacing: 0; text-align: center; }
+.num span { display: block; font-size: .62em; line-height: 1.6129; }
+.kit figcaption { font: 400 clamp(17px, 1.25cqw, 26px)/1.32 "EB Garamond", Garamond, Georgia, serif; letter-spacing: 0; }
+.kit figcaption p + p { margin-top: .45em; }
+.kit figcaption .num { vertical-align: -.08em; overflow: hidden; }
+.nm { margin-right: .3em; } .nb { white-space: nowrap; } .note i { margin-right: .35em; font-feature-settings: "swsh"; }
+
 /* Entrance */
 .js .rise { animation: rise .7s var(--out) calc(var(--d, 0) * 45ms) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
@@ -172,7 +197,7 @@ h1 { font-size: 18px; line-height: 1.4; }
   .study { margin-bottom: 0; white-space: normal; text-wrap: balance; }
   .wrap { padding-inline: 20px; } .intro { padding-top: 72px; } .top { margin-bottom: 48px; } .ilinks { margin-top: 48px; } .index { padding-top: 120px; }
   .sound { top: 8px; right: 8px; min-height: 40px; padding: 0 12px; font-size: 14px; }
-  .bar { margin-bottom: 28px; font-size: clamp(12.5px, 4vw, 16px); justify-content: flex-start; } .tabs { gap: clamp(10px, 3.4vw, 18px); white-space: nowrap; }
+  .bar { margin-bottom: 28px; font-size: clamp(11.8px, 3.7vw, 16px); justify-content: flex-start; } .tabs { gap: clamp(9px, 3vw, 18px); white-space: nowrap; }
   #feed { grid-template-columns: 1fr; } .shots { gap: 14px; } .shots.wide, .shots.trio { grid-template-columns: 1fr; } .detail h1 { font-size: 24px; } .cap { font-size: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {

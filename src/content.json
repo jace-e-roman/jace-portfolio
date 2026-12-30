@@ -2634,5 +2634,179 @@
       "role": "Vice President",
       "text": "Led community cleanup initiatives and coordinated volunteer efforts to improve environmental conditions across Philadelphia neighborhoods."
     }
-  ]
+  ],
+  "kit": {
+    "intro": "A flat lay of the things I use all the time, at my desk and everywhere else.",
+    "note": [
+      "December 2026.",
+      "Personal collection.",
+      "Everyday carry.",
+      "13 Objects."
+    ],
+    "items": [
+      {
+        "name": "iPad Pro 2020",
+        "pieces": [
+          {
+            "img": "assets/items/ipad.png",
+            "w": 760,
+            "h": 992,
+            "wide": [0, 0, 350],
+            "phone": [0, 846, 430]
+          }
+        ]
+      },
+      {
+        "name": "MacBook Pro M5, silver",
+        "pieces": [
+          {
+            "img": "assets/items/macbook.png",
+            "w": 1200,
+            "h": 843,
+            "wide": [359, 0, 580],
+            "phone": [0, 0, 640]
+          }
+        ]
+      },
+      {
+        "name": "iPhone 18 Pro Max, blue",
+        "pieces": [
+          {
+            "img": "assets/items/iphone.png",
+            "w": 560,
+            "h": 1160,
+            "wide": [948, 0, 195],
+            "phone": [653, 0, 330]
+          }
+        ]
+      },
+      {
+        "name": "Beats 360, cream",
+        "pieces": [
+          {
+            "img": "assets/items/beats.png",
+            "w": 700,
+            "h": 799,
+            "wide": [1151, 0, 332],
+            "phone": [600, 1150, 400]
+          }
+        ]
+      },
+      {
+        "name": "Apple woven USB-C cable x2",
+        "pieces": [
+          {
+            "img": "assets/items/cable.png",
+            "w": 760,
+            "h": 812,
+            "wide": [1489, 0, 205],
+            "phone": [0, 1468, 280]
+          }
+        ]
+      },
+      {
+        "name": "DJI Mic Mini",
+        "pieces": [
+          {
+            "img": "assets/items/mic-1.png",
+            "w": 360,
+            "h": 410,
+            "wide": [1698, 12, 148],
+            "phone": [647, 1621, 170]
+          },
+          {
+            "img": "assets/items/mic-2.png",
+            "w": 360,
+            "h": 432,
+            "wide": [1852, 0, 148],
+            "phone": [830, 1614, 170]
+          }
+        ]
+      },
+      {
+        "name": "Dolce & Gabbana glasses, spotted brown",
+        "pieces": [
+          {
+            "img": "assets/items/glasses.png",
+            "w": 846,
+            "h": 277,
+            "wide": [0, 490, 400],
+            "phone": [480, 799, 520]
+          }
+        ]
+      },
+      {
+        "name": "Relay Q, blue cap",
+        "pieces": [
+          {
+            "img": "assets/items/relay.png",
+            "w": 900,
+            "h": 278,
+            "wide": [0, 624, 400],
+            "phone": [490, 985, 510]
+          }
+        ]
+      },
+      {
+        "name": "AULA S75 Pro, purple on white",
+        "pieces": [
+          {
+            "img": "assets/items/keyboard.png",
+            "w": 1200,
+            "h": 529,
+            "wide": [409, 442, 640],
+            "phone": [0, 511, 622]
+          }
+        ]
+      },
+      {
+        "name": "Google Fitbit, black band",
+        "pieces": [
+          {
+            "img": "assets/items/fitbit.png",
+            "w": 440,
+            "h": 566,
+            "wide": [1058, 416, 195],
+            "phone": [360, 1411, 190]
+          }
+        ]
+      },
+      {
+        "name": "AirPods Pro",
+        "pieces": [
+          {
+            "img": "assets/items/airpods.png",
+            "w": 480,
+            "h": 365,
+            "wide": [1261, 388, 205],
+            "phone": [24, 1817, 210]
+          }
+        ]
+      },
+      {
+        "name": "T3 Code",
+        "pieces": [
+          {
+            "img": "assets/items/t3.png",
+            "w": 440,
+            "h": 440,
+            "wide": [1514, 238, 115],
+            "phone": [248, 1712, 115]
+          }
+        ]
+      },
+      {
+        "name": "UGREEN 240W USB-C cable with mini screen, black braided",
+        "pieces": [
+          {
+            "img": "assets/items/ugreen.png",
+            "w": 1000,
+            "h": 631,
+            "wide": [1520, 203, 480],
+            "phone": [330, 1873, 670]
+          }
+        ]
+      }
+    ]
+  }
 }

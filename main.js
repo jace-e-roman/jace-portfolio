@@ -63,13 +63,14 @@ const feed = $('#feed');
 if (feed) {
   const cards = $$('.card', feed), tabs = $$('[data-tab]'), line = $('.underline'), narrow = matchMedia('(max-width: 640px), (min-width: 1040px) and (max-width: 1239px)'), beside = matchMedia('(min-width: 1040px)'); // one column of cards on phones, and where the intro takes the left side of a small laptop
   const cols = [0, 1].map(() => Object.assign(document.createElement('div'), { className: 'col' }));
-  const show = { featured: c => 'featured' in c.dataset, projects: c => c.dataset.kind === 'project', research: c => c.dataset.kind === 'research', creative: c => c.dataset.kind === 'creative' };
+  const show = { featured: c => 'featured' in c.dataset, projects: c => c.dataset.kind === 'project', research: c => c.dataset.kind === 'research', creative: c => c.dataset.kind === 'creative', items: () => false }, kit = $('.kit', feed); // items: the flat lay, not cards
   // Short silent previews play only while their card is on screen, and stay still for reduced motion.
   const clips = $$('.art-clip video', feed), eye = new IntersectionObserver(l => l.forEach(({ target: v, isIntersecting: on }) => { if (on && !still.matches) v.play().catch(() => {}); else v.pause(); }), { threshold: .25 });
   const watch = () => clips.forEach(v => { v.muted = true; eye.unobserve(v); eye.observe(v); }); // moving a card pauses its video, so look again
   still.addEventListener('change', watch, { signal }); signal.addEventListener('abort', () => eye.disconnect());
   let tab = 'creative'; // the default
   function lay(animate) {
+    if (tab === 'items') { kit.classList.toggle('in', !!animate); feed.classList.remove('cols'); feed.replaceChildren(kit); return; }
     const list = cards.filter(show[tab]), tall = [0, 0], use = narrow.matches ? 1 : 2;
     cols.forEach(c => c.replaceChildren());
     list.forEach((card, n) => {
@@ -79,7 +80,11 @@ if (feed) {
     feed.classList.add('cols'); feed.replaceChildren(...cols.slice(0, use)); watch();
   }
   function under() { const b = tabs.find(b => b.dataset.tab === tab); line.style.transform = `translateX(${b.offsetLeft}px) scaleX(${b.offsetWidth})`; }
-  function pick(name, animate = true) { tab = name; tabs.forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); under(); lay(animate); }
+  function pick(name, animate = true) {
+    const swap = tab !== name && (tab === 'items' || name === 'items'); tab = name; tabs.forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === tab)); under(); lay(animate);
+    if (!swap || !animate) return; // Items takes the whole page, so start at its top, and come back to the tabs
+    const sec = $('.index'); scrollTo({ top: tab === 'items' || beside.matches ? 0 : sec.offsetTop + parseFloat(getComputedStyle(sec).paddingTop) - 32, behavior: 'instant' });
+  }
   const fromHash = () => show[location.hash.slice(1)] ? location.hash.slice(1) : null;
   tabs.forEach(b => b.addEventListener('click', () => { if (b.dataset.tab === tab) return; pick(b.dataset.tab); history.replaceState(history.state, '', '#' + tab); }));
   $('.tabs').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const n = tabs[(tabs.indexOf(document.activeElement) + d + tabs.length) % tabs.length]; n.focus(); n.click(); });
