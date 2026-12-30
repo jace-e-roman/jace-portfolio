@@ -2641,7 +2641,7 @@
     "note": [
       "December 2026.",
       "Personal collection.",
-      "18 Objects."
+      "20 Objects."
     ],
     "items": [
       {
@@ -2667,6 +2667,13 @@
             "wide": [359, 0, 580],
             "phone": [0, 0, 640],
             "num": "top:100%"
+          },
+          {
+            "img": "assets/items/qevora-sticker.webp",
+            "w": 900,
+            "h": 802,
+            "wide": [778, 257, 108],
+            "phone": [462, 284, 119]
           }
         ]
       },
@@ -2841,7 +2848,7 @@
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
-            "phone": [0, 2640, 1000],
+            "phone": [0, 2750, 1000],
             "num": "top:85%"
           }
         ]
@@ -2854,7 +2861,7 @@
             "w": 2600,
             "h": 211,
             "wide": [0, 1005, 2000],
-            "phone": [0, 2840, 1000],
+            "phone": [0, 2950, 1000],
             "num": "top:50%"
           }
         ]
@@ -2883,6 +2890,32 @@
             "phone": [800, 2302, 200],
             "paper": true,
             "link": "projects/aegis.html",
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
+        "name": "Claude Code",
+        "pieces": [
+          {
+            "img": "assets/items/claude-code.svg",
+            "w": 1563,
+            "h": 270,
+            "wide": [1398, 654, 412],
+            "phone": [70, 2472, 660],
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
+        "name": "Apple Pencil (USB-C)",
+        "pieces": [
+          {
+            "img": "assets/items/apple-pencil.png?v=2",
+            "w": 1800,
+            "h": 104,
+            "wide": [450, 726, 599],
+            "phone": [70, 2656, 860],
             "num": "top:100%"
           }
         ]
