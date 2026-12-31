@@ -143,7 +143,7 @@ const top = s => `<a class="home-link" href="index.html" aria-label="Home">${BAL
 const HI = 'Hi, I’m Jace, a software engineer &amp; researcher. Student @ Temple University';
 const link = k => SOCIAL.find(s => s[2] === k || s[0] === k)[1];
 const PHRASES = [
-  ['Founder of qevora', 'https://qevora.dev/about/', 'qevora'], ['and atomoly', 'https://atomoly.qevora.dev', 'atomoly'],
+  ['Founder of qevora', 'https://qevora.dev/about/', 'qevora'], ['&amp;&nbsp;atomoly', 'https://atomoly.qevora.dev', 'atomoly'],
   ['previous intern @ UPenn Engineering', 'https://www.seas.upenn.edu', 'upenn'], ['&amp;&nbsp;Temple Hospital', 'https://www.templehealth.org', 'temple'],
   ['the featured work', 'featured.html', 'featured'], ['the creative direction', 'creative.html', 'creative'], ['the projects', 'projects.html', 'projects'], ['the research', 'research.html', 'research'], ['my life outside work', 'items.html', 'items'],
   ['about me (work experience)', 'about.html', 'about'], ['the LinkedIn', link('linkedin'), 'linkedin'], ['the code on GitHub', link('github'), 'github'], ['the citations', link('scholar'), 'googlescholar'],
