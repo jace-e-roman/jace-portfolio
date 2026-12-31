@@ -21,6 +21,7 @@ main { padding-bottom: 7.2em; } .foot { z-index: 0; }
 /* The phrases */
 .list { max-width: 19.2em; margin-top: .42em; font-size: var(--say); line-height: 1.165; letter-spacing: -.026em; }
 .say { display: inline-block; margin-right: .46em; color: var(--accent); white-space: nowrap; } .say .nb, .say b { font-weight: 400; } .say .nb { white-space: nowrap; }
+.say:has(+ .and) { margin-right: 0; } /* “& …” carries on the phrase before it: one plain space */
 .say b { background: linear-gradient(currentColor, currentColor) 0 94% / 0 .045em no-repeat; transition: background-size .45s var(--out); } .say:is(:hover, :focus-visible) b { background-size: 100% .045em; }
 .ico { display: inline-block; width: .92em; height: .92em; margin-left: .16em; vertical-align: -.14em; overflow: visible; transition: transform .45s var(--back); }
 .ico.logo { margin-left: .2em; width: auto; height: .74em; vertical-align: -.07em; border-radius: .06em; } .ico.px { border-radius: 0; } .ico.word { height: .4em; margin-left: .2em; vertical-align: .03em; }

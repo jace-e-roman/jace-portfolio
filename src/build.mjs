@@ -137,7 +137,7 @@ const SECTIONS = [
 // The page's voice: words that arrive one by one, phrases that end in a picture, and the bar at the bottom.
 const BALL = mark(read('assets/qevora-ball.svg'));
 const words = s => s.split(' ').map((w, n) => `<span class="w" style="--i:${n}">${w}</span>`).join(' ');
-const say = ([label, url, pic], n = 0) => { const w = label.split(' '), last = w.pop(); return `<a class="say" href="${url}"${ext(url)} style="--i:${n}">${w.length ? `<b>${w.join(' ')} </b>` : ''}<span class="nb"><b>${last}</b>${pics[pic]}</span></a>`; };
+const say = ([label, url, pic], n = 0) => { const w = label.split(' '), last = w.pop(); return `<a class="say${label.startsWith('&amp;') ? ' and' : ''}" href="${url}"${ext(url)} style="--i:${n}">${w.length ? `<b>${w.join(' ')} </b>` : ''}<span class="nb"><b>${last}</b>${pics[pic]}</span></a>`; };
 const stay = (lead, label, url, pic) => `<div class="stay"><p><span>${lead}</span> <a class="btn" href="${url}">${label}${pics[pic]}</a></p></div>`;
 const top = s => `<a class="home-link" href="index.html" aria-label="Home">${BALL}</a>\n<h1>${words(s)}</h1>`;
 const HI = 'Hi, I’m Jace, a software engineer &amp; researcher. Student @ Temple University';

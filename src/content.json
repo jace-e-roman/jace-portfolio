@@ -2647,7 +2647,7 @@
     "note": [
       "December 2026.",
       "Personal collection.",
-      "22 Objects."
+      "23 Objects."
     ],
     "items": [
       {
@@ -2904,14 +2904,14 @@
       },
       {
         "name": "Apple Pencil (USB-C)",
-        "onPhone": 20,
+        "onPhone": 21,
         "pieces": [
           {
             "img": "assets/items/apple-pencil.png?v=2",
             "w": 1800,
             "h": 104,
             "wide": [549, 732, 360],
-            "phone": [70, 2554, 520],
+            "phone": [70, 2688, 520],
             "num": "top:100%"
           }
         ]
@@ -2962,28 +2962,42 @@
       },
       {
         "name": "GitHub commit graph",
-        "onPhone": 21,
+        "onPhone": 22,
         "pieces": [
           {
             "img": "assets/items/commits.svg?v=2",
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
-            "phone": [0, 2642, 1000],
+            "phone": [0, 2776, 1000],
             "num": "top:85%"
           }
         ]
       },
       {
+        "name": "Apple Developer",
+        "onPhone": 20,
+        "pieces": [
+          {
+            "img": "assets/items/apple-developer.svg",
+            "w": 2048,
+            "h": 370,
+            "wide": [1265, 840, 545],
+            "phone": [70, 2545, 500],
+            "num": "top:100%"
+          }
+        ]
+      },
+      {
         "name": "Rowing Oar",
-        "onPhone": 22,
+        "onPhone": 23,
         "pieces": [
           {
             "img": "assets/items/oar.png",
             "w": 2600,
             "h": 211,
             "wide": [0, 1005, 2000],
-            "phone": [0, 2842, 1000],
+            "phone": [0, 2976, 1000],
             "num": "top:50%"
           }
         ]
