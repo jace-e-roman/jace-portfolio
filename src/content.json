@@ -2982,7 +2982,7 @@
             "img": "assets/items/apple-developer.svg",
             "w": 2048,
             "h": 370,
-            "wide": [1265, 840, 545],
+            "wide": [1265, 758, 545],
             "phone": [70, 2545, 500],
             "num": "top:100%"
           }
