@@ -164,6 +164,12 @@
           "h": 1153
         },
         {
+          "src": "assets/qevora-studio/github.webp",
+          "alt": "qevora Studio GitHub page with changed files ready to commit, a push button and the project’s history",
+          "w": 1800,
+          "h": 1153
+        },
+        {
           "src": "assets/qevora-studio/check.webp",
           "alt": "qevora Studio manuscript check listing what to review before submitting a paper",
           "w": 1800,
@@ -1822,7 +1828,7 @@
       "art": {
         "type": "clip",
         "img": "assets/creative/manuscript-check-card.webp",
-        "video": "assets/creative/manuscript-check-card.mp4?v=2"
+        "video": "assets/creative/manuscript-check-card.mp4?v=3"
       },
       "paras": [
         "Directed a 40-second product film for the manuscript check in <a href=\"projects/qevora-studio.html\">qevora Studio</a>. It opens on a figure full of misspelled labels, asks who will notice first, then shows the app pointing to the evidence and redrawing the chart in R from the author’s own numbers."
@@ -1842,7 +1848,7 @@
           "alt": "qevora Studio manuscript check film, 40 seconds",
           "w": 1920,
           "h": 1080,
-          "video": "assets/creative/manuscript-check.mp4?v=2",
+          "video": "assets/creative/manuscript-check.mp4?v=3",
           "sound": true
         }
       ],
