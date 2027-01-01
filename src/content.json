@@ -536,6 +536,85 @@
       }
     },
     {
+      "slug": "mewing-scoping-review",
+      "title": "Sustained Lingual Pressure, Craniofacial Adaptation, and Nasal Respiration in Adults: A Scoping Review Protocol and Preliminary Evidence Synthesis Underlying Mewing",
+      "short": "Mewing Scoping Review",
+      "kind": "research",
+      "tag": "Biomedical",
+      "art": {
+        "type": "sheets",
+        "imgs": [
+          "assets/research/mewing-scoping-review/4.webp?v=24c85540880c",
+          "assets/research/mewing-scoping-review/3.webp?v=24c85540880c",
+          "assets/research/mewing-scoping-review/1.webp?v=24c85540880c"
+        ]
+      },
+      "paras": [
+        "Plans a review of what research says about mewing: whether steady tongue pressure can change an adult’s jaw or breathing. A first PubMed search found 529 papers on related topics. Only six published since 2015 name mewing, and none of the available abstracts measured jaw or airway changes in adults who do it.",
+        "A rough estimate puts a tongue pushing as hard as it can at 17–30 N, against 132–158 N of resistance to jaw expansion in one computer model. That doesn’t settle the question. Four more databases, full-text reading and a second reviewer are still to come. This is not medical advice."
+      ],
+      "stack": [
+        "Scoping review",
+        "PRISMA-ScR",
+        "PubMed E-utilities",
+        "Biomechanics",
+        "Python",
+        "R",
+        "LaTeX"
+      ],
+      "links": [
+        [
+          "qevora.biomedical",
+          "https://qevora.dev/biomedical/"
+        ]
+      ],
+      "images": [
+        {
+          "src": "assets/research/mewing-scoping-review/1.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 1 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/mewing-scoping-review/2.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 2 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/mewing-scoping-review/3.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 3 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/mewing-scoping-review/4.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 4 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/mewing-scoping-review/5.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 5 of 6",
+          "w": 1120,
+          "h": 1584
+        },
+        {
+          "src": "assets/research/mewing-scoping-review/6.webp?v=24c85540880c",
+          "alt": "Mewing scoping review manuscript, page 6 of 6",
+          "w": 1120,
+          "h": 1584
+        }
+      ],
+      "pdf": "assets/research/mewing-scoping-review.pdf?v=24c85540880c",
+      "aspect": "1 / 1",
+      "paper": {
+        "title": "Sustained Lingual Pressure, Craniofacial Adaptation, and Nasal Respiration in Adults: A Scoping Review Protocol and Preliminary Evidence Synthesis Underlying Mewing",
+        "date": "2027-01-01",
+        "pdf": "assets/research/mewing-scoping-review.pdf"
+      }
+    },
+    {
       "slug": "philadelphia-bei",
       "title": "Philadelphia BEI",
       "kind": "project",
