@@ -188,9 +188,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/aegis-wartime-ai-reliability/3.webp?v=b4142a01eeff",
-          "assets/research/aegis-wartime-ai-reliability/2.webp?v=b4142a01eeff",
-          "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff"
+          "assets/research/aegis-wartime-ai-reliability/3.webp?v=7fa0066facee",
+          "assets/research/aegis-wartime-ai-reliability/2.webp?v=7fa0066facee",
+          "assets/research/aegis-wartime-ai-reliability/1.webp?v=7fa0066facee"
         ]
       },
       "paras": [
@@ -217,67 +217,67 @@
       ],
       "images": [
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/1.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 1 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/2.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/2.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 2 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/3.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/3.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 3 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/4.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/4.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 4 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/5.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/5.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 5 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/6.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/6.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 6 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/7.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/7.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 7 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/8.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/8.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 8 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/9.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/9.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 9 of 10",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/aegis-wartime-ai-reliability/10.webp?v=b4142a01eeff",
+          "src": "assets/research/aegis-wartime-ai-reliability/10.webp?v=7fa0066facee",
           "alt": "AEGIS preprint, page 10 of 10",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/aegis-wartime-ai-reliability.pdf?v=b4142a01eeff",
+      "pdf": "assets/research/aegis-wartime-ai-reliability.pdf?v=7fa0066facee",
       "featured": true,
       "aspect": "1 / 1",
       "paper": {
@@ -435,7 +435,7 @@
         "title": "HemoDyn-AI: Physics-Guided Residual Machine Learning Surrogates for 3D Hemodynamics in Constricted Arterial Geometries",
         "date": "2026-11-28",
         "doi": "10.5281/zenodo.24612715",
-        "pdf": "assets/research/hemodyn-ai-v2-preprint.pdf"
+        "pdf": "assets/research/hemodyn-ai-v2-preprint.pdf?v=64c79ba18b7a"
       }
     },
     {
@@ -447,9 +447,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/veymont-ear-maps-redacted/6.webp?v=38929c3c3eb8",
-          "assets/research/veymont-ear-maps-redacted/5.webp?v=38929c3c3eb8",
-          "assets/research/veymont-ear-maps-redacted/1.webp?v=38929c3c3eb8"
+          "assets/research/veymont-ear-maps-redacted/6.webp?v=d3d43c48ddc3",
+          "assets/research/veymont-ear-maps-redacted/5.webp?v=d3d43c48ddc3",
+          "assets/research/veymont-ear-maps-redacted/1.webp?v=d3d43c48ddc3"
         ]
       },
       "paras": [
@@ -473,61 +473,61 @@
       ],
       "images": [
         {
-          "src": "assets/research/veymont-ear-maps-redacted/1.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/1.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 1 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/2.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/2.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 2 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/3.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/3.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 3 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/4.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/4.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 4 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/5.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/5.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 5 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/6.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/6.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 6 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/7.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/7.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 7 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/8.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/8.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 8 of 9",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/veymont-ear-maps-redacted/9.webp?v=38929c3c3eb8",
+          "src": "assets/research/veymont-ear-maps-redacted/9.webp?v=d3d43c48ddc3",
           "alt": "Veymont redacted manuscript, page 9 of 9",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/veymont-ear-maps-redacted.pdf?v=38929c3c3eb8",
+      "pdf": "assets/research/veymont-ear-maps-redacted.pdf?v=d3d43c48ddc3",
       "aspect": "1 / 1",
       "paper": {
         "title": "From Ear Maps to Measured Touch (Redacted): Historical Evidence and a Feasibility Protocol for Nonpenetrating Mechanical Stimulation",
@@ -544,9 +544,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/mewing-scoping-review/4.webp?v=24c85540880c",
-          "assets/research/mewing-scoping-review/3.webp?v=24c85540880c",
-          "assets/research/mewing-scoping-review/1.webp?v=24c85540880c"
+          "assets/research/mewing-scoping-review/4.webp?v=1d683411ea7a",
+          "assets/research/mewing-scoping-review/3.webp?v=1d683411ea7a",
+          "assets/research/mewing-scoping-review/1.webp?v=1d683411ea7a"
         ]
       },
       "paras": [
@@ -570,43 +570,43 @@
       ],
       "images": [
         {
-          "src": "assets/research/mewing-scoping-review/1.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/1.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 1 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/mewing-scoping-review/2.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/2.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 2 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/mewing-scoping-review/3.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/3.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 3 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/mewing-scoping-review/4.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/4.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 4 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/mewing-scoping-review/5.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/5.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 5 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/mewing-scoping-review/6.webp?v=24c85540880c",
+          "src": "assets/research/mewing-scoping-review/6.webp?v=1d683411ea7a",
           "alt": "Mewing scoping review manuscript, page 6 of 6",
           "w": 1120,
           "h": 1584
         }
       ],
-      "pdf": "assets/research/mewing-scoping-review.pdf?v=24c85540880c",
+      "pdf": "assets/research/mewing-scoping-review.pdf?v=1d683411ea7a",
       "aspect": "1 / 1",
       "paper": {
         "title": "Sustained Lingual Pressure, Craniofacial Adaptation, and Nasal Respiration in Adults: A Scoping Review Protocol and Preliminary Evidence Synthesis Underlying Mewing",
@@ -623,9 +623,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/lingual-biomechanics-model/6.webp?v=7d69b61e1554",
-          "assets/research/lingual-biomechanics-model/3.webp?v=7d69b61e1554",
-          "assets/research/lingual-biomechanics-model/1.webp?v=7d69b61e1554"
+          "assets/research/lingual-biomechanics-model/6.webp?v=f03fd9802ce1",
+          "assets/research/lingual-biomechanics-model/3.webp?v=f03fd9802ce1",
+          "assets/research/lingual-biomechanics-model/1.webp?v=f03fd9802ce1"
         ]
       },
       "paras": [
@@ -653,43 +653,43 @@
       ],
       "images": [
         {
-          "src": "assets/research/lingual-biomechanics-model/1.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/1.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 1 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/lingual-biomechanics-model/2.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/2.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 2 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/lingual-biomechanics-model/3.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/3.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 3 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/lingual-biomechanics-model/4.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/4.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 4 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/lingual-biomechanics-model/5.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/5.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 5 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/lingual-biomechanics-model/6.webp?v=7d69b61e1554",
+          "src": "assets/research/lingual-biomechanics-model/6.webp?v=f03fd9802ce1",
           "alt": "Tongue pressure model manuscript, page 6 of 6",
           "w": 1120,
           "h": 1584
         }
       ],
-      "pdf": "assets/research/lingual-biomechanics-model.pdf?v=7d69b61e1554",
+      "pdf": "assets/research/lingual-biomechanics-model.pdf?v=f03fd9802ce1",
       "aspect": "1 / 1",
       "paper": {
         "title": "Biomechanical and Aerodynamic Effects of Sustained Lingual Pressure in Adults: A Physics-Informed Computational Investigation of Craniofacial Adaptation and Nasal Respiration",
@@ -789,9 +789,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/clintox-reliability/3.webp?v=0748cb3b9ad6",
-          "assets/research/clintox-reliability/2.webp?v=0748cb3b9ad6",
-          "assets/research/clintox-reliability/1.webp?v=0748cb3b9ad6"
+          "assets/research/clintox-reliability/3.webp?v=bfddf5d8e110",
+          "assets/research/clintox-reliability/2.webp?v=bfddf5d8e110",
+          "assets/research/clintox-reliability/1.webp?v=bfddf5d8e110"
         ]
       },
       "paras": [
@@ -818,73 +818,73 @@
       ],
       "images": [
         {
-          "src": "assets/research/clintox-reliability/1.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/1.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 1 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/2.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/2.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 2 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/3.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/3.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 3 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/4.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/4.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 4 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/5.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/5.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 5 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/6.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/6.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 6 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/7.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/7.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 7 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/8.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/8.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 8 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/9.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/9.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 9 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/10.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/10.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 10 of 11",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/clintox-reliability/11.webp?v=0748cb3b9ad6",
+          "src": "assets/research/clintox-reliability/11.webp?v=bfddf5d8e110",
           "alt": "ClinTox research manuscript, page 11 of 11",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/clintox-reliability.pdf?v=0748cb3b9ad6",
+      "pdf": "assets/research/clintox-reliability.pdf?v=bfddf5d8e110",
       "featured": true,
       "aspect": "1 / 1",
       "paper": {
@@ -902,9 +902,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/tactical-slm-comms/4.webp?v=f215e099c81f",
-          "assets/research/tactical-slm-comms/3.webp?v=f215e099c81f",
-          "assets/research/tactical-slm-comms/1.webp?v=f215e099c81f"
+          "assets/research/tactical-slm-comms/4.webp?v=e5192aae3191",
+          "assets/research/tactical-slm-comms/3.webp?v=e5192aae3191",
+          "assets/research/tactical-slm-comms/1.webp?v=e5192aae3191"
         ]
       },
       "paras": [
@@ -933,43 +933,43 @@
       ],
       "images": [
         {
-          "src": "assets/research/tactical-slm-comms/1.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/1.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 1 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/tactical-slm-comms/2.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/2.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 2 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/tactical-slm-comms/3.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/3.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 3 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/tactical-slm-comms/4.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/4.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 4 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/tactical-slm-comms/5.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/5.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 5 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/tactical-slm-comms/6.webp?v=f215e099c81f",
+          "src": "assets/research/tactical-slm-comms/6.webp?v=e5192aae3191",
           "alt": "Tactical SLM Comms manuscript, page 6 of 6",
           "w": 1120,
           "h": 1584
         }
       ],
-      "pdf": "assets/research/tactical-slm-comms.pdf?v=f215e099c81f",
+      "pdf": "assets/research/tactical-slm-comms.pdf?v=e5192aae3191",
       "aspect": "1 / 1",
       "paper": {
         "title": "Semantic and Predictive Compression with Small Language Models for Low-Bandwidth Tactical Communications",
@@ -986,9 +986,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/human-epistemic-ceiling/5.webp?v=8d90f726b31d",
-          "assets/research/human-epistemic-ceiling/3.webp?v=8d90f726b31d",
-          "assets/research/human-epistemic-ceiling/1.webp?v=8d90f726b31d"
+          "assets/research/human-epistemic-ceiling/5.webp?v=210380bb1f73",
+          "assets/research/human-epistemic-ceiling/3.webp?v=210380bb1f73",
+          "assets/research/human-epistemic-ceiling/1.webp?v=210380bb1f73"
         ]
       },
       "paras": [
@@ -1015,43 +1015,43 @@
       ],
       "images": [
         {
-          "src": "assets/research/human-epistemic-ceiling/1.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/1.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 1 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/human-epistemic-ceiling/2.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/2.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 2 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/human-epistemic-ceiling/3.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/3.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 3 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/human-epistemic-ceiling/4.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/4.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 4 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/human-epistemic-ceiling/5.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/5.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 5 of 6",
           "w": 1120,
           "h": 1584
         },
         {
-          "src": "assets/research/human-epistemic-ceiling/6.webp?v=8d90f726b31d",
+          "src": "assets/research/human-epistemic-ceiling/6.webp?v=210380bb1f73",
           "alt": "The Human Epistemic Ceiling manuscript, page 6 of 6",
           "w": 1120,
           "h": 1584
         }
       ],
-      "pdf": "assets/research/human-epistemic-ceiling.pdf?v=8d90f726b31d",
+      "pdf": "assets/research/human-epistemic-ceiling.pdf?v=210380bb1f73",
       "aspect": "1 / 1",
       "paper": {
         "title": "The Human Epistemic Ceiling: Computational Intelligence and the Limits of Scientific Understanding",
@@ -1068,9 +1068,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/religion-behavioral-control/11.webp?v=ab164eb3e0d2",
-          "assets/research/religion-behavioral-control/10.webp?v=ab164eb3e0d2",
-          "assets/research/religion-behavioral-control/1.webp?v=ab164eb3e0d2"
+          "assets/research/religion-behavioral-control/11.webp?v=cb683cad4360",
+          "assets/research/religion-behavioral-control/10.webp?v=cb683cad4360",
+          "assets/research/religion-behavioral-control/1.webp?v=cb683cad4360"
         ]
       },
       "paras": [
@@ -1097,115 +1097,115 @@
       ],
       "images": [
         {
-          "src": "assets/research/religion-behavioral-control/1.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/1.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 1 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/2.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/2.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 2 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/3.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/3.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 3 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/4.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/4.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 4 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/5.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/5.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 5 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/6.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/6.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 6 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/7.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/7.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 7 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/8.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/8.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 8 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/9.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/9.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 9 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/10.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/10.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 10 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/11.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/11.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 11 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/12.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/12.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 12 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/13.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/13.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 13 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/14.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/14.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 14 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/15.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/15.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 15 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/16.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/16.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 16 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/17.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/17.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 17 of 18",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/religion-behavioral-control/18.webp?v=ab164eb3e0d2",
+          "src": "assets/research/religion-behavioral-control/18.webp?v=cb683cad4360",
           "alt": "Religion and cognitive autonomy manuscript, page 18 of 18",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/religion-behavioral-control.pdf?v=ab164eb3e0d2",
+      "pdf": "assets/research/religion-behavioral-control.pdf?v=cb683cad4360",
       "aspect": "1 / 1",
       "paper": {
         "title": "Religion as an Instrument of Behavioral Control: A Computational Investigation of Religious Authority, Manufactured Persecution, and Cognitive Autonomy",
@@ -1222,9 +1222,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/boolean-identifiability/3.webp?v=e33cd231b5a2",
-          "assets/research/boolean-identifiability/2.webp?v=e33cd231b5a2",
-          "assets/research/boolean-identifiability/1.webp?v=e33cd231b5a2"
+          "assets/research/boolean-identifiability/3.webp?v=e82852badab7",
+          "assets/research/boolean-identifiability/2.webp?v=e82852badab7",
+          "assets/research/boolean-identifiability/1.webp?v=e82852badab7"
         ]
       },
       "paras": [
@@ -1247,157 +1247,157 @@
       ],
       "images": [
         {
-          "src": "assets/research/boolean-identifiability/1.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/1.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 1 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/2.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/2.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 2 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/3.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/3.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 3 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/4.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/4.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 4 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/5.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/5.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 5 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/6.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/6.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 6 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/7.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/7.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 7 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/8.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/8.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 8 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/9.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/9.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 9 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/10.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/10.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 10 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/11.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/11.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 11 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/12.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/12.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 12 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/13.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/13.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 13 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/14.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/14.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 14 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/15.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/15.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 15 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/16.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/16.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 16 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/17.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/17.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 17 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/18.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/18.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 18 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/19.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/19.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 19 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/20.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/20.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 20 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/21.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/21.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 21 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/22.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/22.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 22 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/23.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/23.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 23 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/24.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/24.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 24 of 25",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/boolean-identifiability/25.webp?v=e33cd231b5a2",
+          "src": "assets/research/boolean-identifiability/25.webp?v=e82852badab7",
           "alt": "Boolean network identifiability manuscript, page 25 of 25",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/boolean-identifiability.pdf?v=e33cd231b5a2",
+      "pdf": "assets/research/boolean-identifiability.pdf?v=e82852badab7",
       "aspect": "1 / 1",
       "paper": {
         "title": "Identifiability from Partition Information in Finite Boolean Dynamical Systems",
@@ -1414,9 +1414,9 @@
       "art": {
         "type": "sheets",
         "imgs": [
-          "assets/research/atomoly-heat/3.webp?v=3735b1418394",
-          "assets/research/atomoly-heat/2.webp?v=3735b1418394",
-          "assets/research/atomoly-heat/1.webp?v=3735b1418394"
+          "assets/research/atomoly-heat/3.webp?v=0e91930234b5",
+          "assets/research/atomoly-heat/2.webp?v=0e91930234b5",
+          "assets/research/atomoly-heat/1.webp?v=0e91930234b5"
         ]
       },
       "paras": [
@@ -1438,31 +1438,31 @@
       ],
       "images": [
         {
-          "src": "assets/research/atomoly-heat/1.webp?v=3735b1418394",
+          "src": "assets/research/atomoly-heat/1.webp?v=0e91930234b5",
           "alt": "Feeling Heat Before Touch manuscript, page 1 of 4",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/atomoly-heat/2.webp?v=3735b1418394",
+          "src": "assets/research/atomoly-heat/2.webp?v=0e91930234b5",
           "alt": "Feeling Heat Before Touch manuscript, page 2 of 4",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/atomoly-heat/3.webp?v=3735b1418394",
+          "src": "assets/research/atomoly-heat/3.webp?v=0e91930234b5",
           "alt": "Feeling Heat Before Touch manuscript, page 3 of 4",
           "w": 1120,
           "h": 1450
         },
         {
-          "src": "assets/research/atomoly-heat/4.webp?v=3735b1418394",
+          "src": "assets/research/atomoly-heat/4.webp?v=0e91930234b5",
           "alt": "Feeling Heat Before Touch manuscript, page 4 of 4",
           "w": 1120,
           "h": 1450
         }
       ],
-      "pdf": "assets/research/atomoly-heat.pdf?v=3735b1418394",
+      "pdf": "assets/research/atomoly-heat.pdf?v=0e91930234b5",
       "aspect": "1 / 1",
       "paper": {
         "title": "Feeling Heat Before Touch: Computational Feasibility of Thermal-to-Vibrotactile Direction Cues (v2)",
@@ -3117,7 +3117,7 @@
         "onPhone": 19,
         "pieces": [
           {
-            "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=b4142a01eeff",
+            "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=7fa0066facee",
             "w": 1120,
             "h": 1450,
             "wide": [1832, 508, 168],
