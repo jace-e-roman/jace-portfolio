@@ -114,7 +114,7 @@ const ART = {
   keys: a => a.keys.map(k => `<span class="cap">${k}</span>`).join(''),
 };
 const name = i => i.short || i.title;
-const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 5)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><i>${esc(name(i))}</i></p></article>`;
+const card = (i, n) => `<article class="card" data-kind="${i.kind}"${i.featured ? ' data-featured' : ''} style="--i:${n}"><a href="projects/${i.slug}.html" aria-label="${esc(name(i))}"><span class="art art-${i.art.type}" style="aspect-ratio:${i.aspect}">${ART[i.art.type](i.art, n > 5)}</span>${i.pin ? `<span class="pin" title="Pinned">${ICON.pin}</span>` : ''}<span class="go" aria-hidden="true"><span>${esc(name(i))}</span>${ICON.right}</span></a><p class="cap-row"><i>${i.logo ? `<img class="wm" src="${i.logo}" alt="${esc(i.logoFor)}">` : ''}${esc(i.logo ? name(i).replace(i.logoFor, '').trim() : name(i))}</i></p></article>`;
 
 // The flat lay of everyday things: cut-outs placed by hand, numbered, with the names in the caption below.
 const flat = [['wide', ''], ['phone', 'p']];

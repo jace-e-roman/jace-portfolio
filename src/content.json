@@ -442,6 +442,8 @@
       "slug": "veymont-ear-maps",
       "title": "From Ear Maps to Measured Touch (Redacted): Historical Evidence and a Feasibility Protocol for Nonpenetrating Mechanical Stimulation",
       "short": "Veymont (Redacted)",
+      "logo": "assets/veymont-wordmark.svg",
+      "logoFor": "Veymont",
       "kind": "research",
       "tag": "Preprint",
       "art": {

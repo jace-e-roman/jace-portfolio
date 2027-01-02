@@ -50,7 +50,7 @@ main { padding-bottom: 7.2em; } .foot { z-index: 0; }
 .card > a, .card > a:hover, .card > a:focus-visible, .art { border-radius: 14px; } .card > a { box-shadow: var(--soft); }
 .card > a:hover { outline: 0; box-shadow: 0 2px 5px #0000000d, 0 26px 60px #00000021; } .card > a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .pin, .go { display: none; }
-.cap-row { display: block; padding: .6em 2px .35em; font-size: clamp(16px, 1.3vw, 23px); line-height: 1.2; } .cap-row i { font-style: normal; transition: color .2s; } .card:hover .cap-row i { color: var(--deep); }
+.cap-row { display: block; padding: .6em 2px .35em; font-size: clamp(16px, 1.3vw, 23px); line-height: 1.2; } .cap-row i { font-style: normal; transition: color .2s; } .cap-row .wm { height: 1.3em; width: auto; max-width: 100%; vertical-align: -.26em; margin-right: .24em; } .card:hover .cap-row i { color: var(--deep); }
 .win { border-width: 3px; border-radius: 9px; } .win img { border-radius: 6px; } .sheet { border-radius: 2px; box-shadow: 0 0 0 1px var(--rim), 0 12px 26px #0000001c; }
 .art-screens .sheet { width: 68%; left: 16%; top: 38%; border-radius: 5px; box-shadow: 0 0 0 1px #ffffff2e, 0 10px 24px #00000040; transition: transform .5s var(--out); }
 .art-screens .sheet:nth-last-child(2) { left: 5%; top: 15%; transform: rotate(-7deg); } .art-screens .sheet:nth-last-child(3) { left: 28%; top: 17%; transform: rotate(8deg); } .art-screens .sheet:nth-last-child(4) { left: 23%; top: 52%; transform: rotate(5deg); }
