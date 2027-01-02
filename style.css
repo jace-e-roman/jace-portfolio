@@ -172,7 +172,7 @@ h1 { font-size: 18px; line-height: 1.4; }
 .it { position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(var(--w) * var(--u)); }
 .it img { display: block; width: 100%; height: auto; }
 .it .num { position: absolute; left: 0; top: calc(100% + .3cqw); }
-@container (max-width: 760px) { .flat { --u: .1cqw; --dot: clamp(11px, 3.8cqw, 22px); height: calc(var(--ph) * var(--u) + 5cqw); } .it { left: calc(var(--px) * var(--u)); top: calc(var(--py) * var(--u)); width: calc(var(--pw) * var(--u)); } }
+@container (max-width: 760px) { .flat { --u: .1cqw; --dot: clamp(11px, 3.8cqw, 22px); height: calc(var(--ph) * var(--u) + 1cqw); margin-bottom: -16px; } .it { left: calc(var(--px) * var(--u)); top: calc(var(--py) * var(--u)); width: calc(var(--pw) * var(--u)); } }
 .kit.in .it { animation: card-in .5s var(--out) calc(var(--n) * 45ms) both; }
 .num { display: inline-block; width: 1em; height: 1em; border-radius: 50%; background: #1d1d1f; color: #fff; font: 600 var(--dot, .82em)/1 "Host Grotesk", system-ui, sans-serif; letter-spacing: 0; text-align: center; }
 .num span { display: block; font-size: .62em; line-height: 1.6129; }

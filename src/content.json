@@ -2820,14 +2820,14 @@
     "items": [
       {
         "name": "iPad Pro 2020",
-        "onPhone": 6,
+        "onPhone": 4,
         "pieces": [
           {
             "img": "assets/items/ipad.png",
             "w": 760,
             "h": 992,
             "wide": [0, 0, 350],
-            "phone": [0, 846, 430],
+            "phone": [0, 796, 430],
             "num": "top:100%"
           }
         ]
@@ -2841,7 +2841,7 @@
             "w": 1200,
             "h": 843,
             "wide": [359, 0, 580],
-            "phone": [0, 0, 640],
+            "phone": [0, 0, 621],
             "num": "top:100%"
           },
           {
@@ -2849,21 +2849,21 @@
             "w": 900,
             "h": 802,
             "wide": [778, 257, 108],
-            "phone": [462, 284, 119]
+            "phone": [448, 276, 115]
           },
           {
             "img": "assets/items/veymont-sticker.webp",
             "w": 1800,
             "h": 652,
             "wide": [393, 272, 164],
-            "phone": [38, 300, 181]
+            "phone": [37, 291, 176]
           },
           {
             "img": "assets/items/atomoly-sticker.webp",
             "w": 900,
             "h": 899,
             "wide": [795, 65, 90],
-            "phone": [482, 72, 99]
+            "phone": [468, 70, 96]
           }
         ]
       },
@@ -2876,63 +2876,63 @@
             "w": 560,
             "h": 1160,
             "wide": [948, 0, 195],
-            "phone": [653, 0, 330],
+            "phone": [641, 0, 359],
             "num": "top:100%"
           }
         ]
       },
       {
         "name": "Beats 360, cream",
-        "onPhone": 7,
+        "onPhone": 9,
         "pieces": [
           {
             "img": "assets/items/beats.png?v=2",
             "w": 860,
             "h": 794,
             "wide": [1151, 0, 332],
-            "phone": [600, 1150, 400],
+            "phone": [0, 1410, 420],
             "num": "top:93%"
           }
         ]
       },
       {
         "name": "Apple 96W USB-C charger",
-        "onPhone": 8,
+        "onPhone": 10,
         "pieces": [
           {
             "img": "assets/items/charger.png",
             "w": 520,
             "h": 533,
             "wide": [1259, 60, 116],
-            "phone": [730, 1222, 140],
+            "phone": [137, 1485, 146],
             "num": "top:101%;left:calc(50% - var(--dot) / 2)"
           }
         ]
       },
       {
         "name": "Apple woven USB-C cable x2",
-        "onPhone": 9,
+        "onPhone": 13,
         "pieces": [
           {
             "img": "assets/items/cable.png",
             "w": 760,
             "h": 812,
             "wide": [1489, 0, 205],
-            "phone": [0, 1468, 280],
+            "phone": [0, 1850, 250],
             "num": "top:89%"
           }
         ]
       },
       {
         "name": "DJI Mic Mini",
-        "onPhone": 12,
+        "onPhone": 8,
         "pieces": [
           {
             "img": "assets/items/mic-1.png",
             "w": 360,
             "h": 410,
             "wide": [1698, 12, 148],
-            "phone": [647, 1553, 170],
+            "phone": [690, 1195, 143],
             "num": "top:68%"
           },
           {
@@ -2940,118 +2940,118 @@
             "w": 360,
             "h": 432,
             "wide": [1852, 0, 148],
-            "phone": [830, 1546, 170]
+            "phone": [848, 1187, 143]
           }
         ]
       },
       {
         "name": "AirPods Pro",
-        "onPhone": 13,
+        "onPhone": 7,
         "pieces": [
           {
             "img": "assets/items/airpods.png",
             "w": 480,
             "h": 365,
             "wide": [1265, 316, 142],
-            "phone": [24, 1808, 160],
+            "phone": [450, 1205, 200],
             "num": "top:99%"
           }
         ]
       },
       {
         "name": "Obsidian",
-        "onPhone": 15,
+        "onPhone": 16,
         "pieces": [
           {
             "img": "assets/items/obsidian.png",
             "w": 620,
             "h": 800,
             "wide": [1417, 306, 88],
-            "phone": [205, 1868, 150],
+            "phone": [637, 1882, 150],
             "num": "top:94%"
           }
         ]
       },
       {
         "name": "T3 Code",
-        "onPhone": 14,
+        "onPhone": 11,
         "pieces": [
           {
             "img": "assets/items/t3.png",
             "w": 440,
             "h": 440,
             "wide": [1514, 248, 115],
-            "phone": [248, 1712, 115],
+            "phone": [440, 1410, 125],
             "num": "top:100%"
           }
         ]
       },
       {
         "name": "UGREEN 240W USB-C cable",
-        "onPhone": 16,
+        "onPhone": 12,
         "pieces": [
           {
             "img": "assets/items/ugreen.png",
             "w": 1000,
             "h": 631,
             "wide": [1520, 203, 480],
-            "phone": [330, 1765, 670],
+            "phone": [440, 1410, 560],
             "num": "top:98%"
           }
         ]
       },
       {
         "name": "Dolce & Gabbana glasses, spotted brown",
-        "onPhone": 4,
+        "onPhone": 5,
         "pieces": [
           {
             "img": "assets/items/glasses.png",
             "w": 846,
             "h": 277,
             "wide": [0, 497, 400],
-            "phone": [480, 799, 520],
+            "phone": [450, 796, 550],
             "num": "top:79%"
           }
         ]
       },
       {
         "name": "Google Fitbit",
-        "onPhone": 10,
+        "onPhone": 14,
         "pieces": [
           {
             "img": "assets/items/fitbit.png",
             "w": 440,
             "h": 566,
             "wide": [1087, 420, 138],
-            "phone": [290, 1470, 158],
+            "phone": [264, 1862, 180],
             "num": "top:82%"
           }
         ]
       },
       {
         "name": "“A mí, plín”, Spanish for “it’s all the same to me”",
-        "onPhone": 17,
+        "onPhone": 19,
         "pieces": [
           {
             "img": "assets/items/a-mi-plin.svg",
             "w": 614,
             "h": 122,
             "wide": [1265, 522, 540],
-            "phone": [330, 2246, 400],
+            "phone": [590, 2160, 410],
             "num": "top:80%"
           }
         ]
       },
       {
         "name": "Relay Q, blue cap",
-        "onPhone": 5,
+        "onPhone": 6,
         "pieces": [
           {
             "img": "assets/items/relay.png",
             "w": 900,
             "h": 278,
             "wide": [0, 634, 400],
-            "phone": [490, 985, 510],
+            "phone": [450, 990, 550],
             "num": "top:96%"
           }
         ]
@@ -3065,7 +3065,7 @@
             "w": 1400,
             "h": 577,
             "wide": [409, 446, 640],
-            "phone": [0, 516, 622],
+            "phone": [0, 488, 621],
             "num": "top:100%"
           }
         ]
@@ -3079,21 +3079,21 @@
             "w": 1800,
             "h": 104,
             "wide": [549, 732, 360],
-            "phone": [70, 2688, 520],
+            "phone": [450, 2327, 550],
             "num": "top:100%"
           }
         ]
       },
       {
         "name": "COROS PACE 4",
-        "onPhone": 11,
+        "onPhone": 15,
         "pieces": [
           {
             "img": "assets/items/coros-pace-4.webp?v=2",
             "w": 640,
             "h": 890,
             "wide": [1092, 610, 128],
-            "phone": [462, 1538, 147],
+            "phone": [458, 1862, 165],
             "num": "top:89%"
           }
         ]
@@ -3107,21 +3107,21 @@
             "w": 1563,
             "h": 270,
             "wide": [1265, 646, 545],
-            "phone": [70, 2364, 660],
+            "phone": [0, 2156, 560],
             "num": "top:100%"
           }
         ]
       },
       {
         "name": "Defense Tech paper",
-        "onPhone": 19,
+        "onPhone": 17,
         "pieces": [
           {
             "img": "assets/research/aegis-wartime-ai-reliability/1.webp?v=7fa0066facee",
             "w": 1120,
             "h": 1450,
             "wide": [1832, 508, 168],
-            "phone": [800, 2194, 200],
+            "phone": [800, 1850, 200],
             "paper": true,
             "link": "projects/aegis.html",
             "num": "top:100%"
@@ -3137,7 +3137,7 @@
             "w": 976,
             "h": 146,
             "wide": [0, 800, 1225],
-            "phone": [0, 2776, 1000],
+            "phone": [0, 2418, 1000],
             "num": "top:85%"
           }
         ]
@@ -3151,7 +3151,7 @@
             "w": 2048,
             "h": 370,
             "wide": [1265, 758, 545],
-            "phone": [70, 2545, 500],
+            "phone": [0, 2304, 420],
             "num": "top:100%"
           }
         ]
@@ -3165,7 +3165,7 @@
             "w": 2600,
             "h": 211,
             "wide": [0, 960, 2000],
-            "phone": [0, 2944, 1000],
+            "phone": [0, 2580, 1000],
             "num": "top:50%"
           }
         ]
