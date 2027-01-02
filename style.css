@@ -78,6 +78,7 @@ h1 { font-size: 18px; line-height: 1.4; }
 /* What sits inside each card */
 .phone { position: absolute; left: 26%; width: 49%; top: 12%; padding: 2%; border-radius: 17% / 8.2%; background: var(--rim); }
 .phone img { border-radius: 15% / 7%; }
+.phone.duo { left: 18%; width: 64%; padding: 2% 2% 2% 3.4%; border-radius: 4% 15% 15% 4% / 2.8% 10.3% 10.3% 2.8%; } .phone.duo img { border-radius: 1.8% 12.7% 12.7% 1.8% / 1.2% 8.7% 8.7% 1.2%; } /* iPhone Duo, folded: square corners on the hinge side */
 .card a:hover .phone { transform: translateY(-3%); }
 .win { position: absolute; overflow: hidden; border: 5px solid var(--rim); border-radius: 14px; background: var(--rim); }
 .win img { border-radius: 8px; }
@@ -125,7 +126,7 @@ h1 { font-size: 18px; line-height: 1.4; }
 .shots.wide, .shots.single, .shots.trio { max-width: 1104px; }
 .shots.square { max-width: 800px; }
 .shots.phones, .shots.pages { display: flex; overflow-x: auto; scroll-snap-type: x proximity; padding-block: 6px 20px; scroll-padding-inline: clamp(20px, 6.1vw, 72px); }
-.phones .shot { flex: 0 0 min(64vw, 270px); background: none !important; border-radius: 0; } .pages .shot { flex: 0 0 min(80vw, 460px); }
+.phones .shot { flex: 0 0 min(64vw, 270px); background: none !important; border-radius: 0; } .phones .open { flex-basis: min(123.6vw, 522px); } .pages .shot { flex: 0 0 min(80vw, 460px); }
 .shot { display: block; scroll-snap-align: start; border-radius: 16px; overflow: hidden; background: var(--card); cursor: zoom-in; transition: transform .4s var(--out), box-shadow .4s; }
 .shot:hover { transform: translateY(-3px); } .shot:not(.phones .shot):hover { box-shadow: 0 16px 40px #18213326; }
 .shot img, .shot video { display: block; width: 100%; height: auto; } .player { position: relative; cursor: auto; background: #000; } .player:hover { transform: none; }

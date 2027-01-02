@@ -41,64 +41,70 @@
       "pin": true
     },
     {
-      "slug": "bei-go",
-      "title": "BEI Go",
+      "slug": "windowlight",
+      "title": "Windowlight",
       "kind": "project",
-      "tag": "iOS",
+      "tag": "iOS, in development",
       "art": {
-        "type": "phone",
-        "img": "assets/cards/bei-go-screen.webp"
+        "type": "duo",
+        "img": "assets/windowlight/screen.webp"
       },
       "paras": [
-        "Designed and developed a native iOS app for Temple University’s Brain Exercise Initiative (BEI) that brings the chapter’s in-person activities for older adults to a self-guided mobile experience. It offers arithmetic, timed read-aloud exercises, Memory Match, and Word Scramble, with on-device progress tracking and hands-free Siri shortcuts. A custom SwiftUI design system uses large type, high-contrast controls, large touch targets, and VoiceOver labels.",
-        "Built a facilitator dashboard that summarizes accuracy, response times, and session activity, with optional on-device logging and CSV export."
+        "I’m building Windowlight, an iPhone and iPad app of four short daily games. Read a story aloud, unscramble words, solve sums or match pairs. Finish one and its room in the house lights up.",
+        "Each game adjusts to the person: a run of first-try answers makes it harder and a miss makes it easier. Streaks forgive one missed day in any seven, and lighting the whole house unlocks a new roof. There are no timers, ads or accounts, and progress stays on the device.",
+        "Keys are large, the layout follows every Dynamic Type size in light and dark mode, and Siri can open any game. It is written in Swift and SwiftUI with no third-party packages. Shown here in the iPhone Duo simulator, folded and unfolded."
       ],
       "stack": [
         "Swift",
         "SwiftUI",
-        "iOS Development",
+        "iOS and iPadOS Development",
         "Xcode",
         "Accessibility (VoiceOver, Dynamic Type)",
         "Human-Centered Design",
         "Design Systems",
+        "Adaptive Difficulty",
         "App Intents and Siri Shortcuts",
-        "On-Device Data Persistence (AppStorage, JSON)",
-        "Research Event Logging",
-        "CSV Export",
+        "On-Device Data Persistence",
         "iOS Simulator Testing",
         "App Icon &amp; Asset Design"
       ],
       "links": [],
       "images": [
         {
-          "src": "assets/cards/bei-go-home.webp",
-          "alt": "BEI Go Home screen",
-          "w": 758,
-          "h": 1549
+          "src": "assets/windowlight/today.webp",
+          "alt": "Windowlight’s Today screen on a folded iPhone Duo: three rooms lit, Read Aloud still dark",
+          "w": 1028,
+          "h": 1412
         },
         {
-          "src": "assets/cards/bei-go-memory-match.webp",
-          "alt": "BEI Go Memory Match",
-          "w": 758,
-          "h": 1549
+          "src": "assets/windowlight/unfolded.webp",
+          "alt": "Windowlight’s Today screen on an unfolded iPhone Duo",
+          "w": 1950,
+          "h": 1386
         },
         {
-          "src": "assets/cards/bei-go-word-scramble.webp",
-          "alt": "BEI Go Word Scramble",
-          "w": 758,
-          "h": 1549
+          "src": "assets/windowlight/read-aloud.webp",
+          "alt": "Read Aloud, lighting one word at a time",
+          "w": 1028,
+          "h": 1412
         },
         {
-          "src": "assets/cards/bei-go-research-dashboard.webp",
-          "alt": "BEI Go Research dashboard",
-          "w": 758,
-          "h": 1549
+          "src": "assets/windowlight/words.webp",
+          "alt": "Words, with three letters of an answer placed",
+          "w": 1028,
+          "h": 1412
         },
         {
-          "src": "assets/cards/bei-go-about.webp",
-          "alt": "BEI Go About and Siri commands",
-          "w": 758,
-          "h": 1549
+          "src": "assets/windowlight/numbers.webp",
+          "alt": "Numbers, a sum with a large keypad",
+          "w": 1028,
+          "h": 1412
+        },
+        {
+          "src": "assets/windowlight/pairs.webp",
+          "alt": "Pairs, with two matching cups found",
+          "w": 1028,
+          "h": 1412
         }
       ],
       "aspect": "1 / 1"
