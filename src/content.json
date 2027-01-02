@@ -1475,6 +1475,8 @@
     {
       "slug": "atomoly",
       "title": "Atomoly",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "Atomoly",
       "kind": "project",
       "tag": "Wearable",
       "art": {
