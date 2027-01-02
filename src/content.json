@@ -1715,6 +1715,8 @@
     },
     {
       "slug": "atomoly-sense",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "atomoly",
       "title": "atomoly sense the world",
       "kind": "creative",
       "tag": "Poster",
@@ -1872,6 +1874,8 @@
     },
     {
       "slug": "atomoly-aerial",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "atomoly",
       "title": "atomoly aerial trailer",
       "kind": "creative",
       "tag": "Trailer",
@@ -2138,6 +2142,8 @@
     },
     {
       "slug": "atomoly-cards",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "Atomoly",
       "title": "Atomoly launch cards",
       "kind": "creative",
       "tag": "Brand concept",
@@ -2192,6 +2198,8 @@
     },
     {
       "slug": "atomoly-rainbow",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "Atomoly",
       "title": "Atomoly rainbow cards",
       "kind": "creative",
       "tag": "Brand concept",
@@ -2246,6 +2254,8 @@
     },
     {
       "slug": "atomoly-board",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "atomoly",
       "title": "atomoly brand board",
       "kind": "creative",
       "tag": "Brand concept",
@@ -2581,6 +2591,8 @@
     },
     {
       "slug": "atomoly-trailer",
+      "logo": "assets/atomoly-wordmark.svg",
+      "logoFor": "Atomoly",
       "title": "Atomoly trailer",
       "short": "Atomoly trailer",
       "kind": "creative",
